@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendidikan — Dari Penjajahan hingga Masa Kini</title>
+  <style>
+    /* ===== RESET & GLOBAL ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+      background: #f5f2eb;
+      color: #1e1e1e;
+      line-height: 1.7;
+      scroll-behavior: smooth;
+    }
+
+    /* ===== VARIABEL ===== */
+    :root {
+      --merah: #b22222;
+      --merah-gelap: #8b1a1a;
+      --emas: #c9a84c;
+      --krem: #f5f2eb;
+      --abu: #4a4a4a;
+      --putih: #ffffff;
+      --bayangan: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      position: sticky; top: 0; z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--merah);
+      padding: 0.8rem 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap;
+      box-shadow: var(--bayangan);
+    }
+    .logo { font-weight: 800; font-size: 1.4rem; color: var(--merah); letter-spacing: -0.5px; }
+    .logo span { color: var(--emas); }
+    nav ul { display: flex; list-style: none; gap: 1.2rem; flex-wrap: wrap; }
+    nav ul li a { text-decoration: none; color: var(--abu); font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
+    nav ul li a:hover { color: var(--merah); }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, #1e1e1e 0%, #3a1a1a 100%);
+      color: var(--putih);
+      padding: 4rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute; font-size: 12rem; font-weight: 900;
+      opacity: 0.04; top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      white-space: nowrap; letter-spacing: 20px;
+      pointer-events: none;
+    }
+    .hero h1 { font-size: 2.8rem; font-weight: 800; margin-bottom: 0.5rem; position: relative; }
+    .hero h1 span { color: var(--emas); }
+    .hero p { max-width: 700px; margin: 0 auto; font-size: 1.1rem; opacity: 0.9; position: relative; }
+    .hero .tanggal {
+      margin-top: 1.5rem; display: inline-block;
+      background: var(--Hitam); padding: 0.5rem 1.8rem;
+      border-radius: 50px; font-weight: 700; font-size: 1.2rem; letter-spacing: 2px;
+    }
+
+    /* ===== CONTAINER ===== */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* ===== SECTION ===== */
+    section { padding: 3.5rem 0; }
+    section h2 {
+      font-size: 2rem; font-weight: 800; color: var(--merah-gelap);
+      margin-bottom: 0.5rem;
+      border-left: 6px solid var(--emas); padding-left: 1rem;
+    }
+    section .subjudul { color: #666; font-size: 1rem; margin-bottom: 2rem; padding-left: 1.4rem; }
+
+    /* ===== KARTU ===== */
+    .kartu {
+      background: var(--putih); border-radius: 16px;
+      box-shadow: var(--bayangan); padding: 1.8rem;
+      margin-bottom: 2rem; transition: transform 0.2s;
+    }
+    .kartu:hover { transform: translateY(-3px); }
+    .kartu h3 { color: var(--merah); font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .kartu p { color: #333; margin-bottom: 0.8rem; }
+
+    /* Gambar dalam kartu — pas & konsisten */
+    .kartu .gambar {
+      width: 100%;
+      border-radius: 12px;
+      margin: 1rem 0;
+      overflow: hidden;
+      background: #eaeaea;
+      aspect-ratio: 16 / 9;
+    }
+    .kartu .gambar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.3s;
+    }
+    .kartu .gambar img:hover { transform: scale(1.03); }
+    .kartu .caption { font-size: 0.85rem; color: #888; text-align: center; margin-top: 0.3rem; }
+
+    /* ===== TEKS PROKLAMASI ===== */
+    .proklamasi-box {
+      background: #fffdf7; border: 2px solid var(--emas);
+      border-radius: 16px; padding: 2rem; text-align: center;
+      font-family: 'Courier New', monospace;
+      box-shadow: var(--bayangan); margin: 2rem 0;
+    }
+    .proklamasi-box .judul { font-size: 1.8rem; font-weight: 800; letter-spacing: 4px; color: var(--merah); margin-bottom: 1rem; }
+    .proklamasi-box .isi { font-size: 1.1rem; line-height: 1.9; color: #222; }
+    .proklamasi-box .ttd { margin-top: 1.5rem; font-weight: 700; text-align: right; }
+
+    /* ===== TIMELINE ===== */
+    .timeline { position: relative; padding-left: 2.5rem; margin: 2rem 0; }
+    .timeline::before {
+      content: ''; position: absolute; left: 10px; top: 0; bottom: 0;
+      width: 3px;
+      background: linear-gradient(to bottom, var(--merah), var(--emas));
+      border-radius: 10px;
+    }
+    .timeline-item { position: relative; margin-bottom: 2.2rem; }
+    .timeline-item::before {
+      content: ''; position: absolute; left: -2.5rem; top: 6px;
+      width: 18px; height: 18px; border-radius: 50%;
+      background: var(--merah); border: 3px solid var(--emas);
+    }
+    .timeline-item .tahun { font-weight: 800; color: var(--merah); font-size: 1.1rem; }
+    .timeline-item .isi-timeline {
+      background: var(--putih); border-radius: 10px;
+      padding: 1rem 1.2rem; box-shadow: var(--bayangan); margin-top: 0.3rem;
+    }
+
+    /* ===== GALERI ===== */
+    .galeri {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .galeri .item {
+      background: var(--putih);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--bayangan);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .galeri .item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+    .galeri .item img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      background: #f0f0f0;
+    }
+    .galeri .item .label {
+      padding: 14px 16px; text-align: center;
+      font-size: 0.95rem; font-weight: 500; color: #333;
+      background: #fafafa; border-top: 1px solid #eee; line-height: 1.4;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #1e1e1e; color: #ccc; text-align: center;
+      padding: 2.5rem 1.5rem; margin-top: 3rem;
+      border-top: 4px solid var(--merah);
+    }
+    footer .highlight { color: var(--emas); font-weight: 700; }
+    footer p { max-width: 600px; margin: 0.5rem auto; font-size: 0.9rem; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 700px) {
+      .hero h1 { font-size: 1.9rem; }
+      nav { flex-direction: column; gap: 0.6rem; }
+      nav ul { justify-content: center; gap: 0.8rem; }
+      section h2 { font-size: 1.5rem; }
+      .proklamasi-box .judul { font-size: 1.3rem; }
+      .proklamasi-box .isi { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ================= HERO ================= -->
+<header class="hero">
+  <h1>Proses <span>Kemerdekaan</span> Indonesia</h1>
+  <p>Dari masa penjajahan, pergerakan nasional, proklamasi 17 Agustus 1945, hingga Indonesia modern di era demokrasi.</p>
+  <div class="tanggal">17 AGUSTUS 1945</div>
+</header>
+
+<div class="container">
+
+  <!-- 1. PENDAHULUAN -->
+  <section id="pendahuluan">
+    <h2>Pendahuluan</h2>
+    <p class="subjudul">Mengapa kemerdekaan Indonesia penting dipelajari?</p>
+    <div class="kartu">
+      <p>Kemerdekaan Indonesia bukanlah hadiah, melainkan hasil perjuangan panjang selama berabad-abad. Sebelum menjadi bangsa yang berdaulat, wilayah Nusantara mengalami penjajahan oleh Portugis, Belanda, dan Jepang. Rakyat terus melawan, baik melalui perang fisik maupun pergerakan politik.</p>
+      <p>Proklamasi 17 Agustus 1945 menjadi titik puncak perjuangan tersebut. Namun, setelah proklamasi, Indonesia masih harus berjuang mempertahankan kemerdekaan dari upaya Belanda untuk kembali berkuasa.</p>
+      <div class="gambar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg" alt="Pembacaan teks Proklamasi oleh Soekarno" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Gambar+Sejarah+Indonesia';">
+      </div>
+      <div class="caption">Pembacaan teks Proklamasi oleh Soekarno pada 17 Agustus 1945.</div>
+    </div>
+  </section>
+
+  <!-- 2. PENJAJAHAN -->
+  <section id="penjajahan">
+    <h2>Masa Penjajahan</h2>
+    <p class="subjudul">Ratusan tahun di bawah kekuasaan asing</p>
+    <div class="kartu">
+      <p>Penjajahan Belanda dimulai pada abad ke-17 melalui VOC, dan berlangsung lebih dari 300 tahun. Selama periode ini, terjadi eksploitasi ekonomi, sosial, dan politik.</p>
+      <p>Pada awal abad ke-20, muncul kesadaran nasional. Organisasi seperti Budi Utomo (1908), Sarekat Islam (1911), dan Perhimpunan Indonesia (1924) mulai memperjuangkan kemajuan bangsa.</p>
+      <div class="gambar">
+        <img src="https://cdn.phototourl.com/member/2026-10-28-013fb471-76e2-45a3-b4f4-249e20cfb51c.jpg" alt="Kehidupan rakyat pada masa penjajahan Belanda" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Penjajahan+Belanda';">
+      </div>
+      <div class="caption">Ilustrasi kehidupan rakyat Nusantara pada masa kolonial Belanda.</div>
+    </div>
+  </section>
+
+  <!-- 3. PERGERAKAN NASIONAL -->
+  <section id="pergerakan">
+    <h2>Pergerakan Nasional & Pendudukan Jepang</h2>
+    <p class="subjudul">Menuju proklamasi</p>
+    <div class="kartu">
+      <p>Pergerakan nasional semakin kuat pada 1928 dengan Sumpah Pemuda. Namun, penjajahan Belanda belum berakhir. Pada 1942, Jepang menduduki Indonesia dan mengusir Belanda.</p>
+      <p>BPUPKI dibentuk pada 1945, lalu diganti PPKI. Kekalahan Jepang dalam Perang Dunia II menjadi momentum proklamasi kemerdekaan.</p>
+      <div class="gambar">
+        <img src="https://cdn.phototourl.com/member/2026-11-05-0ec8b373-3290-4f24-9c43-77d6620cb8d0.jpg" alt="Sidang BPUPKI" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Sidang+BPUPKI';">
+      </div>
+      <div class="caption">Sidang BPUPKI, badan yang mempersiapkan dasar negara Indonesia.</div>
+    </div>
+  </section>
+  <!-- 4. PROKLAMASI -->
+<section id="proklamasi">
+  <h2>Proklamasi Kemerdekaan</h2>
+  <p class="subjudul">17 Agustus 1945 — Titik awal bangsa merdeka</p>
+  <div class="kartu">
+    <p>Peristiwa Rengasdengklok pada 16 Agustus 1945 mendesak Soekarno dan Hatta untuk segera memproklamasikan kemerdekaan. Malam harinya, teks proklamasi dirumuskan di rumah Laksamana Maeda.</p>
+    <p>Pada 17 Agustus 1945 pukul 10.00 WIB, Soekarno membacakan teks proklamasi di Jalan Pegangsaan Timur 56, Jakarta.</p>
+  </div>
+
+  <div class="proklamasi-box">
+    <div class="judul">P R O K L A M A S I</div>
+    <div class="isi">
+      Kami bangsa Indonesia dengan ini menjatakan Kemerdekaan Indonesia.<br><br>
+      Hal-hal jang mengenai pemindahan kekoeasaan d.l.l., diselenggarakan dengan tjara seksama dan dalam tempo jang sesingkat-singkatnja.
+    </div>
+    <div class="ttd">
+      Djakarta, hari 17 boelan 8 tahoen 05<br>
+      Atas nama bangsa Indonesia<br>
+      Soekarno/Hatta
+    </div>
+  </div>
+
+  <div class="galeri">
+    <div class="item">
+      <img src="https://cdn.phototourl.com/member/2026-11-22-3ffb4cb0-21e1-42e6-ae87-97fcda121c29.png" alt="Soekarno membacakan proklamasi" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/400x300/b22222/ffffff?text=Proklamasi';">
+      <div class="label">Soekarno membacakan teks Proklamasi</div>
+    </div>
+    <div class="item">
+      <img src="https://cdn.phototourl.com/member/2026-11-22-42d20b93-ef2a-4c02-8856-4e96f38d79a7.jpg" alt="Bendera Merah Putih" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/400x300/b22222/ffffff?text=Merah+Putih';">
+      <div class="label">Sang Saka Merah Putih</div>
+    </div>
+    <div class="item">
+      <img src="https://cdn.phototourl.com/member/2026-11-22-9363b378-6eb1-4f03-9425-818d52173a72.jpg" alt="Mohammad Hatta" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/400x300/b22222/ffffff?text=Mohammad+Hatta';">
+      <div class="label">Mohammad Hatta, Wakil Presiden pertama</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. MEMPERTAHANKAN KEMERDEKAAN -->
+<section id="mempertahankan">
+  <h2>Mempertahankan Kemerdekaan</h2>
+  <p class="subjudul">Perang fisik dan diplomasi (1945–1949)</p>
+  <div class="kartu">
+    <p>Setelah proklamasi, Belanda berusaha kembali menguasai Indonesia melalui Agresi Militer. Rakyat Indonesia melakukan perlawanan di berbagai daerah, seperti Pertempuran Surabaya (10 November 1945), Bandung Lautan Api, dan Perang Gerilya di bawah Jenderal Soedirman.</p>
+    <p>Melalui perundingan dan tekanan internasional, Belanda akhirnya mengakui kedaulatan Indonesia pada 27 Desember 1949 melalui KMB.</p>
+    <div class="gambar">
+      <img src="" alt="Jenderal Soedirman" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Jenderal+Soedirman';">
+    </div>
+    <div class="caption">Jenderal Soedirman, tokoh perang gerilya mempertahankan kemerdekaan.</div>
+  </div>
+</section>
+  <!-- 6. ORDE LAMA -->
+<section id="orde-lama">
+  <h2>Masa Orde Lama (1945–1966)</h2>
+  <p class="subjudul">Era pemerintahan Presiden Soekarno</p>
+  <div class="kartu">
+    <p>Setelah pengakuan kedaulatan, Indonesia menghadapi berbagai tantangan. Politik luar negeri bebas aktif menjadi ciri khas, dengan penyelenggaraan Konferensi Asia Afrika (1955) di Bandung.</p>
+    <div class="gambar">
+      <img src="" alt="Presiden Soekarno" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Presiden+Soekarno';">
+    </div>
+    <div class="caption">Presiden Soekarno, proklamator dan presiden pertama RI.</div>
+  </div>
+</section>
+
+<!-- 7. ORDE BARU -->
+<section id="orde-baru">
+  <h2>Masa Orde Baru (1966–1998)</h2>
+  <p class="subjudul">Pemerintahan Presiden Soeharto</p>
+  <div class="kartu">
+    <p>Orde Baru di bawah Presiden Soeharto berkuasa selama 32 tahun. Indonesia mengalami pertumbuhan ekonomi yang cukup tinggi, tetapi juga diwarnai praktik KKN.</p>
+    <div class="gambar">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/President_Suharto%2C_1973_%28full%29.jpg/800px-President_Suharto%2C_1973_%28full%29.jpg" alt="Presiden Soeharto" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Presiden+Soeharto';">
+    </div>
+    <div class="caption">Presiden Soeharto, penguasa Orde Baru selama 32 tahun.</div>
+  </div>
+</section>
+
+<!-- 8. REFORMASI -->
+<section id="reformasi">
+  <h2>Reformasi 1998</h2>
+  <p class="subjudul">Titik balik menuju demokrasi</p>
+  <div class="kartu">
+    <p>Gerakan reformasi dipelopori oleh mahasiswa pada awal 1998. Mereka menuntut turunnya Soeharto, penegakan supremasi hukum, dan pemberantasan KKN. Pada 21 Mei 1998, Soeharto mengundurkan diri.</p>
+    <div class="gambar">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Mahasiswa_di_DPR-MPR_%28cropped%29.jpg/800px-Mahasiswa_di_DPR-MPR_%28cropped%29.jpg" alt="Demonstrasi mahasiswa reformasi 1998" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Reformasi+1998';">
+    </div>
+    <div class="caption">Demonstrasi mahasiswa menuntut reformasi pada 1998.</div>
+  </div>
+</section>
+    <!-- 9. ERA SEKARANG -->
+  <section id="sekarang">
+    <h2>Era Sekarang (2024–)</h2>
+    <p class="subjudul">Indonesia di bawah kepemimpinan Prabowo-Gibran</p>
+    <div class="kartu">
+      <p>Pada Pemilu 2024, Prabowo Subianto dan Gibran Rakabuming Raka terpilih sebagai Presiden dan Wakil Presiden RI periode 2024–2029. Pemerintahan saat ini fokus pada program makan bergizi gratis, penanganan stunting, dan pemberantasan kemiskinan.</p>
+      <div class="gambar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Menteri_Pertahanan_Prabowo_Subianto.jpg/800px-Menteri_Pertahanan_Prabowo_Subianto.jpg" alt="Presiden Prabowo Subianto" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x450/b22222/ffffff?text=Presiden+Prabowo';">
+      </div>
+      <div class="caption">Presiden Prabowo Subianto, pemimpin Indonesia periode 2024–2029.</div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline">
+    <h2>Timeline Perjalanan Bangsa</h2>
+    <p class="subjudul">Dari penjajahan hingga era modern</p>
+    <div class="timeline">
+      <div class="timeline-item"><div class="tahun">Abad ke-17 – 1942</div><div class="isi-timeline">Penjajahan Belanda atas Nusantara.</div></div>
+      <div class="timeline-item"><div class="tahun">1908 – 1928</div><div class="isi-timeline">Kebangkitan nasional: Budi Utomo (1908), Sumpah Pemuda (1928).</div></div>
+      <div class="timeline-item"><div class="tahun">1942 – 1945</div><div class="isi-timeline">Pendudukan Jepang, pembentukan BPUPKI dan PPKI.</div></div>
+      <div class="timeline-item"><div class="tahun">17 Agustus 1945</div><div class="isi-timeline">Proklamasi Kemerdekaan Indonesia oleh Soekarno-Hatta.</div></div>
+      <div class="timeline-item"><div class="tahun">1945 – 1949</div><div class="isi-timeline">Perjuangan mempertahankan kemerdekaan, KMB 1949.</div></div>
+      <div class="timeline-item"><div class="tahun">1945 – 1966</div><div class="isi-timeline">Orde Lama di bawah Presiden Soekarno.</div></div>
+      <div class="timeline-item"><div class="tahun">1966 – 1998</div><div class="isi-timeline">Orde Baru di bawah Presiden Soeharto.</div></div>
+      <div class="timeline-item"><div class="tahun">1998</div><div class="isi-timeline">Reformasi, Soeharto mengundurkan diri.</div></div>
+      <div class="timeline-item"><div class="tahun">2024 – sekarang</div><div class="isi-timeline">Era Prabowo-Gibran.</div></div>
+    </div>
+  </section>
+
+</div>
+    <!-- ================= FOOTER ================= -->
+  <footer>
+    <p><span class="highlight">Jejak Merdeka</span> — Website edukasi sejarah Indonesia.</p>
+    <p>Dibuat untuk memahami proses kemerdekaan dari awal terbentuknya bangsa hingga kini.</p>
+    <p style="margin-top:1rem; font-size:0.8rem; opacity:0.6;">Sumber: RRI, ANTARA, Wikipedia.</p>
+  </footer>
+
+  <!-- ================= JAVASCRIPT (SMOOTH SCROLL) ================= -->
+  <script>
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+
+</body>
+</html>
