@@ -1,350 +1,1160 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jejak Merdeka: perjalanan sejarah Indonesia dari masa kolonial, kebangkitan nasional, proklamasi, perjuangan mempertahankan kemerdekaan, hingga Reformasi dan masa kini.">
-<title>Sejarah Indonesia — Sejarah Perjalanan Bangsa Indonesia</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title> Teknologi - 3 </title>
+<meta name="description" content="Website edukasi teknologi: pilar teknologi modern, tokoh-tokoh dunia, dan sejarah perkembangan teknologi." />
+
+<!-- ============ FONT ============ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
 <style>
+/* =========================================================
+   1. VARIABEL WARNA
+   ========================================================= */
 :root{
-  --red:#a9232d;--red-dark:#741923;--gold:#d5ad58;--ink:#20232a;
-  --muted:#626873;--paper:#f5f2eb;--white:#fff;--line:#e8e1d5;
-  --shadow:0 14px 38px rgba(35,27,20,.09);--radius:20px;
+  --bg:        #070b14;
+  --bg-soft:   #0d1424;
+  --line:      #1e2a45;
+  --text:      #e6edf8;
+  --muted:     #93a3bd;
+  --cyan:      #22d3ee;
+  --purple:    #a855f7;
+  --green:     #34d399;
+  --radius:    18px;
+  --max-w:     1180px;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.78}
-a{color:inherit}
-.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav-wrap{max-width:1200px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-weight:900;letter-spacing:.3px;color:var(--red);font-size:1.18rem;text-decoration:none;white-space:nowrap}
-.brand span{color:var(--gold)}
-nav{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
-nav a{text-decoration:none;color:#50545b;font-size:.84rem;font-weight:700;transition:.2s}
-nav a:hover{color:var(--red)}
-.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 11px;font-weight:700}
-.hero{min-height:560px;display:grid;place-items:center;text-align:center;color:white;padding:90px 22px 100px;position:relative;overflow:hidden;
-background:linear-gradient(110deg,rgba(16,20,27,.91),rgba(93,22,30,.78)),url('https://upload.wikimedia.org/wikipedia/commons/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg') center 35%/cover}
-.hero:after{content:"";position:absolute;inset:auto 0 0;height:8px;background:linear-gradient(90deg,var(--red) 0 50%,white 50%)}
-.hero-inner{max-width:900px;position:relative;z-index:1}
-.eyebrow{text-transform:uppercase;letter-spacing:4px;color:#f0d18d;font-size:.78rem;font-weight:800}
-.hero h1{font-size:clamp(2.6rem,7vw,5.3rem);line-height:1.08;margin:18px 0 22px;font-weight:900}
-.hero h1 span{color:#f0ca78}
-.hero p{font-size:clamp(1rem,2vw,1.2rem);max-width:760px;margin:auto;color:#f3f1ee}
-.hero-date{display:inline-block;margin-top:30px;padding:10px 22px;border:1px solid rgba(255,255,255,.45);border-radius:999px;font-weight:800;letter-spacing:2px;background:rgba(255,255,255,.1)}
-.container{max-width:1120px;margin:auto;padding:0 22px}
-.intro-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:-42px;position:relative;z-index:2}
-.stat{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:148px;overflow:hidden;background:linear-gradient(145deg,#fff 0%,#fffdf9 100%);border:1px solid rgba(169,35,45,.10);border-radius:20px;padding:22px 24px 20px 27px;box-shadow:0 12px 30px rgba(35,27,20,.08);text-align:left;transition:transform .25s,box-shadow .25s}
-.stat:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(var(--red),var(--gold))}
-.stat:after{content:"";position:absolute;width:92px;height:92px;border-radius:50%;right:-34px;top:-40px;background:rgba(213,173,88,.10)}
-.stat:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(35,27,20,.12)}
-.stat strong{display:block;color:var(--red);font-size:1.65rem;line-height:1.2;margin-bottom:7px;letter-spacing:.3px}
-.stat span{font-size:.9rem;color:#373b42;font-weight:800;line-height:1.35}
-.stat small{display:block;color:var(--muted);font-size:.78rem;line-height:1.5;margin-top:7px;max-width:260px}
-section{padding:76px 0 10px}
-.section-head{max-width:780px;margin-bottom:28px}
-.kicker{font-size:.76rem;color:var(--red);font-weight:900;letter-spacing:2px;text-transform:uppercase}
-h2{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.2;color:var(--red-dark);margin:8px 0 12px}
-.section-head p{color:var(--muted)}
-.card{background:white;border:1px solid rgba(120,90,50,.08);border-radius:var(--radius);padding:clamp(20px,4vw,34px);box-shadow:var(--shadow);margin:20px 0}
-.card h3{font-size:1.28rem;color:var(--red);margin:4px 0 10px}
-.card p{margin:0 0 13px}
-.card p:last-child{margin-bottom:0}
-.split{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
-figure{margin:0}
-.photo{overflow:hidden;border-radius:16px;background:#e6e0d5;aspect-ratio:16/10}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
-.photo:hover img{transform:scale(1.045)}
-figcaption{font-size:.8rem;color:#777;margin-top:8px;line-height:1.5}
-.note{border-left:4px solid var(--gold);background:#fbf7ed;padding:16px 18px;border-radius:0 12px 12px 0;margin:18px 0;color:#4e4b45}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.mini-card{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}
-.mini-card h3{color:var(--red);margin-bottom:8px}
-.pill{display:inline-block;background:#f7e9e7;color:var(--red-dark);font-size:.75rem;font-weight:800;padding:4px 10px;border-radius:999px;margin-bottom:9px}
-.image-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
-.image-grid .photo{aspect-ratio:4/3}
-.quote{background:#29272a;color:white;border-radius:20px;padding:30px;text-align:center;margin:28px 0}
-.quote h3{color:#f0ca78;letter-spacing:4px;margin-bottom:18px}
-.quote .text{font-family:Georgia,serif;font-size:1.15rem;line-height:2}
-.quote small{display:block;text-align:right;margin-top:18px;color:#e8d9bd}
-.timeline{position:relative;margin:28px 0 10px;padding-left:34px}
-.timeline:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--red),var(--gold))}
-.event{position:relative;margin:0 0 20px;background:white;border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
-.event:before{content:"";position:absolute;left:-32px;top:23px;width:15px;height:15px;border-radius:50%;background:var(--red);border:3px solid #f0d99e}
-.event time{font-weight:900;color:var(--red);display:block;margin-bottom:4px}
-.person-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.person{background:white;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-.person .photo{border-radius:0;aspect-ratio:5/4}
-.person div:last-child{padding:18px}
-.person h3{color:var(--red);font-size:1.05rem;margin-bottom:6px}
-.person p{font-size:.9rem;color:#555}
-.sources{font-size:.9rem;color:var(--muted)}
-.sources a{color:var(--red-dark);font-weight:700}
-footer{margin-top:80px;background:#1e2026;color:#d8d8d8;padding:48px 22px;text-align:center;border-top:5px solid var(--red)}
-footer strong{color:#f0ca78}
-footer p{max-width:760px;margin:8px auto;font-size:.9rem}
-.backtop{position:fixed;right:18px;bottom:18px;background:var(--red);color:white;text-decoration:none;padding:10px 14px;border-radius:999px;box-shadow:var(--shadow);font-weight:800}
-@media(max-width:850px){.split{grid-template-columns:1fr}.person-grid{grid-template-columns:repeat(2,1fr)}nav{gap:10px}nav a{font-size:.78rem}}
-@media(max-width:650px){
- .nav-wrap{align-items:flex-start;flex-wrap:wrap}.menu-btn{display:block}
- nav{display:none;width:100%;padding:8px 0 4px;flex-direction:column;align-items:flex-start}
- nav.open{display:flex}nav a{font-size:.9rem}
- .hero{min-height:490px;padding:75px 18px}.intro-strip{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-25px;gap:10px}
- .stat{min-height:132px;padding:16px 14px 15px 18px;border-radius:16px}.stat strong{font-size:1.3rem;margin-bottom:5px}.stat span{font-size:.78rem}.stat small{font-size:.7rem;margin-top:5px}
- section{padding-top:58px}.two-col,.image-grid,.person-grid{grid-template-columns:1fr}
- .container{padding:0 16px}.card{padding:20px}
+
+/* =========================================================
+   2. RESET & DASAR
+   ========================================================= */
+*{ margin:0; padding:0; box-sizing:border-box; }
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+body{
+  font-family:'Inter', system-ui, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{
+  font-family:'Space Grotesk', sans-serif;
+  line-height:1.2;
+  letter-spacing:-0.02em;
+}
+
+a{ color:inherit; text-decoration:none; }
+img{ display:block; max-width:100%; }
+
+/* =========================================================
+   3. BAR PROGRES SCROLL
+   ========================================================= */
+#progress{
+  position:fixed; top:0; left:0; height:3px; width:0%;
+  background:linear-gradient(90deg, var(--cyan), var(--purple));
+  z-index:1000;
+  box-shadow:0 0 12px rgba(34,211,238,.8);
+}
+
+/* =========================================================
+   4. NAVBAR
+   ========================================================= */
+nav{
+  position:fixed; top:0; left:0; right:0; z-index:999;
+  background:rgba(7,11,20,.72);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+
+.nav-inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:16px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:700;
+  font-size:1.25rem;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo-mark{
+  width:32px; height:32px; border-radius:9px;
+  background:linear-gradient(135deg, var(--cyan), var(--purple));
+  display:grid; place-items:center;
+  font-size:1rem; color:#05080f; font-weight:700;
+  box-shadow:0 0 20px rgba(168,85,247,.45);
+}
+
+.logo span{ color:var(--cyan); }
+
+.nav-links{
+  display:flex;
+  gap:6px;
+  list-style:none;
+}
+
+.nav-links a{
+  padding:8px 14px;
+  border-radius:10px;
+  font-size:.9rem;
+  color:var(--muted);
+  font-weight:500;
+  transition:.25s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+  color:var(--text);
+  background:rgba(34,211,238,.1);
+}
+
+.burger{
+  display:none;
+  flex-direction:column;
+  gap:5px;
+  background:none;
+  border:0;
+  cursor:pointer;
+  padding:8px;
+}
+.burger span{
+  width:24px; height:2px; background:var(--text);
+  border-radius:2px; transition:.3s;
+}
+  /* =========================================================
+   5. HERO
+   ========================================================= */
+header.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  padding:120px 24px 80px;
+  overflow:hidden;
+}
+
+.hero::before{
+  content:'';
+  position:absolute; inset:0;
+  background:
+    radial-gradient(600px 400px at 15% 20%, rgba(34,211,238,.16), transparent 70%),
+    radial-gradient(600px 400px at 85% 70%, rgba(168,85,247,.18), transparent 70%);
+  pointer-events:none;
+}
+
+.hero::after{
+  content:'';
+  position:absolute; inset:0;
+  background-image:
+    linear-gradient(rgba(34,211,238,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34,211,238,.05) 1px, transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(circle at 50% 40%, #000 20%, transparent 78%);
+  -webkit-mask-image:radial-gradient(circle at 50% 40%, #000 20%, transparent 78%);
+  pointer-events:none;
+}
+
+.hero-inner{
+  position:relative;
+  z-index:2;
+  max-width:var(--max-w);
+  margin:0 auto;
+  width:100%;
+  text-align:center;
+}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:7px 16px;
+  border-radius:100px;
+  border:1px solid rgba(34,211,238,.35);
+  background:rgba(34,211,238,.07);
+  color:var(--cyan);
+  font-size:.8rem;
+  font-weight:600;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  margin-bottom:26px;
+}
+
+.dot{
+  width:7px; height:7px; border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 0 0 rgba(52,211,153,.7);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  70%{ box-shadow:0 0 0 10px rgba(52,211,153,0); }
+  100%{ box-shadow:0 0 0 0 rgba(52,211,153,0); }
+}
+
+.hero h1{
+  font-size:clamp(2.2rem, 6vw, 4.2rem);
+  font-weight:700;
+  margin-bottom:22px;
+}
+
+.grad-text{
+  background:linear-gradient(100deg, var(--cyan), var(--purple) 60%, #f472b6);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.hero p.lead{
+  max-width:660px;
+  margin:0 auto 36px;
+  color:var(--muted);
+  font-size:clamp(1rem, 2vw, 1.15rem);
+}
+
+.hero-btns{
+  display:flex;
+  gap:14px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:14px 28px;
+  border-radius:12px;
+  font-weight:600;
+  font-size:.95rem;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:.28s;
+}
+
+.btn-primary{
+  background:linear-gradient(135deg, var(--cyan), var(--purple));
+  color:#05080f;
+  box-shadow:0 10px 30px -10px rgba(34,211,238,.7);
+}
+.btn-primary:hover{
+  transform:translateY(-3px);
+  box-shadow:0 16px 40px -10px rgba(168,85,247,.8);
+}
+
+.btn-ghost{
+  border-color:var(--line);
+  background:rgba(255,255,255,.03);
+  color:var(--text);
+}
+.btn-ghost:hover{
+  border-color:var(--cyan);
+  color:var(--cyan);
+  transform:translateY(-3px);
+}
+
+/* =========================================================
+   6. STRUKTUR SECTION UMUM
+   ========================================================= */
+section{
+  padding:100px 24px;
+  position:relative;
+}
+
+.container{
+  max-width:var(--max-w);
+  margin:0 auto;
+}
+
+.eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--cyan);
+  margin-bottom:14px;
+}
+
+.section-title{
+  font-size:clamp(1.7rem, 3.6vw, 2.6rem);
+  font-weight:700;
+  margin-bottom:16px;
+}
+
+.section-desc{
+  color:var(--muted);
+  max-width:720px;
+  font-size:1.02rem;
+  margin-bottom:52px;
+}
+
+/* =========================================================
+   7. KARTU PILAR TEKNOLOGI
+   ========================================================= */
+.grid{
+  display:grid;
+  gap:22px;
+  grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));
+}
+
+.card{
+  position:relative;
+  background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.015));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:30px 26px;
+  transition:.35s;
+  overflow:hidden;
+}
+
+.card::before{
+  content:'';
+  position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg, transparent, var(--cyan), var(--purple), transparent);
+  opacity:0;
+  transition:.35s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(34,211,238,.45);
+  box-shadow:0 24px 50px -25px rgba(34,211,238,.5);
+}
+.card:hover::before{ opacity:1; }
+
+.card-icon{
+  width:54px; height:54px;
+  border-radius:14px;
+  display:grid; place-items:center;
+  font-size:1.6rem;
+  margin-bottom:20px;
+  background:rgba(34,211,238,.1);
+  border:1px solid rgba(34,211,238,.25);
+}
+
+.card h3{
+  font-size:1.15rem;
+  margin-bottom:10px;
+}
+
+.card p{
+  color:var(--muted);
+  font-size:.93rem;
+  margin-bottom:16px;
+}
+
+.card ul{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.card ul li{
+  font-size:.75rem;
+  padding:5px 11px;
+  border-radius:100px;
+  background:rgba(168,85,247,.1);
+  border:1px solid rgba(168,85,247,.28);
+  color:#d8b4fe;
+  font-weight:500;
+}
+  /* =========================================================
+   8. BAGIAN TOKOH TEKNOLOGI
+   ========================================================= */
+.people{
+  display:grid;
+  gap:24px;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.person{
+  background:linear-gradient(170deg, rgba(255,255,255,.06), rgba(255,255,255,.012));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px 22px;
+  text-align:center;
+  transition:.35s;
+}
+
+.person:hover{
+  transform:translateY(-8px);
+  border-color:rgba(168,85,247,.5);
+  box-shadow:0 24px 50px -25px rgba(168,85,247,.55);
+}
+
+.photo-wrap{
+  width:118px; height:118px;
+  margin:0 auto 20px;
+  border-radius:50%;
+  padding:3px;
+  background:linear-gradient(135deg, var(--cyan), var(--purple));
+  position:relative;
+}
+
+.photo-wrap img{
+  width:100%; height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center top;
+  border:3px solid var(--bg);
+  filter:grayscale(35%);
+  transition:.4s;
+}
+
+.person:hover .photo-wrap img{
+  filter:grayscale(0%);
+  transform:scale(1.04);
+}
+
+.person h3{
+  font-size:1.05rem;
+  margin-bottom:5px;
+}
+
+.person .role{
+  font-size:.78rem;
+  font-weight:600;
+  color:var(--cyan);
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  margin-bottom:14px;
+  display:block;
+}
+
+.person p{
+  font-size:.87rem;
+  color:var(--muted);
+  line-height:1.65;
+}
+
+/* =========================================================
+   9. TIMELINE SEJARAH
+   ========================================================= */
+.timeline{
+  position:relative;
+  padding-left:34px;
+  max-width:820px;
+}
+
+.timeline::before{
+  content:'';
+  position:absolute;
+  left:9px; top:6px; bottom:6px;
+  width:2px;
+  background:linear-gradient(180deg, var(--cyan), var(--purple), transparent);
+}
+
+.tl-item{
+  position:relative;
+  padding-bottom:38px;
+}
+.tl-item:last-child{ padding-bottom:0; }
+
+.tl-item::before{
+  content:'';
+  position:absolute;
+  left:-31px; top:7px;
+  width:14px; height:14px;
+  border-radius:50%;
+  background:var(--bg);
+  border:2px solid var(--cyan);
+  box-shadow:0 0 0 4px rgba(34,211,238,.13);
+  transition:.3s;
+}
+
+.tl-item:hover::before{
+  background:var(--cyan);
+  box-shadow:0 0 0 6px rgba(34,211,238,.25);
+}
+
+.tl-year{
+  display:inline-block;
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:700;
+  font-size:.85rem;
+  color:var(--cyan);
+  background:rgba(34,211,238,.1);
+  border:1px solid rgba(34,211,238,.3);
+  padding:3px 12px;
+  border-radius:100px;
+  margin-bottom:10px;
+}
+
+.tl-item h4{
+  font-size:1.05rem;
+  margin-bottom:6px;
+}
+
+.tl-item p{
+  color:var(--muted);
+  font-size:.9rem;
+}
+  /* =========================================================
+   10. FOOTER
+   ========================================================= */
+footer{
+  padding:60px 24px 34px;
+  border-top:1px solid var(--line);
+  background:var(--bg-soft);
+}
+
+.footer-inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.footer-inner p{
+  color:var(--muted);
+  font-size:.87rem;
+  max-width:340px;
+  margin-top:12px;
+}
+
+.footer-links{
+  display:flex;
+  gap:34px;
+  flex-wrap:wrap;
+}
+
+.footer-col h5{
+  font-size:.8rem;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:var(--text);
+  margin-bottom:14px;
+}
+
+.footer-col a{
+  display:block;
+  color:var(--muted);
+  font-size:.87rem;
+  margin-bottom:9px;
+  transition:.2s;
+}
+.footer-col a:hover{ color:var(--cyan); }
+
+.copyright{
+  max-width:var(--max-w);
+  margin:44px auto 0;
+  padding-top:24px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+  font-size:.8rem;
+}
+
+/* =========================================================
+   11. ANIMASI REVEAL
+   ========================================================= */
+.reveal{
+  opacity:0;
+  transform:translateY(34px);
+  transition:opacity .75s cubic-bezier(.22,.61,.36,1),
+             transform .75s cubic-bezier(.22,.61,.36,1);
+}
+.reveal.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* =========================================================
+   12. RESPONSIF
+   ========================================================= */
+@media (max-width: 820px){
+  .burger{ display:flex; }
+
+  .nav-links{
+    position:absolute;
+    top:100%; left:0; right:0;
+    flex-direction:column;
+    background:rgba(9,14,26,.98);
+    border-bottom:1px solid var(--line);
+    padding:14px 20px 22px;
+    gap:4px;
+    display:none;
+  }
+  .nav-links.open{ display:flex; }
+  .nav-links a{ display:block; padding:12px 14px; }
+
+  section{ padding:70px 20px; }
+  header.hero{ padding-top:110px; }
+  .timeline{ padding-left:28px; }
+}
 </style>
 </head>
 <body>
-<header class="topbar" id="atas">
- <div class="nav-wrap">
-  <a class="brand" href="#atas">Sejarah<span>Indonesia</span></a>
-  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
-  <nav id="mainNav" aria-label="Navigasi utama">
-   <a href="#pengantar">Pengantar</a><a href="#kolonial">Kolonial</a><a href="#nasional">Kebangkitan</a>
-   <a href="#jepang">Pendudukan Jepang</a><a href="#proklamasi">Proklamasi</a><a href="#revolusi">Revolusi</a>
-   <a href="#indonesia">Indonesia Modern</a><a href="#tokoh">Tokoh</a><a href="#linimasa">Linimasa</a>
-  </nav>
- </div>
-</header>
 
-<header class="hero">
- <div class="hero-inner">
-  <div class="eyebrow">Arsip perjalanan bangsa</div>
-  <h1>Sejarah <span>Kemerdekaan</span> Indonesia</h1>
-  <p>Menelusuri perjalanan panjang Nusantara: dari kolonialisme, lahirnya kesadaran kebangsaan, Proklamasi 1945, perjuangan mempertahankan kedaulatan, hingga kehidupan Indonesia pada masa kini.</p>
-  <div class="hero-date">17 AGUSTUS 1945 · HARI KEMERDEKAAN</div>
- </div>
-</header>
-
-<main class="container">
- <div class="intro-strip" aria-label="Tonggak penting sejarah Indonesia">
-  <article class="stat"><strong>1908</strong><span>Kebangkitan Nasional</span><small>Budi Utomo berdiri dan menjadi salah satu penanda tumbuhnya organisasi modern.</small></article>
-  <article class="stat"><strong>1928</strong><span>Sumpah Pemuda</span><small>Tekad persatuan: satu tanah air, satu bangsa, dan satu bahasa Indonesia.</small></article>
-  <article class="stat"><strong>1942</strong><span>Pendudukan Jepang</span><small>Berakhirnya pemerintahan kolonial Belanda dan dimulainya masa pendudukan militer Jepang.</small></article>
-  <article class="stat"><strong>1945</strong><span>Proklamasi Kemerdekaan</span><small>Indonesia menyatakan kemerdekaannya pada 17 Agustus 1945.</small></article>
-  <article class="stat"><strong>1949</strong><span>Pengakuan Kedaulatan</span><small>Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat pada 27 Desember.</small></article>
-  <article class="stat"><strong>1998</strong><span>Awal Era Reformasi</span><small>Perubahan politik besar membuka jalan bagi demokratisasi dan pembaruan kelembagaan.</small></article>
- </div>
-
- <section id="pengantar">
-  <div class="section-head"><div class="kicker">01 · Memahami sejarah</div><h2>Pengantar: Kemerdekaan Bukan Peristiwa yang Berdiri Sendiri</h2>
-   <p>Kemerdekaan merupakan hasil dari proses panjang yang melibatkan banyak generasi, daerah, organisasi, dan bentuk perjuangan.</p></div>
-  <div class="card split">
-   <div>
-    <p>Sejarah kemerdekaan Indonesia tidak dapat dipahami hanya dengan mengingat tanggal 17 Agustus 1945. Proklamasi memang menjadi pernyataan resmi bahwa bangsa Indonesia merdeka, tetapi peristiwa tersebut lahir dari pengalaman panjang masyarakat Nusantara menghadapi kekuasaan kolonial, eksploitasi sumber daya, ketidakadilan, dan pembatasan hak politik.</p>
-    <p>Perlawanan terhadap kekuasaan asing telah berlangsung di berbagai wilayah jauh sebelum muncul istilah Indonesia sebagai identitas kebangsaan modern. Perjuangan kemudian mengalami perubahan: dari perlawanan lokal yang dipimpin kerajaan atau tokoh daerah, berkembang menjadi gerakan pendidikan, pers, organisasi modern, diplomasi, dan persatuan nasional.</p>
-    <p>Karena itu, kemerdekaan perlu dilihat sebagai hasil gabungan perjuangan rakyat, pemikiran para tokoh, perubahan situasi dunia, serta keputusan politik yang diambil pada saat yang menentukan.</p>
-    <div class="note"><strong>Gagasan utama:</strong> Proklamasi adalah titik awal negara Indonesia yang merdeka, bukan akhir dari seluruh perjuangan. Setelah 1945, bangsa Indonesia masih harus mempertahankan kedaulatan dan membangun lembaga negara.</div>
-   </div>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-ab71d0fb-0df0-44a1-a744-93e66c509060.jpg" alt="Dokumentasi pembacaan Proklamasi Kemerdekaan Indonesia" loading="lazy"></div><figcaption>Dokumentasi pembacaan Proklamasi Kemerdekaan Indonesia, 17 Agustus 1945.</figcaption></figure>
-  </div>
- </section>
-
- <section id="kolonial">
-  <div class="section-head"><div class="kicker">02 · Masa kolonial</div><h2>Kedatangan Bangsa Eropa dan Perluasan Kekuasaan Kolonial</h2>
-   <p>Perdagangan rempah-rempah menjadi salah satu pintu masuk persaingan bangsa Eropa di kepulauan Nusantara.</p></div>
-  <div class="card">
-   <h3>Perdagangan, monopoli, dan VOC</h3>
-   <p>Sejak akhir abad ke-15 dan awal abad ke-16, bangsa-bangsa Eropa berlayar ke Asia untuk mencari jalur perdagangan dan komoditas bernilai tinggi. Kepulauan Nusantara memiliki cengkih, pala, lada, dan hasil bumi lain yang sangat diminati. Portugis mencapai Malaka pada 1511 dan kemudian memperluas pengaruhnya ke kawasan perdagangan rempah, termasuk Maluku.</p>
-   <p>Belanda datang ke Banten pada 1596. Pada 1602, sejumlah perusahaan dagang Belanda disatukan dalam Vereenigde Oostindische Compagnie (VOC). VOC memperoleh hak istimewa dari pemerintah Belanda, antara lain hak membuat perjanjian, membangun benteng, memelihara pasukan, dan melakukan monopoli perdagangan. Dengan kekuatan ekonomi dan militernya, VOC ikut campur dalam politik kerajaan-kerajaan setempat.</p>
-   <p>VOC dibubarkan pada 1799. Setelah itu, wilayah kekuasaannya diambil alih pemerintah Belanda dan berkembang menjadi pemerintahan kolonial Hindia Belanda. Penguasaan Belanda tidak berlangsung seragam di seluruh Nusantara; beberapa wilayah dikuasai lebih awal, sedangkan daerah lain baru berada di bawah kendali kolonial setelah perang dan ekspansi pada abad ke-19 hingga awal abad ke-20.</p>
-  </div>
-  <div class="two-col">
-   <article class="mini-card"><span class="pill">Dampak ekonomi</span><h3>Eksploitasi sumber daya</h3><p>Berbagai kebijakan kolonial diarahkan untuk memperoleh keuntungan dari hasil bumi dan tenaga kerja. Sistem Tanam Paksa yang diperkenalkan pada 1830 mewajibkan sebagian penduduk menyediakan tanaman ekspor atau tenaga untuk kepentingan pemerintah kolonial. Pelaksanaannya menimbulkan beban berat dan penderitaan di banyak daerah.</p></article>
-   <article class="mini-card"><span class="pill">Dampak sosial-politik</span><h3>Ketimpangan dan perlawanan</h3><p>Struktur masyarakat kolonial membatasi kesempatan dan hak penduduk pribumi. Ketidakpuasan terhadap pajak, monopoli, campur tangan politik, dan penguasaan tanah memicu perlawanan di berbagai daerah. Perlawanan tersebut memiliki latar dan tujuan yang beragam, tidak selalu merupakan gerakan nasional yang terkoordinasi.</p></article>
-  </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-5ff7b930-2332-4636-b5c0-dab5357ebbf5.jpg" alt="Jalan Raya Pos di Pulau Jawa" loading="lazy"></div><figcaption>Jalan Raya Pos Daendels merupakan salah satu proyek besar pemerintahan kolonial di Jawa.</figcaption></figure>
-   <div><h3>Perlawanan di berbagai wilayah</h3><p>Sejarah kolonial juga diwarnai perlawanan besar, seperti Perang Diponegoro (1825–1830), Perang Padri (1821–1837), Perang Aceh (mulai 1873), perlawanan Pattimura di Maluku (1817), dan perjuangan rakyat Bali. Masing-masing memiliki sebab, pemimpin, strategi, serta kondisi lokal yang berbeda.</p><p>Walaupun banyak perlawanan berhasil dipadamkan secara militer, pengalaman tersebut meninggalkan ingatan kolektif tentang penindasan dan keberanian mempertahankan tanah serta martabat masyarakat.</p></div>
-  </div>
- </section>
-
- <section id="nasional">
-  <div class="section-head"><div class="kicker">03 · Kesadaran kebangsaan</div><h2>Kebangkitan Nasional dan Lahirnya Persatuan Indonesia</h2>
-   <p>Perjuangan mulai menggunakan organisasi modern, pendidikan, surat kabar, dan gagasan tentang satu bangsa.</p></div>
-  <div class="card">
-   <h3>Perubahan cara berjuang</h3>
-   <p>Memasuki awal abad ke-20, pendidikan modern, perkembangan pers, mobilitas penduduk, dan komunikasi antardaerah ikut mendorong tumbuhnya kesadaran baru. Sebagian kaum terpelajar mulai menyadari bahwa ketertinggalan dan ketidakadilan tidak cukup dihadapi melalui perlawanan setempat. Diperlukan organisasi yang mampu menyuarakan kepentingan masyarakat secara lebih luas.</p>
-   <p>Budi Utomo berdiri pada 20 Mei 1908 dan sering diperingati sebagai tonggak Kebangkitan Nasional. Organisasi ini pada awalnya berfokus pada pendidikan dan kemajuan sosial, terutama di kalangan masyarakat Jawa dan Madura. Setelah itu berkembang organisasi lain dengan jangkauan dan gagasan yang berbeda, seperti Sarekat Islam, Indische Partij, Muhammadiyah, serta organisasi kepemudaan.</p>
-  </div>
-  <div class="image-grid">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-3c8fd4cb-7a31-4be8-9264-bcdf415def57.jpg" alt="Tokoh organisasi Budi Utomo" loading="lazy"></div><figcaption>Budi Utomo menjadi salah satu tonggak perkembangan organisasi modern.</figcaption></figure>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-a697faf1-547d-4c92-83fe-8d55f2680e31.jpg" alt="Dokumentasi Sarekat Islam" loading="lazy"></div><figcaption>Sarekat Islam berkembang sebagai organisasi dengan basis anggota yang luas.</figcaption></figure>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-738c364e-5272-404b-aceb-12a9eda1731c.jpg" alt="Dokumentasi tokoh pergerakan" loading="lazy"></div><figcaption>Gerakan politik dan pers memperluas kritik terhadap kolonialisme.</figcaption></figure>
-  </div>
-  <div class="card">
-   <h3>Sumpah Pemuda, 28 Oktober 1928</h3>
-   <p>Kongres Pemuda II mempertemukan berbagai organisasi pemuda dari latar daerah yang berbeda. Dalam kongres tersebut, para peserta menyatakan tekad untuk bertumpah darah satu, berbangsa satu, dan menjunjung bahasa persatuan, yaitu Indonesia. Ikrar ini dikenal sebagai Sumpah Pemuda.</p>
-   <p>Makna penting Sumpah Pemuda bukan sekadar rumusan tiga kalimat. Peristiwa ini menunjukkan kesediaan kelompok-kelompok pemuda untuk menempatkan identitas kebangsaan di atas perbedaan daerah. Bahasa Indonesia kemudian menjadi sarana komunikasi dan simbol persatuan yang sangat penting dalam pembentukan bangsa.</p>
-   <div class="note">Persatuan nasional tidak terbentuk secara otomatis. Ia dibangun melalui pertemuan, perdebatan, kerja organisasi, dan kesediaan untuk bekerja sama melampaui perbedaan.</div>
-  </div>
- </section>
-
- <section id="jepang">
-  <div class="section-head"><div class="kicker">04 · 1942–1945</div><h2>Pendudukan Jepang dan Persiapan Kemerdekaan</h2>
-   <p>Berakhirnya kekuasaan Belanda pada 1942 tidak berarti rakyat langsung memperoleh kebebasan.</p></div>
-  <div class="card split">
-   <div><p>Jepang menduduki Hindia Belanda pada 1942 setelah serangkaian operasi militer dalam Perang Dunia II. Pemerintah kolonial Belanda menyerah kepada Jepang pada Maret 1942. Pada awal kedatangannya, Jepang menggunakan propaganda sebagai “saudara tua” Asia dan menjanjikan pembebasan dari kolonialisme Barat.</p>
-   <p>Dalam kenyataannya, pemerintahan militer Jepang menerapkan kontrol ketat, mengerahkan sumber daya untuk kebutuhan perang, melakukan sensor, dan memobilisasi penduduk. Romusha, yaitu pengerahan tenaga kerja paksa, menyebabkan penderitaan besar. Kekurangan pangan, penyakit, dan kekerasan juga dialami masyarakat di berbagai daerah.</p>
-   <p>Meski demikian, masa pendudukan turut mengubah situasi politik. Sejumlah tokoh Indonesia memperoleh ruang terbatas untuk berorganisasi dan berpidato, sementara pemuda mendapat pengalaman dalam organisasi semi-militer. Pengalaman tersebut kemudian menjadi salah satu unsur dalam dinamika menjelang kemerdekaan.</p></div>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-739ac2f0-bb3c-4685-b8a5-aa8db52c871b.jpg" alt="Dokumentasi pendudukan Jepang di Indonesia" loading="lazy"></div><figcaption>Pendudukan Jepang berlangsung pada 1942 hingga 1945.</figcaption></figure>
-  </div>
-  <div class="two-col">
-   <article class="mini-card"><span class="pill">BPUPKI</span><h3>Membahas dasar dan rancangan negara</h3><p>BPUPKI dibentuk pada 1945 untuk menyelidiki dan mempersiapkan hal-hal penting bagi kemerdekaan. Sidangnya membahas dasar negara, bentuk negara, wilayah, serta rancangan Undang-Undang Dasar. Dalam sidang inilah berbagai gagasan tentang dasar negara dikemukakan, termasuk pidato Soekarno pada 1 Juni 1945.</p></article>
-   <article class="mini-card"><span class="pill">PPKI</span><h3>Menetapkan perangkat awal negara</h3><p>Setelah BPUPKI dibubarkan, PPKI dibentuk untuk melanjutkan persiapan kemerdekaan. Sesudah Proklamasi, PPKI bersidang pada 18 Agustus 1945 dan mengesahkan UUD 1945 serta memilih Soekarno sebagai Presiden dan Mohammad Hatta sebagai Wakil Presiden.</p></article>
-  </div>
- </section>
-
- <section id="proklamasi">
-  <div class="section-head"><div class="kicker">05 · 16–18 Agustus 1945</div><h2>Proklamasi Kemerdekaan Indonesia</h2>
-   <p>Kesempatan politik setelah Jepang menyerah kepada Sekutu mendorong para pemimpin Indonesia mengambil keputusan penting.</p></div>
-  <div class="card">
-   <h3>Peristiwa Rengasdengklok</h3>
-   <p>Pada 15 Agustus 1945, Jepang menyatakan menerima syarat penyerahan kepada Sekutu. Berita kekalahan Jepang menimbulkan perbedaan pendapat di kalangan pemimpin Indonesia. Golongan muda mendesak agar kemerdekaan segera diproklamasikan atas kekuatan bangsa Indonesia sendiri, tanpa menunggu keputusan atau proses yang melibatkan Jepang.</p>
-   <p>Pada 16 Agustus 1945, Soekarno dan Mohammad Hatta dibawa oleh sejumlah pemuda ke Rengasdengklok, Karawang. Tujuannya adalah menjauhkan keduanya dari pengaruh Jepang dan mendesak percepatan proklamasi. Setelah tercapai kesepakatan melalui pertemuan dengan Ahmad Soebardjo, Soekarno dan Hatta kembali ke Jakarta.</p>
-   <h3>Perumusan teks proklamasi</h3>
-   <p>Pada malam 16 Agustus hingga dini hari 17 Agustus 1945, rumusan proklamasi disusun di rumah Laksamana Tadashi Maeda di Jakarta. Soekarno, Mohammad Hatta, dan Ahmad Soebardjo berperan dalam perumusan. Naskah tulisan tangan Soekarno kemudian diketik oleh Sayuti Melik, dengan beberapa perubahan ejaan dan redaksi.</p>
-  </div>
-  <div class="quote">
-   <h3>P R O K L A M A S I</h3>
-   <div class="text">Kami bangsa Indonesia dengan ini menjatakan Kemerdekaan Indonesia.<br><br>
-   Hal-hal jang mengenai pemindahan kekoeasaan d.l.l., diselenggarakan dengan tjara seksama dan dalam tempo jang sesingkat-singkatnja.</div>
-   <small>Djakarta, hari 17 boelan 8 tahoen 05<br>Atas nama bangsa Indonesia<br><strong>Soekarno / Hatta</strong></small>
-  </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg" alt="Soekarno membacakan teks proklamasi" loading="lazy"></div><figcaption>Soekarno membacakan Proklamasi pada 17 Agustus 1945.</figcaption></figure>
-   <div><h3>17 Agustus 1945, pukul 10.00 WIB</h3><p>Proklamasi dibacakan oleh Soekarno di kediamannya, Jalan Pegangsaan Timur No. 56, Jakarta. Mohammad Hatta mendampingi dan ikut menandatangani naskah atas nama bangsa Indonesia. Setelah pembacaan teks, bendera Merah Putih dikibarkan dengan diiringi lagu “Indonesia Raya”.</p><p>Berita kemerdekaan kemudian disebarkan melalui kantor berita, radio, surat kabar, utusan, dan jaringan masyarakat. Penyebaran berita tidak berlangsung serentak karena keterbatasan komunikasi dan pengawasan militer Jepang. Namun, kabar proklamasi segera menyebar ke berbagai wilayah dan mendorong pembentukan pemerintahan serta dukungan rakyat.</p><div class="note"><strong>Arti Proklamasi:</strong> pernyataan kepada rakyat Indonesia dan dunia bahwa kekuasaan negara Indonesia yang merdeka telah dimulai. Proklamasi menjadi dasar politik dan moral bagi pembentukan pemerintahan Indonesia.</div></div>
-  </div>
- </section>
-
- <section id="revolusi">
-  <div class="section-head"><div class="kicker">06 · 1945–1949</div><h2>Mempertahankan Kemerdekaan: Revolusi Fisik dan Diplomasi</h2>
-   <p>Setelah proklamasi, kedaulatan Indonesia masih menghadapi ancaman dan harus dipertahankan melalui berbagai cara.</p></div>
-  <div class="card">
-   <p>Kedatangan pasukan Sekutu ke Indonesia setelah Perang Dunia II disertai tugas melucuti tentara Jepang dan mengurus tawanan perang. Namun, pasukan Belanda yang membonceng Sekutu berupaya memulihkan kekuasaan kolonial. Hal ini memicu konflik dengan Republik Indonesia yang baru berdiri.</p>
-   <p>Perlawanan berlangsung dalam bentuk pertempuran bersenjata, pengorganisasian pemerintahan, perjuangan diplomatik, serta dukungan masyarakat. Di sejumlah daerah, rakyat dan tentara menghadapi keterbatasan persenjataan dan logistik, tetapi tetap berusaha mempertahankan kemerdekaan.</p>
-  </div>
-  <div class="two-col">
-   <article class="mini-card"><span class="pill">Perjuangan bersenjata</span><h3>Pertempuran Surabaya</h3><p>Pada November 1945, ketegangan di Surabaya berkembang menjadi pertempuran besar antara rakyat dan pasukan Inggris. Perlawanan pada 10 November kemudian dikenang sebagai Hari Pahlawan. Peristiwa ini memperlihatkan kuatnya mobilisasi rakyat dalam mempertahankan kemerdekaan.</p></article>
-   <article class="mini-card"><span class="pill">Perjuangan bersenjata</span><h3>Bandung Lautan Api</h3><p>Pada Maret 1946, pejuang dan penduduk meninggalkan serta membumihanguskan sebagian wilayah Bandung selatan agar tidak dimanfaatkan oleh pihak lawan. Peristiwa ini menjadi simbol pengorbanan dalam strategi mempertahankan wilayah Republik.</p></article>
-   <article class="mini-card"><span class="pill">Diplomasi</span><h3>Perjanjian Linggarjati</h3><p>Perundingan Linggarjati menghasilkan kesepakatan pada 1946 yang mengakui secara de facto kekuasaan Republik atas Jawa, Madura, dan Sumatra. Perjanjian ini menjadi langkah diplomasi, tetapi perbedaan penafsiran dan kepentingan membuat hubungan kedua pihak tetap tegang.</p></article>
-   <article class="mini-card"><span class="pill">Diplomasi dan konflik</span><h3>Agresi Militer dan Roem–Royen</h3><p>Belanda melancarkan agresi militer pada 1947 dan 1948. Setelah serangan 1948, sejumlah pemimpin Republik ditangkap dan Yogyakarta diduduki. Perlawanan gerilya serta tekanan internasional mendorong perundingan Roem–Royen pada 1949 dan membuka jalan menuju Konferensi Meja Bundar.</p></article>
-  </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-aeef3384-fc37-4658-bd6c-33fc286aef3f.jpg" alt="Jenderal Soedirman" loading="lazy"></div><figcaption>Jenderal Soedirman memimpin perjuangan gerilya pada masa revolusi.</figcaption></figure>
-   <div><h3>Perang gerilya dan diplomasi internasional</h3><p>Jenderal Soedirman memimpin perang gerilya meskipun kondisi kesehatannya terganggu. Strategi bergerak dan memanfaatkan dukungan rakyat membantu menunjukkan bahwa Republik masih ada dan terus melakukan perlawanan. Pada saat yang sama, diplomat Indonesia membawa persoalan Indonesia ke forum internasional, termasuk Perserikatan Bangsa-Bangsa.</p><p>Konferensi Meja Bundar berlangsung di Den Haag pada 1949. Hasilnya, Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat pada 27 Desember 1949, dengan sejumlah persoalan yang belum selesai, termasuk status Papua Barat. Pada 1950, Indonesia kembali menjadi Negara Kesatuan Republik Indonesia.</p></div>
-  </div>
- </section>
-
- <section id="indonesia">
-  <div class="section-head"><div class="kicker">07 · Setelah pengakuan kedaulatan</div><h2>Indonesia Setelah Merdeka: Orde Lama, Orde Baru, dan Reformasi</h2>
-   <p>Kemerdekaan membuka babak baru: membangun pemerintahan, menyusun sistem politik, memperkuat ekonomi, dan menjaga persatuan.</p></div>
-  <div class="card">
-   <h3>Orde Lama (1945–1966)</h3>
-   <p>Masa pemerintahan Presiden Soekarno ditandai oleh upaya membangun identitas negara, menyatukan wilayah, dan menentukan arah politik serta ekonomi. Indonesia menjalankan politik luar negeri bebas aktif dan menjadi salah satu pelopor Konferensi Asia Afrika di Bandung pada 1955. Konferensi tersebut mempertemukan negara-negara Asia dan Afrika yang menentang kolonialisme serta mendukung kerja sama internasional.</p>
-   <p>Dalam negeri, Indonesia mengalami perubahan sistem politik. Setelah masa demokrasi parlementer, Presiden Soekarno mengeluarkan Dekrit Presiden 5 Juli 1959 yang memberlakukan kembali UUD 1945. Periode berikutnya dikenal sebagai Demokrasi Terpimpin. Pada masa ini terjadi ketegangan politik, persoalan ekonomi, dan konflik yang memuncak pada krisis 1965–1966. Peralihan kekuasaan kemudian membawa Indonesia memasuki masa Orde Baru.</p>
-  </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-a7ede48c-41ee-4052-a822-781f4b069b68.jpg" alt="Presiden Soekarno" loading="lazy"></div><figcaption>Soekarno, Presiden pertama Republik Indonesia.</figcaption></figure>
-   <div><h3>Orde Baru (1966–1998)</h3><p>Pemerintahan Orde Baru di bawah Presiden Soeharto menekankan stabilitas politik dan pembangunan ekonomi. Pemerintah menjalankan program pembangunan jangka panjang, memperluas infrastruktur, dan mendorong peningkatan produksi pertanian. Pada beberapa periode, pertumbuhan ekonomi meningkat dan akses pendidikan serta layanan publik berkembang.</p><p>Namun, pembangunan tersebut berlangsung bersama pembatasan kebebasan politik, pengendalian pers, dominasi kekuasaan, pelanggaran hak asasi manusia, serta praktik korupsi, kolusi, dan nepotisme (KKN). Ketergantungan ekonomi pada utang dan kerentanan sistem keuangan ikut memperberat dampak krisis moneter Asia 1997–1998.</p></div>
-  </div>
-  <div class="card split">
-   <div><h3>Reformasi 1998</h3><p>Krisis ekonomi yang meluas menimbulkan kenaikan harga, pengangguran, dan ketidakpuasan masyarakat. Mahasiswa, kelompok masyarakat sipil, dan berbagai unsur masyarakat menyuarakan tuntutan perubahan. Tuntutan reformasi meliputi pemberantasan KKN, penegakan hukum, pembatasan kekuasaan presiden, kebebasan pers, dan demokratisasi.</p><p>Pada 21 Mei 1998, Soeharto mengundurkan diri dan digantikan oleh Wakil Presiden B. J. Habibie. Era Reformasi kemudian ditandai oleh pemilu yang lebih kompetitif, perubahan UUD 1945, penguatan lembaga demokrasi, otonomi daerah, serta kebebasan pers yang lebih luas. Reformasi membawa kemajuan, tetapi tantangan seperti korupsi, ketimpangan, dan kualitas penegakan hukum tetap perlu diatasi.</p></div>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-21cff9d4-ccbb-4b32-8ed0-d28b0b505e29.jpg" alt="Aksi mahasiswa pada masa Reformasi 1998" loading="lazy"></div><figcaption>Gerakan mahasiswa menjadi salah satu kekuatan penting dalam Reformasi 1998.</figcaption></figure>
-  </div>
-  <div class="card">
-   <h3>Indonesia pada masa kini</h3>
-   <p>Indonesia masa kini merupakan negara demokrasi berbentuk republik dengan sistem presidensial. Pemilihan umum menjadi sarana pergantian kepemimpinan, sedangkan lembaga negara menjalankan fungsi pemerintahan, legislasi, pengawasan, dan peradilan sesuai konstitusi. Indonesia juga berperan dalam kerja sama regional melalui ASEAN dan dalam berbagai forum internasional.</p>
-   <p>Pada periode 2024–2029, pemerintahan nasional dipimpin Presiden Prabowo Subianto dan Wakil Presiden Gibran Rakabuming Raka. Berbagai agenda publik mencakup pembangunan sumber daya manusia, ketahanan pangan dan energi, infrastruktur, pengurangan kemiskinan, serta peningkatan kualitas layanan publik. Penilaian terhadap kebijakan-kebijakan tersebut perlu didasarkan pada data, pelaksanaan, dampak, dan pengawasan masyarakat.</p>
-   <p>Tantangan Indonesia tidak berhenti pada pembangunan ekonomi. Persatuan di tengah keberagaman, kualitas pendidikan, pemerataan kesempatan, perlindungan lingkungan, pemberantasan korupsi, dan penghormatan terhadap hak warga negara merupakan bagian penting dari pekerjaan membangun negara merdeka.</p>
-  </div>
- </section>
-
- <section id="tokoh">
-  <div class="section-head"><div class="kicker">08 · Tokoh dan peran</div><h2>Tokoh Penting dalam Perjalanan Kemerdekaan</h2>
-   <p>Kemerdekaan tidak diperjuangkan oleh satu atau dua orang saja. Tokoh-tokoh berikut mewakili sebagian peran penting dalam proses sejarah.</p></div>
-  <div class="person-grid">
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-05866aa4-d584-420d-9a6e-6d7ad19105ac.jpg" alt="Soekarno" loading="lazy"></div><div><h3>Soekarno</h3><p>Proklamator dan Presiden pertama RI. Berperan dalam perumusan gagasan dasar negara, pembacaan Proklamasi, dan pembentukan identitas politik Indonesia.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-a03aac65-6d66-49cd-b0bc-d1dd2d80c234.jpg" alt="Mohammad Hatta" loading="lazy"></div><div><h3>Mohammad Hatta</h3><p>Proklamator, tokoh pergerakan, dan Wakil Presiden pertama. Berperan dalam diplomasi, perumusan proklamasi, serta pembangunan awal pemerintahan.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-d294131e-da2c-4aa7-b5c2-b8dbfeb8ad3a.jpg" alt="Jenderal Soedirman" loading="lazy"></div><div><h3>Jenderal Soedirman</h3><p>Panglima Besar TNI yang memimpin perjuangan gerilya untuk mempertahankan keberadaan Republik pada masa revolusi.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-6f56025f-b8be-4e78-85a2-7ab053fba0c5.jpg" alt="Ahmad Soebardjo" loading="lazy"></div><div><h3>Ahmad Soebardjo</h3><p>Tokoh diplomasi dan pergerakan yang membantu menjembatani perbedaan pendapat golongan muda dan tua menjelang Proklamasi.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-bae8dc2a-59f3-45b7-bf52-3392817b4f82.jpg" alt="Sayuti Melik" loading="lazy"></div><div><h3>Sayuti Melik</h3><p>Mengetik naskah Proklamasi yang telah dirumuskan, dengan beberapa perubahan teknis dari naskah tulisan tangan.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-f7f8c8fb-6a3a-4917-9670-da421901740a.jpg" alt="Sutan Sjahrir" loading="lazy"></div><div><h3>Sutan Sjahrir</h3><p>Tokoh pergerakan dan Perdana Menteri awal Republik. Mendorong strategi diplomasi serta perjuangan melalui jalur politik.</p></div></article>
-  </div>
-  <div class="note"><strong>Catatan:</strong> daftar ini bukan daftar lengkap. Perjuangan kemerdekaan juga melibatkan tokoh perempuan, pemimpin daerah, laskar, diplomat, wartawan, buruh, petani, pelajar, dan masyarakat biasa di seluruh Nusantara.</div>
- </section>
-
- <section id="linimasa">
-  <div class="section-head"><div class="kicker">09 · Ringkasan kronologis</div><h2>Linimasa Perjalanan Bangsa Indonesia</h2>
-   <p>Peristiwa penting dari masa perdagangan kolonial hingga perkembangan negara modern.</p></div>
-  <div class="timeline">
-   <article class="event"><time>1511</time><p>Portugis menguasai Malaka dan memperluas pengaruh dalam perdagangan Asia Tenggara.</p></article>
-   <article class="event"><time>1596</time><p>Ekspedisi Belanda tiba di Banten; persaingan dagang Eropa di Nusantara semakin berkembang.</p></article>
-   <article class="event"><time>1602</time><p>VOC didirikan sebagai perusahaan dagang Belanda dengan hak istimewa.</p></article>
-   <article class="event"><time>1799</time><p>VOC dibubarkan; aset dan wilayah kekuasaannya diambil alih pemerintah Belanda.</p></article>
-   <article class="event"><time>1830</time><p>Sistem Tanam Paksa mulai diterapkan di Hindia Belanda.</p></article>
-   <article class="event"><time>20 Mei 1908</time><p>Budi Utomo berdiri dan kemudian diperingati sebagai tonggak Kebangkitan Nasional.</p></article>
-   <article class="event"><time>28 Oktober 1928</time><p>Kongres Pemuda II melahirkan ikrar Sumpah Pemuda.</p></article>
-   <article class="event"><time>1942</time><p>Jepang menduduki Hindia Belanda setelah Belanda menyerah.</p></article>
-   <article class="event"><time>29 April–Juni 1945</time><p>BPUPKI mengadakan sidang untuk membahas dasar dan rancangan negara.</p></article>
-   <article class="event"><time>7 Agustus 1945</time><p>PPKI dibentuk untuk melanjutkan persiapan kemerdekaan.</p></article>
-   <article class="event"><time>16 Agustus 1945</time><p>Peristiwa Rengasdengklok berlangsung; perumusan teks Proklamasi dilakukan pada malam harinya.</p></article>
-   <article class="event"><time>17 Agustus 1945</time><p>Soekarno membacakan Proklamasi Kemerdekaan Indonesia di Jakarta.</p></article>
-   <article class="event"><time>18 Agustus 1945</time><p>PPKI mengesahkan UUD 1945 dan memilih Soekarno serta Mohammad Hatta sebagai Presiden dan Wakil Presiden.</p></article>
-   <article class="event"><time>10 November 1945</time><p>Pertempuran besar terjadi di Surabaya; tanggal ini diperingati sebagai Hari Pahlawan.</p></article>
-   <article class="event"><time>1947–1948</time><p>Belanda melancarkan Agresi Militer I dan II terhadap Republik Indonesia.</p></article>
-   <article class="event"><time>27 Desember 1949</time><p>Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat.</p></article>
-   <article class="event"><time>17 Agustus 1950</time><p>Indonesia kembali menjadi Negara Kesatuan Republik Indonesia.</p></article>
-   <article class="event"><time>1955</time><p>Konferensi Asia Afrika diselenggarakan di Bandung.</p></article>
-   <article class="event"><time>5 Juli 1959</time><p>Dekrit Presiden memberlakukan kembali UUD 1945.</p></article>
-   <article class="event"><time>1966–1998</time><p>Masa Orde Baru di bawah pemerintahan Soeharto.</p></article>
-   <article class="event"><time>21 Mei 1998</time><p>Soeharto mengundurkan diri; Indonesia memasuki era Reformasi.</p></article>
-   <article class="event"><time>1999 dan seterusnya</time><p>Pemilu demokratis, perubahan konstitusi, dan penguatan lembaga demokrasi berlangsung pada era Reformasi.</p></article>
-   <article class="event"><time>2024–2029</time><p>Periode pemerintahan Presiden Prabowo Subianto dan Wakil Presiden Gibran Rakabuming Raka.</p></article>
-  </div>
- </section>
-
- <section id="makna">
-  <div class="section-head"><div class="kicker">10 · Refleksi</div><h2>Makna Kemerdekaan bagi Generasi Sekarang</h2></div>
-  <div class="card">
-   <p>Kemerdekaan bukan hanya bebas dari pemerintahan kolonial. Kemerdekaan juga berarti kemampuan suatu bangsa menentukan masa depannya, membuat hukum sendiri, mengelola sumber daya, dan melindungi hak warga negara. Kedaulatan harus diikuti tanggung jawab untuk membangun kehidupan bersama yang adil dan bermartabat.</p>
-   <p>Bagi generasi muda, memahami sejarah berarti belajar memeriksa informasi, menghargai perbedaan, berpikir kritis, menjaga persatuan, dan berpartisipasi secara bertanggung jawab. Menghormati perjuangan masa lalu bukan berarti menganggap semua keputusan pada masa lalu sempurna. Sejarah justru membantu kita memahami keberhasilan, kesalahan, serta akibat dari pilihan-pilihan yang pernah diambil.</p>
-   <div class="note"><strong>Kesimpulan:</strong> kemerdekaan Indonesia lahir dari perjuangan panjang dan beragam. Tugas generasi berikutnya adalah mengisi kemerdekaan dengan ilmu pengetahuan, keadilan, persatuan, demokrasi, dan kerja nyata bagi masyarakat.</div>
-  </div>
- </section>
-
- <section id="sumber">
-  <div class="section-head"><div class="kicker">11 · Bacaan lanjutan</div><h2>Sumber dan Referensi</h2><p>Untuk pendalaman, bandingkan beberapa sumber sejarah dan periksa konteks setiap peristiwa.</p></div>
-  <div class="card sources">
-   <ul style="padding-left:22px;line-height:2">
-    <li><a href="https://www.anri.go.id/" target="_blank" rel="noopener">Arsip Nasional Republik Indonesia (ANRI)</a> — arsip dan dokumentasi sejarah.</li>
-    <li><a href="https://kebudayaan.kemdikbud.go.id/" target="_blank" rel="noopener">Direktorat Jenderal Kebudayaan</a> — informasi sejarah dan warisan budaya.</li>
-    <li><a href="https://www.perpusnas.go.id/" target="_blank" rel="noopener">Perpustakaan Nasional Republik Indonesia</a> — koleksi pustaka dan sumber sejarah.</li>
-    <li><a href="https://www.mpr.go.id/" target="_blank" rel="noopener">Majelis Permusyawaratan Rakyat</a> — informasi konstitusi dan ketatanegaraan.</li>
-    <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> — dokumentasi visual; periksa keterangan dan lisensi masing-masing berkas.</li>
-   </ul>
-  </div>
- </section>
-</main>
-
-<footer>
- <p><strong>Sejarah Indonesia</strong> - Website yang berisi perjalan indonesia dari awal hingga sekarang.</p>
- <p>Mengenal masa lalu untuk memahami perjalanan bangsa dan mengambil pelajaran bagi masa depan.</p>
- <p> Project Ke 1 - Sejarah Indonesia Secara Ringkas.</p>
-</footer>
+<!-- =====================================================
+     FUNGSI CADANGAN GAMBAR
+     ===================================================== -->
 <script>
-const menuBtn=document.getElementById('menuBtn');
-const nav=document.getElementById('mainNav');
-menuBtn.addEventListener('click',()=>{
- const open=nav.classList.toggle('open');
- menuBtn.setAttribute('aria-expanded',String(open));
-});
-nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
- nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');
-}));
+function imgFallback(img){
+  img.onerror = null;
+  var name = img.getAttribute('data-name') || '?';
+  var initials = name.trim().split(/\s+/).map(function(w){ return w[0]; })
+                     .slice(0,2).join('').toUpperCase();
+  var svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">' +
+      '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+        '<stop offset="0" stop-color="#22d3ee"/>' +
+        '<stop offset="1" stop-color="#a855f7"/>' +
+      '</linearGradient></defs>' +
+      '<rect width="400" height="400" fill="url(#g)"/>' +
+      '<text x="50%" y="50%" dy=".35em" text-anchor="middle" ' +
+        'font-family="Arial, sans-serif" font-size="150" font-weight="bold" ' +
+        'fill="#0b1120">' + initials + '</text>' +
+    '</svg>';
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
 </script>
+  <!-- Bar progres scroll -->
+<div id="progress"></div>
+
+<!-- =====================================================
+     NAVBAR
+     ===================================================== -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="logo">
+      <span class="">Sejarah Teknologi</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#pilar">Pilar</a></li>
+      <li><a href="#tokoh">Tokoh</a></li>
+      <li><a href="#sejarah">Sejarah</a></li>
+      <li><a href="#kesimpulan">Kesimpulan</a></li>
+    </ul>
+
+    <button class="burger" id="burger" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- =====================================================
+     HERO
+     ===================================================== -->
+<header class="hero" id="hero">
+  <div class="hero-inner">
+    <div class=""><span class=""></span></div>
+
+    <h1>Teknologi Itu <span class="grad-text">Sederhana</span><br>Kalau Dijelaskan dengan Benar</h1>
+
+    <p class="lead">
+      pelajari bagaimana
+      teknologi bekerja, siapa orang di baliknya, dan mengapa hal itu
+      mengubah cara kita hidup.
+    </p>
+
+    <div class="">
+      <a href="#pilar" class=""></a>
+      <a href="#tokoh" class=""></a>
+    </div>
+  </div>
+</header>
+  <!-- =====================================================
+     SECTION 1 — TENTANG
+     ===================================================== -->
+<section id="tentang">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Pengantar</span>
+      <h2 class="section-title">Apa Itu Teknologi, Sebenarnya?</h2>
+      <p class="section-desc">
+        Banyak orang membayangkan teknologi sebagai robot atau layar sentuh.
+        Padahal, teknologi adalah <strong>segala cara yang diciptakan manusia
+        untuk mempermudah pekerjaan</strong>
+      </p>
+    </div>
+
+    <div class="grid">
+      <div class="card reveal">
+        <div class="card-icon">🧠</div>
+        <h3>Teknologi = Cara Berpikir</h3>
+        <p>
+          Sebelum jadi alat, teknologi lahir sebagai gagasan. Ketika manusia
+          menemukan bahwa roda bisa mengangkut beban lebih berat dari punggung,
+          saat itulah teknologi lahir
+        </p>
+        <ul><li>Ide</li><li>Rancangan</li><li>Wujud</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">⚡</div>
+        <h3>Teknologi Mempercepat Segalanya</h3>
+        <p>
+          Komputer generasi pertama butuh berjam-jam untuk menghitung sesuatu
+          yang sekarang diselesaikan ponsel Anda dalam 0,0001 detik. Itulah
+          inti kemajuan: memindahkan pekerjaan lambat ke mesin yang cepat.
+        </p>
+        <ul><li>Kecepatan</li><li>Efisiensi</li><li>Skala</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🌍</div>
+        <h3>Dampaknya Nyata</h3>
+        <p>
+          Teknologi bukan cuma soal gadget. Ia menentukan bagaimana petani
+          memanen, dokter mendiagnosis penyakit, dan bagaimana miliaran orang
+          berbicara satu sama lain setiap hari.
+        </p>
+        <ul><li>Kesehatan</li><li>Pangan</li><li>Pendidikan</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     SECTION 2 — PILAR TEKNOLOGI
+     ===================================================== -->
+<section id="pilar" style="background:linear-gradient(180deg, transparent, rgba(34,211,238,.03), transparent);">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Pilar Utama</span>
+      <h2 class="section-title">6 Teknologi yang Mengubah Dunia</h2>
+      <p class="section-desc">
+        Enam bidang di bawah ini adalah fondasi dari hampir semua inovasi
+        modern. Masing-masing dijelaskan dengan analogi sederhana agar mudah
+        dipahami, meski konsep aslinya sangat kompleks.
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <div class="card reveal">
+        <div class="card-icon">🤖</div>
+        <h3>1. Kecerdasan Buatan (AI)</h3>
+        <p>
+          Bayangkan Anda melatih seorang murid dengan jutaan contoh soal.
+          Setelah cukup banyak melihat pola, ia bisa menjawab soal baru yang
+          belum pernah ia lihat. Itulah AI: <em>mesin yang belajar dari data,
+          bukan dari perintah satu per satu.</em>
+        </p>
+        <ul><li>Machine Learning</li><li>Neural Network</li><li>LLM</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">📡</div>
+        <h3>2. Internet of Things (IoT)</h3>
+        <p>
+          Kulkas, lampu, jam tangan, bahkan sepatu bisa "berbicara" ke
+          internet. Mereka mengirim data (suhu, detak jantung, lokasi) lalu
+          perangkat lain merespons. Hasilnya: rumah dan kota yang bisa
+          mengatur dirinya sendiri.
+        </p>
+        <ul><li>Sensor</li><li>Smart Home</li><li>Smart City</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">☁️</div>
+        <h3>3. Komputasi Awan (Cloud)</h3>
+        <p>
+          Dulu Anda harus membeli komputer mahal untuk menjalankan program
+          berat. Sekarang Anda "menyewa" komputer milik orang lain lewat
+          internet dan membayar sesuai pemakaian
+        </p>
+        <ul><li>Server</li><li>Virtualisasi</li><li>SaaS</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🔗</div>
+        <h3>4. Blockchain</h3>
+        <p>
+          Sebuah buku catatan yang halamannya disalin ke ribuan orang. Jika
+          satu orang mencoba mengubah catatan, salinan lain langsung tidak
+          cocok dan perubahannya ditolak. Inilah dasar mata uang kripto:
+          <em>kepercayaan tanpa perlu pihak ketiga.</em>
+        </p>
+        <ul><li>Desentralisasi</li><li>Hash</li><li>Smart Contract</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🛡️</div>
+        <h3>5. Keamanan Siber</h3>
+        <p>
+          Semakin banyak data kita berpindah ke internet, semakin besar
+          nilainya bagi pencuri. Keamanan siber adalah seni mengunci pintu
+          digital: enkripsi (mengacak data), autentikasi (memastikan
+          identitas), dan pemantauan serangan.
+        </p>
+        <ul><li>Enkripsi</li><li>Firewall</li><li>Zero Trust</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">⚛️</div>
+        <h3>6. Komputasi Kuantum</h3>
+        <p>
+          Komputer biasa memproses bit (0 atau 1). Komputer kuantum memakai
+          <em>qubit</em> yang bisa bernilai 0 <strong>dan</strong> 1 sekaligus.
+          Ibarat membaca seluruh halaman buku secara bersamaan, bukan baris
+          per baris. Ini akan merevolusi obat, material, dan kriptografi.
+        </p>
+        <ul><li>Qubit</li><li>Superposisi</li><li>Entanglement</li></ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- =====================================================
+     SECTION 3 — TOKOH TEKNOLOGI (DENGAN FOTO)
+     ===================================================== -->
+<section id="tokoh">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Orang di Balik Layar</span>
+      <h2 class="section-title">Tokoh-Tokoh yang Membentuk Era Digital</h2>
+      <p class="section-desc">
+        Teknologi tidak tumbuh sendiri. Di balik setiap terobosan ada manusia
+        dengan gagasan besar, kegagalan berulang, dan keberanian untuk
+        mencoba hal yang belum pernah ada.
+      </p>
+    </div>
+
+    <div class="people">
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/member/2026-11-22-356926c4-b091-4b25-913b-5fbad5afc27a.jpg"
+            alt="Ada Lovelace"
+            data-name="Ada Lovelace"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Ada Lovelace</h3>
+        <span class="role">Programmer Pertama · 1815–1852</span>
+        <p>
+          Matematikawan Inggris yang menulis algoritma untuk mesin analitik.
+          Charles Babbage — jauh sebelum komputer listrik ada. Ia adalah orang
+          pertama yang menyadari bahwa mesin bisa mengolah <em>simbol</em>,
+          bukan hanya angka.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-bcf2d35f-56ba-401f-9086-c48c052b0c5f.jpg"
+            alt="Alan Tuoring"
+            data-name="Alan Turing"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Alan Turing</h3>
+        <span class="role">Bapak Ilmu Komputer · 1912–1954</span>
+        <p>
+          Merumuskan konsep "Mesin Turing" yang menjadi dasar semua komputer
+          modern, dan memecahkan sandi Enigma militer Jerman pada Perang Dunia
+          II 
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-bef95620-7f66-4747-888b-860d3f1226dd.jpg"
+            alt="Tim Berners-Lee"
+            data-name="Tim Berners-Lee"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Tim Berners-Lee</h3>
+        <span class="role">Penemu World Wide Web · 1955</span>
+        <p>
+          Pada 1989 ia menciptakan WWW di CERN: sistem yang menghubungkan
+          dokumen satu dengan lainnya lewat tautan. Ia memilih <strong>tidak
+          mempatenkan</strong> temuannya, sehingga internet bisa tumbuh bebas
+          dan terbuka untuk seluruh dunia.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-9fcba203-eabd-4189-afe2-7000c75880df.jpg"
+            alt="Steve Jobs"
+            data-name="Steve Jobs"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Steve Jobs</h3>
+        <span class="role">Pendiri Apple · 1955–2011</span>
+        <p>
+          Bukan insinyur terhebat, tapi seorang visioner soal <em>pengalaman
+          pengguna</em>. Lewat Macintosh, iPod, dan iPhone, ia membuktikan
+          bahwa teknologi hebat adalah teknologi yang tidak perlu diajari
+          cara memakainya.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-0972b6a8-9b02-4097-89ce-2d8cbcea17a8.jpg"
+            alt="Bill Gates"
+            data-name="Bill Gates"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Bill Gates</h3>
+        <span class="role">Pendiri Microsoft · 1955</span>
+        <p>
+          Gagasannya sederhana namun revolusioner: setiap rumah harus punya
+          komputer. Dengan MS-DOS dan Windows, ia membuat sistem operasi yang
+          dipakai miliaran orang, lalu mengalihkan fokusnya ke filantropi
+          kesehatan global.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-d7e4e9c1-2e22-40f7-bfda-596483aec68c.jpg"
+            alt="Elon Musk"
+            data-name="Elon Musk"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Elon Musk</h3>
+        <span class="role">CEO Tesla & SpaceX · 1971</span>
+        <p>
+          Mendorong dua industri yang dianggap mustahil: mobil listrik yang
+          layak dipakai sehari-hari (Tesla) dan roket yang bisa dipakai ulang
+          (SpaceX). Ia membuktikan bahwa ambisi besar bisa dieksekusi dengan
+          rekayasa yang disiplin.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     SECTION 4 — SEJARAH (TIMELINE)
+     ===================================================== -->
+<section id="sejarah" style="background:linear-gradient(180deg, transparent, rgba(168,85,247,.04), transparent);">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Perjalanan Waktu</span>
+      <h2 class="section-title">Sejarah Singkat Revolusi Digital</h2>
+      <p class="section-desc">
+        Dalam kurang dari 80 tahun, kita berpindah dari ruangan berisi ribuan
+        tabung vakum ke komputer seukuran telapak tangan yang lebih kuat dari
+        seluruh pusat komputasi NASA saat misi Apollo.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="tl-item reveal">
+        <span class="tl-year">1946</span>
+        <h4>ENIAC — Komputer Elektronik Serbaguna Pertama</h4>
+        <p>
+          Beratnya 27 ton, memenuhi satu ruangan, dan menghabiskan daya
+          sebesar 150 kW. Tujuannya: menghitung tabel lintasan artileri.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">1969</span>
+        <h4>ARPANET — Cikal Bakal Internet</h4>
+        <p>
+          Pesan pertama yang dikirim antar komputer hanya berbunyi "LO"
+          (gagal di tengah jalan sebelum mengetik "LOGIN"). Dari sinilah
+          jaringan internet dunia berkembang.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">1971</span>
+        <h4>Mikroprosesor Intel 4004</h4>
+        <p>
+          Seluruh otak komputer dipadatkan ke satu keping silikon kecil.
+          Inilah titik balik yang membuat komputer bisa dibuat murah dan
+          massal.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">1989</span>
+        <h4>World Wide Web Lahir</h4>
+        <p>
+          Tim Berners-Lee menggabungkan HTTP, HTML, dan URL menjadi satu
+          sistem. Internet berubah dari alat militer/akademik menjadi ruang
+          publik global.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">2007</span>
+        <h4>iPhone — Komputer di Kantong</h4>
+        <p>
+          Smartphone layar sentuh mengubah cara manusia berkomunikasi,
+          berbelanja, bekerja, dan menghibur diri. Ribuan industri lahir
+          dan mati karena satu perangkat ini.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">2012</span>
+        <h4>Ledakan Deep Learning</h4>
+        <p>
+          Jaringan saraf tiruan "AlexNet" menghancurkan rekor pengenalan
+          gambar. Sejak saat itu AI berhenti jadi teori dan mulai masuk ke
+          produk sehari-hari.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">2022 →</span>
+        <h4>Era AI Generatif</h4>
+        <p>
+          Model bahasa besar mampu menulis, menerjemahkan, membuat gambar,
+          dan menulis kode. Komputer kini tidak hanya menghitung — ia
+          "memahami" bahasa manusia.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- =====================================================
+     SECTION 5 — KESIMPULAN
+     ===================================================== -->
+<section id="kesimpulan" style="background:linear-gradient(180deg, transparent, rgba(34,211,238,.05), transparent);">
+  <div class="container">
+    <div class="reveal" style="max-width:820px; margin:0 auto; text-align:center;">
+      <span class="eyebrow">Kesimpulan</span>
+      <h2 class="section-title">Teknologi Bukan Tujuan, Tapi Alat</h2>
+
+      <p class="section-desc" style="margin-bottom:22px;">
+        Dari seluruh perjalanan yang kita lihat — mulai dari roda, komputer
+        raksasa, internet, hingga kecerdasan buatan — satu hal tetap sama:
+        <strong>teknologi pada dasarnya adalah cara manusia memperluas
+        kemampuannya.</strong>
+      </p>
+
+      <p style="color:var(--muted); font-size:1.02rem; margin-bottom:36px;">
+        Ia bukan monster yang akan menggantikan kita, bukan pula dewa yang
+        harus disembah. Ia adalah cermin dari niat manusia: bisa menjadi alat
+        penyembuh atau senjata, tergantung siapa yang memegangnya. Karena itu,
+        memahami teknologi bukan lagi pilihan, melainkan keharusan agar kita
+        tidak sekadar menjadi penonton di era yang kita sendiri ciptakan.
+      </p>
+
+      <div style="display:inline-block; padding:22px 30px; border-radius:16px; background:rgba(34,211,238,.07); border:1px solid rgba(34,211,238,.25);">
+        <p style="margin:0; font-weight:600; color:var(--text); line-height:1.7;">
+          “Masa depan bukan tentang apa yang diciptakan mesin,<br>
+          tapi tentang apa yang dipilih manusia untuk dilakukan dengannya.”
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     FOOTER
+     ===================================================== -->
+
+  <div class="copyright">
+    Project Ke 2 - Semua foto tokoh berasal dari google.
+  </div>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+<script>
+/* -----------------------------------------------------
+   1. BUKA/TUTUP MENU DI LAYAR KECIL
+   ----------------------------------------------------- */
+const burger    = document.getElementById('burger');
+const navLinks  = document.getElementById('navLinks');
+
+burger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+
+/* -----------------------------------------------------
+   2. BAR PROGRES SCROLL
+   ----------------------------------------------------- */
+const progressBar = document.getElementById('progress');
+
+window.addEventListener('scroll', () => {
+  const scrollTop  = window.scrollY;
+  const docHeight  = document.documentElement.scrollHeight - window.innerHeight;
+  const percent    = docHeight > 2 ? (scrollTop / docHeight) * 100 : 0;
+  progressBar.style.width = percent + '%';
+});
+
+
+/* -----------------------------------------------------
+   3. ANIMASI REVEAL SAAT DI-SCROLL
+   ----------------------------------------------------- */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.20,
+  rootMargin: '0px 0px -60px 0px'
+});
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+
+/* -----------------------------------------------------
+   4. SOROT LINK NAVBAR SESUAI SECTION
+   ----------------------------------------------------- */
+const sections = document.querySelectorAll('section[id]');
+const navItems = document.querySelectorAll('.nav-links a');
+
+const activeObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.getAttribute('id');
+      navItems.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    }
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+
+sections.forEach(sec => activeObserver.observe(sec));
+</script>
+
 </body>
 </html>
