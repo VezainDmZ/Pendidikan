@@ -1,512 +1,1160 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bola Voli — Pengertian, Sejarah & Tokohnya</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title> Teknologi 2 </title>
+<meta name="description" content="Website edukasi teknologi: pilar teknologi modern, tokoh-tokoh dunia, dan sejarah perkembangan teknologi." />
+
+<!-- ============ FONT ============ -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
 <style>
-  :root{
-    --navy:#0b1f3a; --navy2:#122b4e; --orange:#ff6b35; --yellow:#ffd166;
-    --light:#f6f8fc; --text:#22334d; --muted:#5b6b84; --radius:18px;
-    --shadow:0 10px 30px rgba(11,31,58,.12);
+/* =========================================================
+   1. VARIABEL WARNA
+   ========================================================= */
+:root{
+  --bg:        #070b14;
+  --bg-soft:   #0d1424;
+  --line:      #1e2a45;
+  --text:      #e6edf8;
+  --muted:     #93a3bd;
+  --cyan:      #22d3ee;
+  --purple:    #a855f7;
+  --green:     #34d399;
+  --radius:    18px;
+  --max-w:     1180px;
+}
+
+/* =========================================================
+   2. RESET & DASAR
+   ========================================================= */
+*{ margin:0; padding:0; box-sizing:border-box; }
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body{
+  font-family:'Inter', system-ui, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{
+  font-family:'Space Grotesk', sans-serif;
+  line-height:1.2;
+  letter-spacing:-0.02em;
+}
+
+a{ color:inherit; text-decoration:none; }
+img{ display:block; max-width:100%; }
+
+/* =========================================================
+   3. BAR PROGRES SCROLL
+   ========================================================= */
+#progress{
+  position:fixed; top:0; left:0; height:3px; width:0%;
+  background:linear-gradient(90deg, var(--cyan), var(--purple));
+  z-index:1000;
+  box-shadow:0 0 12px rgba(34,211,238,.8);
+}
+
+/* =========================================================
+   4. NAVBAR
+   ========================================================= */
+nav{
+  position:fixed; top:0; left:0; right:0; z-index:999;
+  background:rgba(7,11,20,.72);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+
+.nav-inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:16px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:700;
+  font-size:1.25rem;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo-mark{
+  width:32px; height:32px; border-radius:9px;
+  background:linear-gradient(135deg, var(--cyan), var(--purple));
+  display:grid; place-items:center;
+  font-size:1rem; color:#05080f; font-weight:700;
+  box-shadow:0 0 20px rgba(168,85,247,.45);
+}
+
+.logo span{ color:var(--cyan); }
+
+.nav-links{
+  display:flex;
+  gap:6px;
+  list-style:none;
+}
+
+.nav-links a{
+  padding:8px 14px;
+  border-radius:10px;
+  font-size:.9rem;
+  color:var(--muted);
+  font-weight:500;
+  transition:.25s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+  color:var(--text);
+  background:rgba(34,211,238,.1);
+}
+
+.burger{
+  display:none;
+  flex-direction:column;
+  gap:5px;
+  background:none;
+  border:0;
+  cursor:pointer;
+  padding:8px;
+}
+.burger span{
+  width:24px; height:2px; background:var(--text);
+  border-radius:2px; transition:.3s;
+}
+  /* =========================================================
+   5. HERO
+   ========================================================= */
+header.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  padding:120px 24px 80px;
+  overflow:hidden;
+}
+
+.hero::before{
+  content:'';
+  position:absolute; inset:0;
+  background:
+    radial-gradient(600px 400px at 15% 20%, rgba(34,211,238,.16), transparent 70%),
+    radial-gradient(600px 400px at 85% 70%, rgba(168,85,247,.18), transparent 70%);
+  pointer-events:none;
+}
+
+.hero::after{
+  content:'';
+  position:absolute; inset:0;
+  background-image:
+    linear-gradient(rgba(34,211,238,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34,211,238,.05) 1px, transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(circle at 50% 40%, #000 20%, transparent 78%);
+  -webkit-mask-image:radial-gradient(circle at 50% 40%, #000 20%, transparent 78%);
+  pointer-events:none;
+}
+
+.hero-inner{
+  position:relative;
+  z-index:2;
+  max-width:var(--max-w);
+  margin:0 auto;
+  width:100%;
+  text-align:center;
+}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:7px 16px;
+  border-radius:100px;
+  border:1px solid rgba(34,211,238,.35);
+  background:rgba(34,211,238,.07);
+  color:var(--cyan);
+  font-size:.8rem;
+  font-weight:600;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  margin-bottom:26px;
+}
+
+.dot{
+  width:7px; height:7px; border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 0 0 rgba(52,211,153,.7);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  70%{ box-shadow:0 0 0 10px rgba(52,211,153,0); }
+  100%{ box-shadow:0 0 0 0 rgba(52,211,153,0); }
+}
+
+.hero h1{
+  font-size:clamp(2.2rem, 6vw, 4.2rem);
+  font-weight:700;
+  margin-bottom:22px;
+}
+
+.grad-text{
+  background:linear-gradient(100deg, var(--cyan), var(--purple) 60%, #f472b6);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.hero p.lead{
+  max-width:660px;
+  margin:0 auto 36px;
+  color:var(--muted);
+  font-size:clamp(1rem, 2vw, 1.15rem);
+}
+
+.hero-btns{
+  display:flex;
+  gap:14px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:14px 28px;
+  border-radius:12px;
+  font-weight:600;
+  font-size:.95rem;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:.28s;
+}
+
+.btn-primary{
+  background:linear-gradient(135deg, var(--cyan), var(--purple));
+  color:#05080f;
+  box-shadow:0 10px 30px -10px rgba(34,211,238,.7);
+}
+.btn-primary:hover{
+  transform:translateY(-3px);
+  box-shadow:0 16px 40px -10px rgba(168,85,247,.8);
+}
+
+.btn-ghost{
+  border-color:var(--line);
+  background:rgba(255,255,255,.03);
+  color:var(--text);
+}
+.btn-ghost:hover{
+  border-color:var(--cyan);
+  color:var(--cyan);
+  transform:translateY(-3px);
+}
+
+/* =========================================================
+   6. STRUKTUR SECTION UMUM
+   ========================================================= */
+section{
+  padding:100px 24px;
+  position:relative;
+}
+
+.container{
+  max-width:var(--max-w);
+  margin:0 auto;
+}
+
+.eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--cyan);
+  margin-bottom:14px;
+}
+
+.section-title{
+  font-size:clamp(1.7rem, 3.6vw, 2.6rem);
+  font-weight:700;
+  margin-bottom:16px;
+}
+
+.section-desc{
+  color:var(--muted);
+  max-width:720px;
+  font-size:1.02rem;
+  margin-bottom:52px;
+}
+
+/* =========================================================
+   7. KARTU PILAR TEKNOLOGI
+   ========================================================= */
+.grid{
+  display:grid;
+  gap:22px;
+  grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));
+}
+
+.card{
+  position:relative;
+  background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.015));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:30px 26px;
+  transition:.35s;
+  overflow:hidden;
+}
+
+.card::before{
+  content:'';
+  position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg, transparent, var(--cyan), var(--purple), transparent);
+  opacity:0;
+  transition:.35s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(34,211,238,.45);
+  box-shadow:0 24px 50px -25px rgba(34,211,238,.5);
+}
+.card:hover::before{ opacity:1; }
+
+.card-icon{
+  width:54px; height:54px;
+  border-radius:14px;
+  display:grid; place-items:center;
+  font-size:1.6rem;
+  margin-bottom:20px;
+  background:rgba(34,211,238,.1);
+  border:1px solid rgba(34,211,238,.25);
+}
+
+.card h3{
+  font-size:1.15rem;
+  margin-bottom:10px;
+}
+
+.card p{
+  color:var(--muted);
+  font-size:.93rem;
+  margin-bottom:16px;
+}
+
+.card ul{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.card ul li{
+  font-size:.75rem;
+  padding:5px 11px;
+  border-radius:100px;
+  background:rgba(168,85,247,.1);
+  border:1px solid rgba(168,85,247,.28);
+  color:#d8b4fe;
+  font-weight:500;
+}
+  /* =========================================================
+   8. BAGIAN TOKOH TEKNOLOGI
+   ========================================================= */
+.people{
+  display:grid;
+  gap:24px;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.person{
+  background:linear-gradient(170deg, rgba(255,255,255,.06), rgba(255,255,255,.012));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px 22px;
+  text-align:center;
+  transition:.35s;
+}
+
+.person:hover{
+  transform:translateY(-8px);
+  border-color:rgba(168,85,247,.5);
+  box-shadow:0 24px 50px -25px rgba(168,85,247,.55);
+}
+
+.photo-wrap{
+  width:118px; height:118px;
+  margin:0 auto 20px;
+  border-radius:50%;
+  padding:3px;
+  background:linear-gradient(135deg, var(--cyan), var(--purple));
+  position:relative;
+}
+
+.photo-wrap img{
+  width:100%; height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center top;
+  border:3px solid var(--bg);
+  filter:grayscale(35%);
+  transition:.4s;
+}
+
+.person:hover .photo-wrap img{
+  filter:grayscale(0%);
+  transform:scale(1.04);
+}
+
+.person h3{
+  font-size:1.05rem;
+  margin-bottom:5px;
+}
+
+.person .role{
+  font-size:.78rem;
+  font-weight:600;
+  color:var(--cyan);
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  margin-bottom:14px;
+  display:block;
+}
+
+.person p{
+  font-size:.87rem;
+  color:var(--muted);
+  line-height:1.65;
+}
+
+/* =========================================================
+   9. TIMELINE SEJARAH
+   ========================================================= */
+.timeline{
+  position:relative;
+  padding-left:34px;
+  max-width:820px;
+}
+
+.timeline::before{
+  content:'';
+  position:absolute;
+  left:9px; top:6px; bottom:6px;
+  width:2px;
+  background:linear-gradient(180deg, var(--cyan), var(--purple), transparent);
+}
+
+.tl-item{
+  position:relative;
+  padding-bottom:38px;
+}
+.tl-item:last-child{ padding-bottom:0; }
+
+.tl-item::before{
+  content:'';
+  position:absolute;
+  left:-31px; top:7px;
+  width:14px; height:14px;
+  border-radius:50%;
+  background:var(--bg);
+  border:2px solid var(--cyan);
+  box-shadow:0 0 0 4px rgba(34,211,238,.13);
+  transition:.3s;
+}
+
+.tl-item:hover::before{
+  background:var(--cyan);
+  box-shadow:0 0 0 6px rgba(34,211,238,.25);
+}
+
+.tl-year{
+  display:inline-block;
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:700;
+  font-size:.85rem;
+  color:var(--cyan);
+  background:rgba(34,211,238,.1);
+  border:1px solid rgba(34,211,238,.3);
+  padding:3px 12px;
+  border-radius:100px;
+  margin-bottom:10px;
+}
+
+.tl-item h4{
+  font-size:1.05rem;
+  margin-bottom:6px;
+}
+
+.tl-item p{
+  color:var(--muted);
+  font-size:.9rem;
+}
+  /* =========================================================
+   10. FOOTER
+   ========================================================= */
+footer{
+  padding:60px 24px 34px;
+  border-top:1px solid var(--line);
+  background:var(--bg-soft);
+}
+
+.footer-inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.footer-inner p{
+  color:var(--muted);
+  font-size:.87rem;
+  max-width:340px;
+  margin-top:12px;
+}
+
+.footer-links{
+  display:flex;
+  gap:34px;
+  flex-wrap:wrap;
+}
+
+.footer-col h5{
+  font-size:.8rem;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:var(--text);
+  margin-bottom:14px;
+}
+
+.footer-col a{
+  display:block;
+  color:var(--muted);
+  font-size:.87rem;
+  margin-bottom:9px;
+  transition:.2s;
+}
+.footer-col a:hover{ color:var(--cyan); }
+
+.copyright{
+  max-width:var(--max-w);
+  margin:44px auto 0;
+  padding-top:24px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+  font-size:.8rem;
+}
+
+/* =========================================================
+   11. ANIMASI REVEAL
+   ========================================================= */
+.reveal{
+  opacity:0;
+  transform:translateY(34px);
+  transition:opacity .75s cubic-bezier(.22,.61,.36,1),
+             transform .75s cubic-bezier(.22,.61,.36,1);
+}
+.reveal.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* =========================================================
+   12. RESPONSIF
+   ========================================================= */
+@media (max-width: 820px){
+  .burger{ display:flex; }
+
+  .nav-links{
+    position:absolute;
+    top:100%; left:0; right:0;
+    flex-direction:column;
+    background:rgba(9,14,26,.98);
+    border-bottom:1px solid var(--line);
+    padding:14px 20px 22px;
+    gap:4px;
+    display:none;
   }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--text);background:var(--light);line-height:1.7}
-  img{max-width:100%;display:block}
-  section{padding:90px 0}
-  .container{width:min(1120px,92%);margin:0 auto}
-  h2{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:var(--navy)}
-  .kicker{display:inline-block;background:rgba(255,107,53,.12);color:var(--orange);
-    font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
-    padding:6px 16px;border-radius:50px;margin-bottom:14px}
-  .sub{color:var(--muted);max-width:640px;margin-top:10px}
+  .nav-links.open{ display:flex; }
+  .nav-links a{ display:block; padding:12px 14px; }
 
-  header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(11,31,58,.92);
-    backdrop-filter:blur(10px);box-shadow:0 2px 20px rgba(0,0,0,.25)}
-  nav{width:min(1120px,92%);margin:0 auto;display:flex;align-items:center;
-    justify-content:space-between;padding:16px 0}
-  .logo{color:#fff;font-weight:800;font-size:1.2rem;text-decoration:none}
-  .logo span{color:var(--yellow)}
-  .menu{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
-  .menu a{color:#cdd8ea;text-decoration:none;font-size:.86rem;font-weight:600;
-    padding:8px 13px;border-radius:8px;transition:.25s}
-  .menu a:hover,.menu a.active{color:#fff;background:var(--orange)}
-  .hamburger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
-
-  .hero{min-height:100vh;display:flex;align-items:center;color:#fff;position:relative;
-    background:linear-gradient(120deg,rgba(11,31,58,.92),rgba(11,31,58,.65)),
-    url('https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/1554e0040-cd52-4c91-aa48-58708f63f2b89157.png') center/cover no-repeat;
-    padding:120px 0 80px}
-  .hero h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:800;line-height:1.15}
-  .hero h1 em{font-style:normal;color:var(--yellow)}
-  .hero p{max-width:560px;margin:20px 0 32px;color:#dbe5f3;font-size:1.05rem}
-  .btns{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{padding:14px 30px;border-radius:50px;font-weight:700;text-decoration:none;transition:.3s}
-  .btn-primary{background:var(--orange);color:#fff}
-  .btn-primary:hover{background:#e85a24;transform:translateY(-3px)}
-  .btn-outline{border:2px solid rgba(255,255,255,.6);color:#fff}
-  .btn-outline:hover{background:#fff;color:var(--navy)}
-  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
-    gap:16px;margin-top:60px;max-width:760px}
-  .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);
-    border-radius:var(--radius);padding:18px;text-align:center;backdrop-filter:blur(4px)}
-  .stat b{font-size:1.7rem;color:var(--yellow);display:block}
-  .stat small{color:#cdd8ea;font-size:.78rem}
-
-  .two{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center}
-  .two.rev .img-box{order:-1}
-  .img-box{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-  .img-box img{width:100%;height:100%;object-fit:cover;transition:.5s}
-  .img-box:hover img{transform:scale(1.05)}
-  .caption{font-size:.78rem;color:var(--muted);margin-top:8px;text-align:center}
-  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-  .chip{background:#fff;border:1px solid #e3e9f3;border-radius:50px;
-    padding:8px 18px;font-size:.85rem;font-weight:600;color:var(--navy)}
+  section{ padding:70px 20px; }
+  header.hero{ padding-top:110px; }
+  .timeline{ padding-left:28px; }
+}
 </style>
 </head>
 <body>
 
-<header>
-  <nav>
-    <a href="#beranda" class="logo"> Bola<span>Voli </span></a>
-    <button class="hamburger" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
-    <ul class="menu">
-      <li><a href="#beranda" class="active">Beranda</a></li>
-      <li><a href="#pengertian">Pengertian</a></li>
-      <li><a href="#sejarah">Sejarah</a></li>
+<!-- =====================================================
+     FUNGSI CADANGAN GAMBAR
+     ===================================================== -->
+<script>
+function imgFallback(img){
+  img.onerror = null;
+  var name = img.getAttribute('data-name') || '?';
+  var initials = name.trim().split(/\s+/).map(function(w){ return w[0]; })
+                     .slice(0,2).join('').toUpperCase();
+  var svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">' +
+      '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+        '<stop offset="0" stop-color="#22d3ee"/>' +
+        '<stop offset="1" stop-color="#a855f7"/>' +
+      '</linearGradient></defs>' +
+      '<rect width="400" height="400" fill="url(#g)"/>' +
+      '<text x="50%" y="50%" dy=".35em" text-anchor="middle" ' +
+        'font-family="Arial, sans-serif" font-size="150" font-weight="bold" ' +
+        'fill="#0b1120">' + initials + '</text>' +
+    '</svg>';
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+</script>
+  <!-- Bar progres scroll -->
+<div id="progress"></div>
+
+<!-- =====================================================
+     NAVBAR
+     ===================================================== -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="logo">
+      <span class="">Sejarah Teknologi</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#pilar">Pilar</a></li>
       <li><a href="#tokoh">Tokoh</a></li>
-      <li><a href="#teknik">Teknik</a></li>
-      <li><a href="#lapangan">Lapangan</a></li>
-      <li><a href="#peraturan">Peraturan</a></li>
-      <li><a href="#manfaat">Manfaat</a></li>
+      <li><a href="#sejarah">Sejarah</a></li>
+      <li><a href="#kesimpulan">Kesimpulan</a></li>
     </ul>
-  </nav>
+
+    <button class="burger" id="burger" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- =====================================================
+     HERO
+     ===================================================== -->
+<header class="hero" id="hero">
+  <div class="hero-inner">
+    <div class=""><span class=""></span></div>
+
+    <h1>Teknologi Itu <span class="grad-text">Sederhana</span><br>Kalau Dijelaskan dengan Benar</h1>
+
+    <p class="lead">
+      pelajari bagaimana
+      teknologi bekerja, siapa orang di baliknya, dan mengapa hal itu
+      mengubah cara kita hidup.
+    </p>
+
+    <div class="">
+      <a href="#pilar" class=""></a>
+      <a href="#tokoh" class=""></a>
+    </div>
+  </div>
 </header>
-
-<section class="hero" id="beranda">
+  <!-- =====================================================
+     SECTION 1 — TENTANG
+     ===================================================== -->
+<section id="tentang">
   <div class="container">
-    <h1>Bola Voli:<br>Olahraga <em>Sejuta Penggemar</em> dari Lapangan hingga Pantai</h1>
-    <p>Pelajari pengertian, sejarah penemuan, perkembangan di Indonesia, teknik dasar,
-       peraturan, hingga tokoh-tokoh legendaris dunia voli — semuanya dalam satu halaman.</p>
- 
-    <div class="stats">
-      <div class="stat"><b data-count="1895">0</b><small>Tahun Diciptakan</small></div>
-      <div class="stat"><b data-count="6">0</b><small>Pemain per Tim</small></div>
-      <div class="stat"><b data-count="1947">0</b><small>FIVB Berdiri</small></div>
-      <div class="stat"><b data-count="2.43" data-dec="2">0</b><small>M Tinggi Net Putra</small></div>
-    </div>
-  </div>
-</section>
-
-<section id="pengertian">
-  <div class="container two reveal">
-    <div>
-      <span class="kicker">Pengertian</span>
-      <h2>Apa Itu Bola Voli?</h2>
-      <p class="sub">Bola voli adalah olahraga permainan beregu yang dimainkan oleh <b>dua tim
-      yang saling berlawanan, masing-masing terdiri dari 6 orang pemain</b>, di dalam satu
-      lapangan yang dipisahkan oleh sebuah net (jaring).</p>
-      <p style="margin-top:14px">Tujuan permainan adalah memukul bola melewati atas net ke area
-      lawan, sekaligus mencegah bola jatuh di area sendiri. Bola boleh dipukul — bukan dilempar
-      atau ditangkis — dan setiap tim maksimal melakukan <b>3 kali sentuhan</b> sebelum
-      mengembalikannya. Karena tidak ada kontak fisik antar tim dan bisa dimainkan di
-      dalam ruangan (indoor) maupun pasir (beach volleyball), voli menjadi salah satu olahraga
-      paling populer di dunia.</p>
-      <div class="chips">
-        <span class="chip">👥 6 vs 6 Pemain</span>
-        <span class="chip">🕸️ Dipisahkan Net</span>
-        <span class="chip">🏠 Indoor & Beach</span>
-        <span class="chip">🌍 Anggota FIVB</span>
-      </div>
-    </div>
-    <div>
-      <div class="img-box"><img src="https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/3554e0040-cd52-4c91-aa48-58708f63f2b89434.png" alt="Aksi tim voli Indonesia"></div>
-      <p class="caption">Selebrasi poin tim nasional bola voli Indonesia.</p>
-    </div>
-  </div>
-</section>
-  <section id="sejarah" style="background:#fff">
-  <div class="container">
-    <div class="reveal" style="text-align:center;max-width:700px;margin:0 auto">
-      <span class="kicker">Sejarah</span>
-      <h2>Dari "Mintonette" hingga Mendunia</h2>
-      <p class="sub" style="margin:10px auto 0">Perjalanan panjang bola voli sejak akhir abad ke-19
-      hingga menjadi cabang Olimpiade.</p>
-    </div>
-
-    <div class="h3 reveal">🌍 Sejarah Dunia</div>
-    <div class="timeline reveal">
-      <div class="t-item">
-        <h4><span>1895</span>Lahirnya "Mintonette"</h4>
-        <p>Bola voli diciptakan oleh <b>William G. Morgan</b>, direktur pendidikan jasmani YMCA
-        di Holyoke, Massachusetts, AS, sebagai permainan yang lebih santai dibanding basket namun
-        tetap membutuhkan keterampilan atletik.</p>
-      </div>
-      <div class="t-item">
-        <h4><span>1896</span>Berganti Nama "Volleyball"</h4>
-        <p>Setelah didemonstrasikan di Springfield, Prof. Alfred T. Halsted menyarankan nama
-        <i>volleyball</i> karena inti permainannya adalah <i>volley</i> — memukul bola di udara
-        sebelum menyentuh tanah. Morgan setuju.</p>
-      </div>
-      <div class="t-item">
-        <h4><span>1900–1920</span>Menyebar ke Berbagai Negara</h4>
-        <p>Bola khusus voli mulai diproduksi Spalding (1900), permainan menyebar melalui jaringan
-        YMCA ke Kanada, Asia, dan Eropa. Tahun 1920 muncul aturan baru: 3 kali sentuhan per
-        serangan dan aturan serangan baris belakang.</p>
-      </div>
-      <div class="t-item">
-        <h4><span>1947</span>FIVB Didirikan</h4>
-        <p>Federasi Bola Voli Internasional (Fédération Internationale de Volleyball) berdiri di
-        Paris sebagai induk organisasi voli dunia dan mulai menyeragamkan peraturan.</p>
-      </div>
-      <div class="t-item">
-        <h4><span>1964</span>Resmi di Olimpiade</h4>
-        <p>Bola voli pertama kali dipertandingkan pada Olimpiade Tokyo 1964, menandai pengakuan
-        penuh olahraga ini di pentas dunia.</p>
-      </div>
-      <div class="t-item">
-        <h4><span>1996</span>Beach Volleyball Masuk Olimpiade</h4>
-        <p>Voli pantai resmi menjadi cabang Olimpiade di Atlanta 1996, melengkapi variasi
-        permainan voli.</p>
-      </div>
-    </div>
-
-    <div class="two rev" style="margin-top:60px">
-      <div>
-        <div class="img-box"><img src="https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/4554e0040-cd52-4c91-aa48-58708f63f2b81967.png" alt="Voli rakyat Indonesia"></div>
-        <p class="caption">Bola voli dimainkan masyarakat Indonesia dari lapangan desa hingga arena resmi.</p>
-      </div>
-      <div>
-        <div class="h3" style="margin-top:0">🇮🇩 Sejarah di Indonesia</div>
-        <div class="timeline" style="margin-top:20px">
-          <div class="t-item">
-            <h4><span>1928</span>Dikenalkan Era Hindia Belanda</h4>
-            <p>Bola voli sudah dimainkan di Indonesia sejak zaman penjajahan Belanda, awalnya
-            hanya dimainkan kalangan bangsawan di dalam gedung.</p>
-          </div>
-          <div class="t-item">
-            <h4><span>22 Januari 1955</span>PBVSI Berdiri</h4>
-            <p>Induk organisasi nasional <b>Persatuan Bola Voli Seluruh Indonesia (PBVSI)</b>
-            didirikan di Jakarta, dengan ketua pertama <b>Wim J. Latumeten</b>.</p>
-          </div>
-          <div class="t-item">
-            <h4><span>1959</span>Anggota FIVB</h4>
-            <p>PBVSI resmi menjadi anggota federasi internasional, sehingga tim voli Indonesia
-            dapat tampil di event dunia dan Asian Games.</p>
-          </div>
-          <div class="t-item">
-            <h4><span>2002</span>Proliga Bergulir</h4>
-            <p>Liga profesional <b>Proliga</b> mulai digelar untuk membina pemain dan memajukan
-            industri voli nasional.</p>
-          </div>
-          <div class="t-item">
-            <h4><span>2019 & 2021</span>Emas SEA Games</h4>
-            <p>Tim putra Indonesia meraih medali emas SEA Games 2019 dan berhasil mempertahankan
-            emas pada SEA Games 2021 dengan mengalahkan Vietnam.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-  .h3{font-size:1.3rem;font-weight:800;color:var(--navy);margin:40px 0 6px}
-  .timeline{position:relative;margin:45px 0 0;padding-left:34px}
-  .timeline::before{content:'';position:absolute;left:10px;top:6px;bottom:6px;
-    width:3px;background:linear-gradient(var(--orange),var(--yellow))}
-  .t-item{position:relative;background:#fff;border-radius:var(--radius);
-    padding:20px 24px;margin-bottom:20px;box-shadow:var(--shadow)}
-  .t-item::before{content:'';position:absolute;left:-30px;top:26px;width:15px;height:15px;
-    border-radius:50%;background:var(--orange);border:3px solid #fff;box-shadow:0 0 0 3px rgba(255,107,53,.25)}
-  .t-item h4{color:var(--navy);font-size:1.05rem}
-  .t-item h4 span{color:var(--orange);font-weight:800;margin-right:8px}
-  .t-item p{font-size:.92rem;color:var(--muted);margin-top:4px}
-</style>
-  <section id="tokoh">
-  <div class="container">
-    <div class="reveal" style="text-align:center;max-width:700px;margin:0 auto">
-      <span class="kicker">Tokoh</span>
-      <h2>Tokoh & Legenda Bola Voli</h2>
-      <p class="sub" style="margin:10px auto 0">Dari sang penemu hingga bintang yang menginspirasi dunia.</p>
+    <div class="reveal">
+      <span class="eyebrow">Pengantar</span>
+      <h2 class="section-title">Apa Itu Teknologi, Sebenarnya?</h2>
+      <p class="section-desc">
+        Banyak orang membayangkan teknologi sebagai robot atau layar sentuh.
+        Padahal, teknologi adalah <strong>segala cara yang diciptakan manusia
+        untuk mempermudah pekerjaan</strong>
+      </p>
     </div>
 
     <div class="grid">
       <div class="card reveal">
-        <div class="ph"><span class="badge">Penemu Voli</span>
-          <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/William_G._Morgan.jpg" alt="William G. Morgan"></div>
-        <div class="body">
-          <h4>William George Morgan</h4>
-          <div class="role">🇺🇸 1870 – 1942 · Pencipta Bola Voli</div>
-          <p>Instruktur YMCA yang menciptakan Mintonette (1895) di Holyoke, Massachusetts.
-          Masuk Volleyball Hall of Fame sebagai anggota perdananya pada 1985.</p>
-        </div>
+        <div class="card-icon">🧠</div>
+        <h3>Teknologi = Cara Berpikir</h3>
+        <p>
+          Sebelum jadi alat, teknologi lahir sebagai gagasan. Ketika manusia
+          menemukan bahwa roda bisa mengangkut beban lebih berat dari punggung,
+          saat itulah teknologi lahir
+        </p>
+        <ul><li>Ide</li><li>Rancangan</li><li>Wujud</li></ul>
       </div>
 
       <div class="card reveal">
-        <div class="ph"><span class="badge">Legenda Abad-20</span>
-          <img src="https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/4554e0040-cd52-4c91-aa48-58708f63f2b85236.png" alt="Karch Kiraly"></div>
-        <div class="body">
-          <h4>Karch Kiraly</h4>
-          <div class="role">🇺🇸 Lahir 1960 · Outside Hitter</div>
-          <p>Satu-satunya pemain yang meraih emas Olimpiade di voli indoor (1984, 1988) dan voli
-          pantai (1996). Dinamai FIVB sebagai pemain voli terbaik abad ke-20.</p>
-        </div>
+        <div class="card-icon">⚡</div>
+        <h3>Teknologi Mempercepat Segalanya</h3>
+        <p>
+          Komputer generasi pertama butuh berjam-jam untuk menghitung sesuatu
+          yang sekarang diselesaikan ponsel Anda dalam 0,0001 detik. Itulah
+          inti kemajuan: memindahkan pekerjaan lambat ke mesin yang cepat.
+        </p>
+        <ul><li>Kecepatan</li><li>Efisiensi</li><li>Skala</li></ul>
       </div>
 
       <div class="card reveal">
-        <div class="ph"><span class="badge">Bintang Modern</span>
-          <img src="https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/3554e0040-cd52-4c91-aa48-58708f63f2b85382.png" alt="Earvin N'Gapeth"></div>
-        <div class="body">
-          <h4>Earvin N'Gapeth</h4>
-          <div class="role">🇫🇷 Lahir 1991 · Outside Hitter</div>
-          <p>Bintang tim Prancis, peraih emas Olimpiade Tokyo 2020, dikenal dengan gaya main
-          kreatif dan smash-s smash spektakuler yang viral di seluruh dunia.</p>
-        </div>
-      </div>
-
-      <div class="card reveal">
-        <div class="ph"><span class="badge">Putra Indonesia</span>
-          <img src="https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/0554e0040-cd52-4c91-aa48-58708f63f2b82784.png" alt="Rivan Nurmulki"></div>
-        <div class="body">
-          <h4>Rivan Nurmulki</h4>
-          <div class="role">🇮🇩 Lahir 1995 · Opposite Spiker</div>
-          <p>Andalan tim nasional voli Indonesia, pencetak poin tersubur SEA Games, pernah
-          berkarier di liga Jepang dan klub Thailand Diamond Food, serta juara Proliga.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="two rev" style="margin-top:60px">
-      <div>
-        <span class="kicker">Wawancara Sejarah</span>
-        <h2 style="font-size:1.5rem">Kenapa Morgan Menciptakan Voli?</h2>
-        <p class="sub">Basket yang diciptakan rekannya, James Naismith, dirasa terlalu keras
-        untuk pemain usia lanjut. Morgan merancang permainan tanpa kontak fisik: perpaduan
-        elemen tenis, bola tangan, dan badminton dengan net setinggi 6 kaki 6 inci serta bola
-        ringan buatan Spalding — sehingga semua usia bisa ikut bermain.</p>
-      </div>
-      <div>
-        <div class="img-box"><img src="https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/1554e0040-cd52-4c91-aa48-58708f63f2b89711.png" alt="Rivan Nurmulki smash"></div>
-        <p class="caption">Rivan Nurmulki mendaratkan smash di atas blok lawan.</p>
+        <div class="card-icon">🌍</div>
+        <h3>Dampaknya Nyata</h3>
+        <p>
+          Teknologi bukan cuma soal gadget. Ia menentukan bagaimana petani
+          memanen, dokter mendiagnosis penyakit, dan bagaimana miliaran orang
+          berbicara satu sama lain setiap hari.
+        </p>
+        <ul><li>Kesehatan</li><li>Pangan</li><li>Pendidikan</li></ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="teknik" style="background:var(--navy);color:#fff">
+<!-- =====================================================
+     SECTION 2 — PILAR TEKNOLOGI
+     ===================================================== -->
+<section id="pilar" style="background:linear-gradient(180deg, transparent, rgba(34,211,238,.03), transparent);">
   <div class="container">
-    <div class="reveal" style="text-align:center">
-      <span class="kicker" style="background:rgba(255,209,102,.15);color:var(--yellow)">Teknik Dasar</span>
-      <h2 style="color:#fff">6 Teknik Wajib Pemain Voli</h2>
-    </div>
-    <div class="teknik-grid">
-      <div class="tk reveal"><div class="ico">🤾</div><h4>Servis (Service)</h4>
-        <p>Pukulan pembuka permainan dari luar garis belakang: servis bawah, atas, jump serve, hingga float serve.</p></div>
-      <div class="tk reveal"><div class="ico">🙌</div><h4>Passing Bawah</h4>
-        <p>Menyambut bola dengan kedua lengan terkepal — teknik dasar untuk menerima servis dan smash lawan.</p></div>
-      <div class="tk reveal"><div class="ico">🖐️</div><h4>Passing Atas</h4>
-        <p>Mengumpan bola menggunakan jari-jari tangan di atas dahi, biasanya dilakukan setter untuk menyiapkan serangan.</p></div>
-      <div class="tk reveal"><div class="ico">💥</div><h4>Smash / Spike</h4>
-        <p>Pukulan serangan keras dan menukik ke area lawan — sumber poin utama dalam pertandingan.</p></div>
-      <div class="tk reveal"><div class="ico">🧱</div><h4>Blocking</h4>
-        <p>Bendungan di depan net dengan kedua tangan terangkat untuk menahan smash lawan.</p></div>
-      <div class="tk reveal"><div class="ico">🛡️</div><h4>Defense / Dig</h4>
-        <p>Gerakan menyelamatkan bola yang hampir jatuh, sering dilakukan libero yang mengenakan jersey berbeda warna.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="lapangan">
-  <div class="container two reveal">
-    <div>
-      <span class="kicker">Lapangan & Perlengkapan</span>
-      <h2>Ukuran Standar Internasional</h2>
-      <p class="sub">Mengacu pada peraturan PBVSI dan FIVB:</p>
-      <table>
-        <tr><th>Item</th><th>Ukuran Standar</th></tr>
-        <tr><td>Panjang × Lebar Lapangan</td><td>18 m × 9 m</td></tr>
-        <tr><td>Garis Serang (Attack Line)</td><td>3 m dari net</td></tr>
-        <tr><td>Lebar Garis</td><td>5 cm</td></tr>
-        <tr><td>Tinggi Net — Putra</td><td>2,43 m</td></tr>
-        <tr><td>Tinggi Net — Putri</td><td>2,24 m</td></tr>
-        <tr><td>Keliling Bola</td><td>65 – 67 cm</td></tr>
-        <tr><td>Berat Bola</td><td>260 – 280 gram</td></tr>
-        <tr><td>Area Bebas (Free Zone)</td><td>Minimal 3 m</td></tr>
-      </table>
-    </div>
-    <div>
-      <div class="img-box" style="background:#fff"><img src=" https://cdn.phototourl.com/member/2026-11-28-1743b50d-13ce-4597-9e6f-d906404bfa61.jpg " alt="Diagram lapangan bola voli"></div>
-      <p class="caption">Diagram lapangan bola voli: 18 × 9 m, garis serang 3 m, area bebas ±3 m.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;margin-top:45px}
-  .card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.3s}
-  .card:hover{transform:translateY(-8px)}
-  .card .ph{height:250px;overflow:hidden;position:relative}
-  .card .ph img{width:100%;height:100%;object-fit:cover}
-  .badge{position:absolute;top:12px;left:12px;background:var(--orange);color:#fff;
-    font-size:.72rem;font-weight:700;padding:5px 14px;border-radius:50px}
-  .card .body{padding:20px 22px 24px}
-  .card h4{color:var(--navy);font-size:1.1rem}
-  .card .role{color:var(--orange);font-weight:700;font-size:.82rem;margin:4px 0 10px}
-  .card p{font-size:.88rem;color:var(--muted)}
-  .teknik-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:45px}
-  .tk{background:#fff;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);
-    border-top:4px solid var(--yellow);transition:.3s}
-  .tk:hover{border-top-color:var(--orange);transform:translateY(-6px)}
-  .tk .ico{font-size:2rem}
-  .tk h4{margin:10px 0 8px;color:var(--navy)}
-  .tk p{font-size:.88rem;color:var(--muted)}
-  table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);
-    overflow:hidden;box-shadow:var(--shadow);margin-top:10px}
-  th{background:var(--navy);color:#fff;text-align:left;padding:14px 18px;font-size:.9rem}
-  td{padding:13px 18px;border-bottom:1px solid #edf1f7;font-size:.9rem;color:var(--text)}
-  tr:last-child td{border-bottom:0}
-  td:first-child{font-weight:700;color:var(--navy)}
-</style>
-  <section id="peraturan" style="background:#fff">
-  <div class="container">
-    <div class="reveal" style="text-align:center;max-width:700px;margin:0 auto">
-      <span class="kicker">Peraturan</span>
-      <h2>Peraturan Dasar Permainan</h2>
-    </div>
-    <div class="two" style="margin-top:40px">
-      <ol class="rules reveal">
-        <li>Tiap tim terdiri dari <b>6 pemain</b> di lapangan (maksimal 12 termasuk cadangan).</li>
-        <li>Sistem skor <b>Rally Point</b>: setiap bola mati menghasilkan poin, menang di angka <b>25</b>.</li>
-        <li>Pertandingan memakai format <b>best of 5 set</b>; set penentuan (kelima) sampai 15 poin.</li>
-        <li>Setiap tim maksimal <b>3 kali sentuhan</b> (plus blok) sebelum bola kembali ke daerah lawan.</li>
-        <li>Pemain tidak boleh menyentuh net atau menginjak garis tengah lapangan lawan.</li>
-        <li>Bola dinyatakan keluar jika menyentuh luar garis, tiang net, atau langit-langit.</li>
-        <li>Terdapat posisi <b>Libero</b> (pemain bertahan khusus, jersey beda warna, bebas ganti tanpa rotasi).</li>
-        <li>Terjadi <b>rotasi posisi</b> setiap kali tim berpindah menjadi servis.</li>
-      </ol>
-      <div class="reveal">
-        <div class="img-box"><img src="https://image.qwenlm.ai/public_source/2065ddc0-dc40-4bd8-bf9e-a849dc34fe62/2554e0040-cd52-4c91-aa48-58708f63f2b87182.png" alt="Timnas voli Indonesia"></div>
-        <p class="caption">Tim nasional voli putra Indonesia di ajang SEA Games.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="manfaat">
-  <div class="container">
-    <div class="reveal" style="text-align:center">
-      <span class="kicker">Manfaat</span>
-      <h2>Manfaat Bermain Bola Voli</h2>
-    </div>
-    <div class="manfaat">
-      <div class="mf reveal">
-        <h4>💪 Manfaat Fisik</h4>
-        <ul>
-          <li>Melatih refleks, kelincahan, dan koordinasi mata-tangan</li>
-          <li>Menguatkan otot kaki, lengan, dan inti tubuh (core)</li>
-          <li>Meningkatkan daya tahan jantung dan paru-paru</li>
-          <li>Membakar kalori melalui gerakan lompat & sprint pendek</li>
-          <li>Menstimulasi pertumbuhan tulang pada masa remaja</li>
-        </ul>
-      </div>
-      <div class="mf reveal">
-        <h4>🧠 Manfaat Mental & Sosial</h4>
-        <ul>
-          <li>Menanamkan kerja sama tim dan komunikasi</li>
-          <li>Melatih konsentrasi dan pengambilan keputusan cepat</li>
-          <li>Membangun sportivitas dan pengelolaan emosi</li>
-          <li>Menambah kepercayaan diri saat mencetak poin</li>
-          <li>Memperluas pertemanan lewat komunitas voli</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="sumber reveal">
-      <h3 style="color:var(--navy);margin-bottom:12px">📚 Sumber Referensi</h3>
-      <p style="font-size:.9rem;color:var(--muted)">
-        • <a href="https://id.wikipedia.org/wiki/Bola_voli" target="_blank">Wikipedia — Bola Voli</a><br>
-        • <a href="https://www.fivb.com/volleyball/the-game/history/" target="_blank">FIVB — History of Volleyball</a><br>
-        • <a href="https://id.wikipedia.org/wiki/William_G._Morgan" target="_blank">Wikipedia — William G. Morgan</a><br>
-        • <a href="https://id.wikipedia.org/wiki/Persatuan_Bola_Voli_Seluruh_Indonesia" target="_blank">Wikipedia — PBVSI</a><br>
-        • <a href="https://www.detik.com/edu/detikpedia/d-7254410/permainan-bola-voli-pengertian-sejarah-dan-ukuran-lapangan-bola-voli" target="_blank">Detik — Pengertian, Sejarah & Ukuran Lapangan Voli</a><br>
-        • <a href="https://www.kompas.com/sports/read/2021-03-22/07000028/sejarah-berdirinya-pbvsi-induk-olahraga-bola-voli-di-indonesia" target="_blank">Kompas — Sejarah Berdirinya PBVSI</a>
+    <div class="reveal">
+      <span class="eyebrow">Pilar Utama</span>
+      <h2 class="section-title">6 Teknologi yang Mengubah Dunia</h2>
+      <p class="section-desc">
+        Enam bidang di bawah ini adalah fondasi dari hampir semua inovasi
+        modern. Masing-masing dijelaskan dengan analogi sederhana agar mudah
+        dipahami, meski konsep aslinya sangat kompleks.
       </p>
     </div>
+
+    <div class="grid">
+
+      <div class="card reveal">
+        <div class="card-icon">🤖</div>
+        <h3>1. Kecerdasan Buatan (AI)</h3>
+        <p>
+          Bayangkan Anda melatih seorang murid dengan jutaan contoh soal.
+          Setelah cukup banyak melihat pola, ia bisa menjawab soal baru yang
+          belum pernah ia lihat. Itulah AI: <em>mesin yang belajar dari data,
+          bukan dari perintah satu per satu.</em>
+        </p>
+        <ul><li>Machine Learning</li><li>Neural Network</li><li>LLM</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">📡</div>
+        <h3>2. Internet of Things (IoT)</h3>
+        <p>
+          Kulkas, lampu, jam tangan, bahkan sepatu bisa "berbicara" ke
+          internet. Mereka mengirim data (suhu, detak jantung, lokasi) lalu
+          perangkat lain merespons. Hasilnya: rumah dan kota yang bisa
+          mengatur dirinya sendiri.
+        </p>
+        <ul><li>Sensor</li><li>Smart Home</li><li>Smart City</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">☁️</div>
+        <h3>3. Komputasi Awan (Cloud)</h3>
+        <p>
+          Dulu Anda harus membeli komputer mahal untuk menjalankan program
+          berat. Sekarang Anda "menyewa" komputer milik orang lain lewat
+          internet dan membayar sesuai pemakaian
+        </p>
+        <ul><li>Server</li><li>Virtualisasi</li><li>SaaS</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🔗</div>
+        <h3>4. Blockchain</h3>
+        <p>
+          Sebuah buku catatan yang halamannya disalin ke ribuan orang. Jika
+          satu orang mencoba mengubah catatan, salinan lain langsung tidak
+          cocok dan perubahannya ditolak. Inilah dasar mata uang kripto:
+          <em>kepercayaan tanpa perlu pihak ketiga.</em>
+        </p>
+        <ul><li>Desentralisasi</li><li>Hash</li><li>Smart Contract</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🛡️</div>
+        <h3>5. Keamanan Siber</h3>
+        <p>
+          Semakin banyak data kita berpindah ke internet, semakin besar
+          nilainya bagi pencuri. Keamanan siber adalah seni mengunci pintu
+          digital: enkripsi (mengacak data), autentikasi (memastikan
+          identitas), dan pemantauan serangan.
+        </p>
+        <ul><li>Enkripsi</li><li>Firewall</li><li>Zero Trust</li></ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">⚛️</div>
+        <h3>6. Komputasi Kuantum</h3>
+        <p>
+          Komputer biasa memproses bit (0 atau 1). Komputer kuantum memakai
+          <em>qubit</em> yang bisa bernilai 0 <strong>dan</strong> 1 sekaligus.
+          Ibarat membaca seluruh halaman buku secara bersamaan, bukan baris
+          per baris. Ini akan merevolusi obat, material, dan kriptografi.
+        </p>
+        <ul><li>Qubit</li><li>Superposisi</li><li>Entanglement</li></ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- =====================================================
+     SECTION 3 — TOKOH TEKNOLOGI (DENGAN FOTO)
+     ===================================================== -->
+<section id="tokoh">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Orang di Balik Layar</span>
+      <h2 class="section-title">Tokoh-Tokoh yang Membentuk Era Digital</h2>
+      <p class="section-desc">
+        Teknologi tidak tumbuh sendiri. Di balik setiap terobosan ada manusia
+        dengan gagasan besar, kegagalan berulang, dan keberanian untuk
+        mencoba hal yang belum pernah ada.
+      </p>
+    </div>
+
+    <div class="people">
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/member/2026-11-22-356926c4-b091-4b25-913b-5fbad5afc27a.jpg"
+            alt="Ada Lovelace"
+            data-name="Ada Lovelace"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Ada Lovelace</h3>
+        <span class="role">Programmer Pertama · 1815–1852</span>
+        <p>
+          Matematikawan Inggris yang menulis algoritma untuk mesin analitik.
+          Charles Babbage — jauh sebelum komputer listrik ada. Ia adalah orang
+          pertama yang menyadari bahwa mesin bisa mengolah <em>simbol</em>,
+          bukan hanya angka.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-bcf2d35f-56ba-401f-9086-c48c052b0c5f.jpg"
+            alt="Alan Tuoring"
+            data-name="Alan Turing"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Alan Turing</h3>
+        <span class="role">Bapak Ilmu Komputer · 1912–1954</span>
+        <p>
+          Merumuskan konsep "Mesin Turing" yang menjadi dasar semua komputer
+          modern, dan memecahkan sandi Enigma militer Jerman pada Perang Dunia
+          II 
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-bef95620-7f66-4747-888b-860d3f1226dd.jpg"
+            alt="Tim Berners-Lee"
+            data-name="Tim Berners-Lee"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Tim Berners-Lee</h3>
+        <span class="role">Penemu World Wide Web · 1955</span>
+        <p>
+          Pada 1989 ia menciptakan WWW di CERN: sistem yang menghubungkan
+          dokumen satu dengan lainnya lewat tautan. Ia memilih <strong>tidak
+          mempatenkan</strong> temuannya, sehingga internet bisa tumbuh bebas
+          dan terbuka untuk seluruh dunia.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-9fcba203-eabd-4189-afe2-7000c75880df.jpg"
+            alt="Steve Jobs"
+            data-name="Steve Jobs"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Steve Jobs</h3>
+        <span class="role">Pendiri Apple · 1955–2011</span>
+        <p>
+          Bukan insinyur terhebat, tapi seorang visioner soal <em>pengalaman
+          pengguna</em>. Lewat Macintosh, iPod, dan iPhone, ia membuktikan
+          bahwa teknologi hebat adalah teknologi yang tidak perlu diajari
+          cara memakainya.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-0972b6a8-9b02-4097-89ce-2d8cbcea17a8.jpg"
+            alt="Bill Gates"
+            data-name="Bill Gates"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Bill Gates</h3>
+        <span class="role">Pendiri Microsoft · 1955</span>
+        <p>
+          Gagasannya sederhana namun revolusioner: setiap rumah harus punya
+          komputer. Dengan MS-DOS dan Windows, ia membuat sistem operasi yang
+          dipakai miliaran orang, lalu mengalihkan fokusnya ke filantropi
+          kesehatan global.
+        </p>
+      </div>
+
+      <div class="person reveal">
+        <div class="photo-wrap">
+          <img
+            src="https://cdn.phototourl.com/anon/2026-11-25-d7e4e9c1-2e22-40f7-bfda-596483aec68c.jpg"
+            alt="Elon Musk"
+            data-name="Elon Musk"
+            onerror="imgFallback(this)"
+            loading="lazy">
+        </div>
+        <h3>Elon Musk</h3>
+        <span class="role">CEO Tesla & SpaceX · 1971</span>
+        <p>
+          Mendorong dua industri yang dianggap mustahil: mobil listrik yang
+          layak dipakai sehari-hari (Tesla) dan roket yang bisa dipakai ulang
+          (SpaceX). Ia membuktikan bahwa ambisi besar bisa dieksekusi dengan
+          rekayasa yang disiplin.
+        </p>
+      </div>
+
+    </div>
   </div>
 </section>
 
-<footer>
-  <p><b> Project Ke 5 </b> — Website Bola Voli</p>
-  <p style="font-size:.8rem;margin-top:6px">Pengertian · Sejarah · Tokoh · Teknik · Peraturan · Manfaat — Dibuat untuk tugas & pembelajaran.</p>
-</footer>
+<!-- =====================================================
+     SECTION 4 — SEJARAH (TIMELINE)
+     ===================================================== -->
+<section id="sejarah" style="background:linear-gradient(180deg, transparent, rgba(168,85,247,.04), transparent);">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Perjalanan Waktu</span>
+      <h2 class="section-title">Sejarah Singkat Revolusi Digital</h2>
+      <p class="section-desc">
+        Dalam kurang dari 80 tahun, kita berpindah dari ruangan berisi ribuan
+        tabung vakum ke komputer seukuran telapak tangan yang lebih kuat dari
+        seluruh pusat komputasi NASA saat misi Apollo.
+      </p>
+    </div>
 
-<style>
-  ol.rules{margin:35px 0 0;display:grid;gap:14px;counter-reset:r}
-  ol.rules li{background:#fff;border-radius:14px;padding:16px 20px 16px 60px;
-    box-shadow:var(--shadow);position:relative;font-size:.93rem;counter-increment:r}
-  ol.rules li::before{content:counter(r);position:absolute;left:18px;top:50%;transform:translateY(-50%);
-    width:28px;height:28px;background:var(--orange);color:#fff;border-radius:50%;
-    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
-  .manfaat{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:45px}
-  .mf{background:var(--navy);color:#fff;border-radius:var(--radius);padding:30px}
-  .mf:nth-child(2){background:var(--orange)}
-  .mf h4{font-size:1.15rem;margin-bottom:14px}
-  .mf ul{list-style:none;display:grid;gap:10px}
-  .mf li{padding-left:26px;position:relative;font-size:.92rem;color:#eef3fa}
-  .mf li::before{content:'🏐';position:absolute;left:0;font-size:.85rem}
-  .sumber{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);margin-top:40px}
-  .sumber a{color:var(--orange);text-decoration:none;font-weight:600}
-  footer{background:var(--navy);color:#cdd8ea;text-align:center;padding:36px 20px;margin-top:90px}
-  footer b{color:#fff}
-  .reveal{opacity:0;transform:translateY(40px);transition:.8s ease}
-  .reveal.show{opacity:1;transform:none}
-  #toTop{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border:0;border-radius:50%;
-    background:var(--orange);color:#fff;font-size:1.2rem;cursor:pointer;display:none;
-    box-shadow:var(--shadow);z-index:99}
-  @media(max-width:860px){
-    .two{grid-template-columns:1fr}
-    .two.rev .img-box{order:0}
-    .manfaat{grid-template-columns:1fr}
-    .menu{position:absolute;top:100%;right:4%;flex-direction:column;background:var(--navy2);
-      border-radius:14px;padding:14px;display:none;min-width:220px}
-    .menu.open{display:flex}
-    .hamburger{display:block}
-  }
-</style>
+    <div class="timeline">
 
+      <div class="tl-item reveal">
+        <span class="tl-year">1946</span>
+        <h4>ENIAC — Komputer Elektronik Serbaguna Pertama</h4>
+        <p>
+          Beratnya 27 ton, memenuhi satu ruangan, dan menghabiskan daya
+          sebesar 150 kW. Tujuannya: menghitung tabel lintasan artileri.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">1969</span>
+        <h4>ARPANET — Cikal Bakal Internet</h4>
+        <p>
+          Pesan pertama yang dikirim antar komputer hanya berbunyi "LO"
+          (gagal di tengah jalan sebelum mengetik "LOGIN"). Dari sinilah
+          jaringan internet dunia berkembang.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">1971</span>
+        <h4>Mikroprosesor Intel 4004</h4>
+        <p>
+          Seluruh otak komputer dipadatkan ke satu keping silikon kecil.
+          Inilah titik balik yang membuat komputer bisa dibuat murah dan
+          massal.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">1989</span>
+        <h4>World Wide Web Lahir</h4>
+        <p>
+          Tim Berners-Lee menggabungkan HTTP, HTML, dan URL menjadi satu
+          sistem. Internet berubah dari alat militer/akademik menjadi ruang
+          publik global.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">2007</span>
+        <h4>iPhone — Komputer di Kantong</h4>
+        <p>
+          Smartphone layar sentuh mengubah cara manusia berkomunikasi,
+          berbelanja, bekerja, dan menghibur diri. Ribuan industri lahir
+          dan mati karena satu perangkat ini.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">2012</span>
+        <h4>Ledakan Deep Learning</h4>
+        <p>
+          Jaringan saraf tiruan "AlexNet" menghancurkan rekor pengenalan
+          gambar. Sejak saat itu AI berhenti jadi teori dan mulai masuk ke
+          produk sehari-hari.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">2022 →</span>
+        <h4>Era AI Generatif</h4>
+        <p>
+          Model bahasa besar mampu menulis, menerjemahkan, membuat gambar,
+          dan menulis kode. Komputer kini tidak hanya menghitung — ia
+          "memahami" bahasa manusia.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- =====================================================
+     SECTION 5 — KESIMPULAN
+     ===================================================== -->
+<section id="kesimpulan" style="background:linear-gradient(180deg, transparent, rgba(34,211,238,.05), transparent);">
+  <div class="container">
+    <div class="reveal" style="max-width:820px; margin:0 auto; text-align:center;">
+      <span class="eyebrow">Kesimpulan</span>
+      <h2 class="section-title">Teknologi Bukan Tujuan, Tapi Alat</h2>
+
+      <p class="section-desc" style="margin-bottom:22px;">
+        Dari seluruh perjalanan yang kita lihat — mulai dari roda, komputer
+        raksasa, internet, hingga kecerdasan buatan — satu hal tetap sama:
+        <strong>teknologi pada dasarnya adalah cara manusia memperluas
+        kemampuannya.</strong>
+      </p>
+
+      <p style="color:var(--muted); font-size:1.02rem; margin-bottom:36px;">
+        Ia bukan monster yang akan menggantikan kita, bukan pula dewa yang
+        harus disembah. Ia adalah cermin dari niat manusia: bisa menjadi alat
+        penyembuh atau senjata, tergantung siapa yang memegangnya. Karena itu,
+        memahami teknologi bukan lagi pilihan, melainkan keharusan agar kita
+        tidak sekadar menjadi penonton di era yang kita sendiri ciptakan.
+      </p>
+
+      <div style="display:inline-block; padding:22px 30px; border-radius:16px; background:rgba(34,211,238,.07); border:1px solid rgba(34,211,238,.25);">
+        <p style="margin:0; font-weight:600; color:var(--text); line-height:1.7;">
+          “Masa depan bukan tentang apa yang diciptakan mesin,<br>
+          tapi tentang apa yang dipilih manusia untuk dilakukan dengannya.”
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     FOOTER
+     ===================================================== -->
+
+  <div class="copyright">
+    Project Ke 2 - Semua foto tokoh berasal dari google.
+  </div>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
 <script>
-/* Reveal on scroll */
-const io=new IntersectionObserver(es=>es.forEach(e=>{
-  if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}
-}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* -----------------------------------------------------
+   1. BUKA/TUTUP MENU DI LAYAR KECIL
+   ----------------------------------------------------- */
+const burger    = document.getElementById('burger');
+const navLinks  = document.getElementById('navLinks');
 
-/* Counter animasi */
-const co=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return; co.unobserve(e.target);
-  const el=e.target,end=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now();
-  (function tick(t){const p=Math.min((t-t0)/1600,1);
-    el.textContent=(end*p).toFixed(dec).replace('.',',');
-    if(p<1)requestAnimationFrame(tick)})(t0);
-}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
-
-/* Scrollspy navbar */
-const secs=[...document.querySelectorAll('section[id]')],links=[...document.querySelectorAll('.menu a')];
-addEventListener('scroll',()=>{
-  const y=scrollY+120;
-  secs.forEach(s=>{if(y>=s.offsetTop&&y<s.offsetTop+s.offsetHeight){
-    links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+s.id))}});
-  document.getElementById('toTop').style.display=scrollY>600?'block':'none';
+burger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
 });
 
-/* Fallback gambar mati -> placeholder */
-document.querySelectorAll('img').forEach(img=>img.onerror=()=>{
-  img.style.background='linear-gradient(135deg,#0b1f3a,#ff6b35)';img.src='';});
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+
+/* -----------------------------------------------------
+   2. BAR PROGRES SCROLL
+   ----------------------------------------------------- */
+const progressBar = document.getElementById('progress');
+
+window.addEventListener('scroll', () => {
+  const scrollTop  = window.scrollY;
+  const docHeight  = document.documentElement.scrollHeight - window.innerHeight;
+  const percent    = docHeight > 2 ? (scrollTop / docHeight) * 100 : 0;
+  progressBar.style.width = percent + '%';
+});
+
+
+/* -----------------------------------------------------
+   3. ANIMASI REVEAL SAAT DI-SCROLL
+   ----------------------------------------------------- */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.20,
+  rootMargin: '0px 0px -60px 0px'
+});
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+
+/* -----------------------------------------------------
+   4. SOROT LINK NAVBAR SESUAI SECTION
+   ----------------------------------------------------- */
+const sections = document.querySelectorAll('section[id]');
+const navItems = document.querySelectorAll('.nav-links a');
+
+const activeObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.getAttribute('id');
+      navItems.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    }
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+
+sections.forEach(sec => activeObserver.observe(sec));
 </script>
+
 </body>
 </html>
