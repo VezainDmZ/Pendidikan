@@ -3,349 +3,1345 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jejak Merdeka: perjalanan sejarah Indonesia dari masa kolonial, kebangkitan nasional, proklamasi, perjuangan mempertahankan kemerdekaan, hingga Reformasi dan masa kini.">
-<title>Sejarah Indonesia — Sejarah Perjalanan Bangsa Indonesia</title>
+<title>Sejarah Kain Di Nusantara</title>
+<meta name="description" content="Ensiklopedia digital sejarah kain tradisional Indonesia">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --red:#a9232d;--red-dark:#741923;--gold:#d5ad58;--ink:#20232a;
-  --muted:#626873;--paper:#f5f2eb;--white:#fff;--line:#e8e1d5;
-  --shadow:0 14px 38px rgba(35,27,20,.09);--radius:20px;
+  --coklat-tua:#3b2314;
+  --soga:#5b3a1e;
+  --kayu:#8a5a2b;
+  --emas:#c9a227;
+  --emas-terang:#e8c86a;
+  --emas-gelap:#8a6d1a;
+  --maroon:#7b2d26;
+  --krem:#f7f1e5;
+  --krem-2:#efe4cf;
+  --tinta:#2c1c10;
+  --putih:#fffdf8;
+  --indigo:#1e3a5f;
+  --sage:#6b7a5a;
+  --shadow:0 18px 40px rgba(59,35,20,.16);
+  --shadow-berat:0 28px 60px rgba(59,35,20,.25);
+  --radius:18px;
+  --radius-kecil:10px;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.78}
-a{color:inherit}
-.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav-wrap{max-width:1200px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-weight:900;letter-spacing:.3px;color:var(--red);font-size:1.18rem;text-decoration:none;white-space:nowrap}
-.brand span{color:var(--gold)}
-nav{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
-nav a{text-decoration:none;color:#50545b;font-size:.84rem;font-weight:700;transition:.2s}
-nav a:hover{color:var(--red)}
-.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 11px;font-weight:700}
-.hero{min-height:560px;display:grid;place-items:center;text-align:center;color:white;padding:90px 22px 100px;position:relative;overflow:hidden;
-background:linear-gradient(110deg,rgba(16,20,27,.91),rgba(93,22,30,.78)),url('https://upload.wikimedia.org/wikipedia/commons/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg') center 35%/cover}
-.hero:after{content:"";position:absolute;inset:auto 0 0;height:8px;background:linear-gradient(90deg,var(--red) 0 50%,white 50%)}
-.hero-inner{max-width:900px;position:relative;z-index:1}
-.eyebrow{text-transform:uppercase;letter-spacing:4px;color:#f0d18d;font-size:.78rem;font-weight:800}
-.hero h1{font-size:clamp(2.6rem,7vw,5.3rem);line-height:1.08;margin:18px 0 22px;font-weight:900}
-.hero h1 span{color:#f0ca78}
-.hero p{font-size:clamp(1rem,2vw,1.2rem);max-width:760px;margin:auto;color:#f3f1ee}
-.hero-date{display:inline-block;margin-top:30px;padding:10px 22px;border:1px solid rgba(255,255,255,.45);border-radius:999px;font-weight:800;letter-spacing:2px;background:rgba(255,255,255,.1)}
-.container{max-width:1120px;margin:auto;padding:0 22px}
-.intro-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:-42px;position:relative;z-index:2}
-.stat{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:148px;overflow:hidden;background:linear-gradient(145deg,#fff 0%,#fffdf9 100%);border:1px solid rgba(169,35,45,.10);border-radius:20px;padding:22px 24px 20px 27px;box-shadow:0 12px 30px rgba(35,27,20,.08);text-align:left;transition:transform .25s,box-shadow .25s}
-.stat:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(var(--red),var(--gold))}
-.stat:after{content:"";position:absolute;width:92px;height:92px;border-radius:50%;right:-34px;top:-40px;background:rgba(213,173,88,.10)}
-.stat:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(35,27,20,.12)}
-.stat strong{display:block;color:var(--red);font-size:1.65rem;line-height:1.2;margin-bottom:7px;letter-spacing:.3px}
-.stat span{font-size:.9rem;color:#373b42;font-weight:800;line-height:1.35}
-.stat small{display:block;color:var(--muted);font-size:.78rem;line-height:1.5;margin-top:7px;max-width:260px}
-section{padding:76px 0 10px}
-.section-head{max-width:780px;margin-bottom:28px}
-.kicker{font-size:.76rem;color:var(--red);font-weight:900;letter-spacing:2px;text-transform:uppercase}
-h2{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.2;color:var(--red-dark);margin:8px 0 12px}
-.section-head p{color:var(--muted)}
-.card{background:white;border:1px solid rgba(120,90,50,.08);border-radius:var(--radius);padding:clamp(20px,4vw,34px);box-shadow:var(--shadow);margin:20px 0}
-.card h3{font-size:1.28rem;color:var(--red);margin:4px 0 10px}
-.card p{margin:0 0 13px}
-.card p:last-child{margin-bottom:0}
-.split{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
-figure{margin:0}
-.photo{overflow:hidden;border-radius:16px;background:#e6e0d5;aspect-ratio:16/10}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
-.photo:hover img{transform:scale(1.045)}
-figcaption{font-size:.8rem;color:#777;margin-top:8px;line-height:1.5}
-.note{border-left:4px solid var(--gold);background:#fbf7ed;padding:16px 18px;border-radius:0 12px 12px 0;margin:18px 0;color:#4e4b45}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.mini-card{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}
-.mini-card h3{color:var(--red);margin-bottom:8px}
-.pill{display:inline-block;background:#f7e9e7;color:var(--red-dark);font-size:.75rem;font-weight:800;padding:4px 10px;border-radius:999px;margin-bottom:9px}
-.image-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
-.image-grid .photo{aspect-ratio:4/3}
-.quote{background:#29272a;color:white;border-radius:20px;padding:30px;text-align:center;margin:28px 0}
-.quote h3{color:#f0ca78;letter-spacing:4px;margin-bottom:18px}
-.quote .text{font-family:Georgia,serif;font-size:1.15rem;line-height:2}
-.quote small{display:block;text-align:right;margin-top:18px;color:#e8d9bd}
-.timeline{position:relative;margin:28px 0 10px;padding-left:34px}
-.timeline:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--red),var(--gold))}
-.event{position:relative;margin:0 0 20px;background:white;border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
-.event:before{content:"";position:absolute;left:-32px;top:23px;width:15px;height:15px;border-radius:50%;background:var(--red);border:3px solid #f0d99e}
-.event time{font-weight:900;color:var(--red);display:block;margin-bottom:4px}
-.person-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.person{background:white;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-.person .photo{border-radius:0;aspect-ratio:5/4}
-.person div:last-child{padding:18px}
-.person h3{color:var(--red);font-size:1.05rem;margin-bottom:6px}
-.person p{font-size:.9rem;color:#555}
-.sources{font-size:.9rem;color:var(--muted)}
-.sources a{color:var(--red-dark);font-weight:700}
-footer{margin-top:80px;background:#1e2026;color:#d8d8d8;padding:48px 22px;text-align:center;border-top:5px solid var(--red)}
-footer strong{color:#f0ca78}
-footer p{max-width:760px;margin:8px auto;font-size:.9rem}
-.backtop{position:fixed;right:18px;bottom:18px;background:var(--red);color:white;text-decoration:none;padding:10px 14px;border-radius:999px;box-shadow:var(--shadow);font-weight:800}
-@media(max-width:850px){.split{grid-template-columns:1fr}.person-grid{grid-template-columns:repeat(2,1fr)}nav{gap:10px}nav a{font-size:.78rem}}
-@media(max-width:650px){
- .nav-wrap{align-items:flex-start;flex-wrap:wrap}.menu-btn{display:block}
- nav{display:none;width:100%;padding:8px 0 4px;flex-direction:column;align-items:flex-start}
- nav.open{display:flex}nav a{font-size:.9rem}
- .hero{min-height:490px;padding:75px 18px}.intro-strip{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-25px;gap:10px}
- .stat{min-height:132px;padding:16px 14px 15px 18px;border-radius:16px}.stat strong{font-size:1.3rem;margin-bottom:5px}.stat span{font-size:.78rem}.stat small{font-size:.7rem;margin-top:5px}
- section{padding-top:58px}.two-col,.image-grid,.person-grid{grid-template-columns:1fr}
- .container{padding:0 16px}.card{padding:20px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Plus Jakarta Sans',sans-serif;
+  color:var(--tinta);
+  background:var(--krem);
+  line-height:1.75;
+  overflow-x:hidden;
+  font-size:16px;
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+h1,h2,h3,h4,h5{font-family:'Playfair Display',serif;line-height:1.25}
+img{display:block;max-width:100%}
+a{color:var(--maroon);text-decoration:none}
+section{padding:100px 6%;scroll-margin-top:80px}
+.container{max-width:1200px;margin:auto}
+.serif{font-family:'Cormorant Garamond',serif}
+
+.pola{
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(201,162,39,.22) 0 6px, transparent 7px),
+    radial-gradient(circle at 70% 60%, rgba(201,162,39,.18) 0 5px, transparent 6px),
+    radial-gradient(circle at 45% 85%, rgba(123,45,38,.12) 0 4px, transparent 5px);
+  background-size:110px 110px;
+}
+.pola-garis{
+  background-image:repeating-linear-gradient(45deg,transparent,transparent 12px,rgba(201,162,39,.06) 12px,rgba(201,162,39,.06) 13px);
+}
+
+header{
+  position:fixed;
+  inset:0 0 auto 0;
+  z-index:100;
+  background:rgba(59,35,20,.92);
+  backdrop-filter:blur(12px);
+  color:var(--krem);
+  transition:.35s;
+}
+header.scrolled{background:rgba(59,35,20,.98);box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 6%}
+.brand{display:flex;gap:12px;align-items:center;font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:700;color:var(--emas-terang)}
+.brand span{
+  display:grid;
+  place-items:center;
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--emas),var(--maroon));
+  color:#fff;
+  font-size:1.2rem;
+}
+.menu{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+.menu a{color:#f3e7cf;text-decoration:none;font-size:.88rem;font-weight:600;padding:8px 12px;border-radius:30px;transition:.25s}
+.menu a:hover,.menu a.aktif{background:var(--emas);color:var(--coklat-tua)}
+.hamburger{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.hamburger i{width:26px;height:3px;background:var(--emas-terang);border-radius:3px;transition:.3s}
+
+.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+  padding:140px 6% 90px;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;
+  inset:0;
+  background:url('https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/3a40f5f68-bd2c-4556-b19e-758635653ffd3484.png') center/cover no-repeat;
+}
+.hero-bg::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(43,25,12,.82),rgba(59,35,20,.72) 55%,rgba(247,241,229,.06) 96%,var(--krem));
+}
+.hero-inner{position:relative;max-width:900px}
+.hero .kicker{
+  display:inline-block;
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  font-size:.78rem;
+  font-weight:700;
+  color:var(--emas-terang);
+  border:1px solid rgba(232,200,106,.55);
+  padding:9px 22px;
+  border-radius:30px;
+  margin-bottom:26px;
+  animation:fadeDown 1s ease;
+}
+.hero h1{
+  font-size:clamp(2.4rem,6vw,4.6rem);
+  font-weight:900;
+  text-shadow:0 6px 30px rgba(0,0,0,.5);
+  animation:fadeUp 1s ease .2s backwards;
+}
+.hero h1 em{color:var(--emas-terang);font-style:italic}
+.hero .subjudul{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:clamp(1.1rem,2vw,1.4rem);
+  color:#f1e6d0;
+  margin:18px auto 24px;
+  max-width:680px;
+  animation:fadeUp 1s ease .4s backwards;
+}
+.hero p{
+  margin:0 auto 34px;
+  max-width:680px;
+  font-size:1.02rem;
+  color:#f6ecd8;
+  animation:fadeUp 1s ease .6s backwards;
+}
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  font-weight:700;
+  padding:15px 32px;
+  border-radius:40px;
+  transition:.3s;
+  margin:6px;
+  cursor:pointer;
+  border:0;
+  font-size:.95rem;
+}
+.btn-emas{
+  background:linear-gradient(135deg,var(--emas),#b8860b);
+  color:var(--coklat-tua);
+  box-shadow:0 10px 26px rgba(201,162,39,.45);
+}
+.btn-emas:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(201,162,39,.6)}
+.btn-outline{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--coklat-tua)}
+.btn-maroon{background:var(--maroon);color:#fff}
+.btn-maroon:hover{background:#5f1f18;transform:translateY(-2px)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+
+.stats{background:var(--coklat-tua);color:var(--krem);padding:0 6%}
+.stats .container{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:44px 0;text-align:center}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:2.1rem;color:var(--emas-terang);margin-bottom:6px}
+.stat small{font-size:.85rem;color:#e9dcc3;line-height:1.5}
+
+.judul{text-align:center;max-width:760px;margin:0 auto 60px}
+.judul .label{letter-spacing:.3em;text-transform:uppercase;font-size:.75rem;font-weight:800;color:var(--maroon)}
+.judul h2{font-size:clamp(1.9rem,4vw,2.8rem);color:var(--coklat-tua);margin:10px 0 14px}
+.judul p{color:#6b543c;font-size:1.02rem}
+.garis{width:78px;height:4px;margin:18px auto 0;border-radius:4px;background:linear-gradient(90deg,var(--maroon),var(--emas))}
+
+#pengertian{background:var(--krem)}
+.dua-kolom{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.dua-kolom h3{color:var(--soga);font-size:1.45rem;margin:28px 0 10px;display:flex;align-items:center;gap:12px}
+.dua-kolom h3::before{
+  content:"";
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  background:var(--emas);
+  flex:none;
+  box-shadow:0 0 0 4px rgba(201,162,39,.2);
+}
+.dua-kolom p{color:#54422e}
+.foto-berbingkai{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-berat)}
+.foto-berbingkai img{width:100%;height:540px;object-fit:cover;transition:.6s}
+.foto-berbingkai:hover img{transform:scale(1.05)}
+.foto-berbingkai figcaption{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  padding:18px 22px;
+  background:linear-gradient(transparent,rgba(43,25,12,.92));
+  color:#f3e7cf;
+  font-size:.88rem;
+}
+.kotak-info{
+  margin-top:34px;
+  background:linear-gradient(135deg,#fff8ea,#f3e6c8);
+  border-left:6px solid var(--emas);
+  border-radius:14px;
+  padding:22px 26px;
+  box-shadow:var(--shadow);
+}
+.kotak-info b{color:var(--maroon)}
+
+#filosofi{background:var(--krem-2)}
+.grid-warna{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.warna{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:.35s;background:var(--putih)}
+.warna:hover{transform:translateY(-6px);box-shadow:var(--shadow-berat)}
+.warna .swatch{
+  height:140px;
+  display:grid;
+  place-items:center;
+  color:#fff;
+  font-family:'Playfair Display',serif;
+  font-size:2rem;
+  font-weight:800;
+  text-shadow:0 2px 10px rgba(0,0,0,.4);
+}
+  
+.warna .isi{padding:18px 18px 22px}
+.warna h4{color:var(--coklat-tua);font-size:1.1rem;margin-bottom:6px}
+.warna .asal{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon);margin-bottom:8px}
+.warna p{font-size:.85rem;color:#5c4834}
+
+#proses{background:var(--krem)}
+.grid-proses{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.langkah{
+  background:var(--putih);
+  border-radius:var(--radius);
+  padding:28px 24px;
+  box-shadow:var(--shadow);
+  transition:.35s;
+  position:relative;
+  overflow:hidden;
+}
+.langkah:hover{transform:translateY(-6px);box-shadow:var(--shadow-berat)}
+.langkah::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:4px;
+  background:linear-gradient(90deg,var(--maroon),var(--emas));
+}
+.langkah .no{
+  font-family:'Playfair Display',serif;
+  font-size:3rem;
+  font-weight:900;
+  color:var(--emas);
+  line-height:1;
+  margin-bottom:12px;
+  opacity:.85;
+}
+.langkah h4{color:var(--coklat-tua);font-size:1.15rem;margin-bottom:8px}
+.langkah p{font-size:.9rem;color:#5c4834}
+
+#sejarah{background:var(--krem-2)}
+.timeline{position:relative;max-width:1000px;margin:auto}
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:0;
+  bottom:0;
+  width:4px;
+  transform:translateX(-50%);
+  background:linear-gradient(var(--maroon),var(--emas));
+  border-radius:4px;
+}
+.t-item{position:relative;width:50%;padding:20px 48px 10px}
+.t-item:nth-child(odd){left:0;text-align:right}
+.t-item:nth-child(even){left:50%}
+.t-item .titik{
+  position:absolute;
+  top:32px;
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  background:var(--emas);
+  border:4px solid var(--krem-2);
+  box-shadow:0 0 0 3px var(--maroon);
+}
+.t-item:nth-child(odd) .titik{right:-11px}
+.t-item:nth-child(even) .titik{left:-11px}
+.t-kartu{
+  background:var(--putih);
+  border-radius:16px;
+  padding:22px 26px;
+  box-shadow:0 10px 28px rgba(59,35,20,.1);
+  transition:.3s;
+  text-align:left;
+}
+.t-kartu:hover{transform:translateY(-4px);box-shadow:var(--shadow-berat)}
+.t-kartu .tahun{font-family:'Playfair Display',serif;font-weight:800;color:var(--maroon);font-size:1.15rem}
+.t-kartu h4{color:var(--coklat-tua);font-size:1.12rem;margin:4px 0 8px}
+.t-kartu p{font-size:.92rem;color:#5c4834}
+
+#jenis{background:var(--krem)}
+.grid-jenis{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.kartu{
+  background:var(--putih);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 10px 28px rgba(59,35,20,.1);
+  transition:.35s;
+  display:flex;
+  flex-direction:column;
+}
+.kartu:hover{transform:translateY(-8px);box-shadow:var(--shadow-berat)}
+.kartu .foto{height:240px;overflow:hidden}
+.kartu .foto img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.kartu:hover .foto img{transform:scale(1.08)}
+.kartu .isi{padding:22px 24px 28px;flex:1}
+.kartu .asal{
+  display:inline-block;
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#fff;
+  background:var(--maroon);
+  padding:4px 12px;
+  border-radius:20px;
+  margin-bottom:12px;
+}
+.kartu h3{color:var(--coklat-tua);font-size:1.3rem;margin-bottom:8px}
+.kartu p{font-size:.92rem;color:#5c4834;margin-bottom:10px}
+.kartu .detail{
+  font-size:.82rem;
+  color:#8a6d1a;
+  font-weight:600;
+  border-top:1px dashed rgba(138,109,26,.3);
+  padding-top:10px;
+  margin-top:10px;
+}
+
+.tabel-wrap{overflow-x:auto;margin-top:50px;border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;background:var(--putih);font-size:.9rem}
+thead{background:var(--coklat-tua);color:var(--emas-terang)}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid #efe4cf}
+tbody tr:hover{background:#faf4e5}
+th{font-weight:700;letter-spacing:.05em}
+
+#motif{background:linear-gradient(160deg,var(--coklat-tua),#57351c);color:var(--krem)}
+#motif .judul h2{color:var(--emas-terang)}
+#motif .judul p{color:#e9dcc3}
+#motif .judul .label{color:var(--emas-terang)}
+.grid-motif{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.motif{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(232,200,106,.28);
+  border-radius:16px;
+  padding:26px;
+  transition:.3s;
+}
+.motif:hover{background:rgba(232,200,106,.14);transform:translateY(-5px)}
+.motif .ikon{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--emas-terang);font-weight:800}
+.motif h4{color:#fff;margin:10px 0 6px;font-size:1.1rem}
+.motif p{font-size:.9rem;color:#efe2c8}
+
+#upacara{background:var(--krem-2)}
+.grid-upacara{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.upacara{
+  background:var(--putih);
+  border-radius:var(--radius);
+  padding:26px 22px;
+  text-align:center;
+  box-shadow:var(--shadow);
+  transition:.35s;
+  border-top:4px solid var(--emas);
+}
+.upacara:hover{transform:translateY(-6px);box-shadow:var(--shadow-berat)}
+.upacara .ikon{font-size:2.4rem;margin-bottom:10px}
+.upacara h4{color:var(--coklat-tua);font-size:1.1rem;margin-bottom:8px}
+.upacara p{font-size:.88rem;color:#5c4834}
+
+#tokoh{background:var(--krem)}
+.grid-tokoh{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.tokoh{
+  background:var(--putih);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:.35s;
+  text-align:center;
+}
+.tokoh:hover{transform:translateY(-8px);box-shadow:var(--shadow-berat)}
+.tokoh .foto{height:260px;overflow:hidden;background:var(--soga)}
+.tokoh .foto img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.tokoh:hover .foto img{transform:scale(1.07)}
+.tokoh .isi{padding:20px 20px 28px}
+.tokoh .gelar{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon)}
+.tokoh h3{color:var(--coklat-tua);font-size:1.15rem;margin:6px 0 4px}
+.tokoh .lahir{font-size:.8rem;color:#9a7b57;margin-bottom:10px}
+.tokoh p{font-size:.88rem;color:#5c4834}
+.catatan-tokoh{
+  margin-top:38px;
+  text-align:center;
+  font-style:italic;
+  color:#6b543c;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.15rem;
+}
+
+#galeri{background:var(--krem-2)}
+.grid-galeri{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g-item{
+  position:relative;
+  border-radius:14px;
+  overflow:hidden;
+  cursor:zoom-in;
+  box-shadow:0 8px 22px rgba(59,35,20,.12);
+}
+.g-item img{width:100%;height:220px;object-fit:cover;transition:.5s}
+.g-item:hover img{transform:scale(1.08)}
+.g-item::after{
+  content:"+";
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  font-size:2rem;
+  color:#fff;
+  background:rgba(59,35,20,.4);
+  opacity:0;
+  transition:.3s;
+}
+.g-item:hover::after{opacity:1}
+.g-item.besar{grid-column:span 2;grid-row:span 2}
+.g-item.besar img{height:100%;min-height:456px}
+
+#tantangan{background:var(--krem)}
+.grid-tantangan{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:1000px;margin:auto}
+.tantangan{
+  background:var(--putih);
+  border-radius:var(--radius);
+  padding:26px 28px;
+  box-shadow:var(--shadow);
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+  border-left:5px solid var(--maroon);
+}
+.tantangan .ikon{font-size:2rem;flex:none}
+.tantangan h4{color:var(--coklat-tua);font-size:1.1rem;margin-bottom:6px}
+.tantangan p{font-size:.9rem;color:#5c4834}
+
+#fakta{background:var(--krem-2)}
+.grid-fakta{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:1000px;margin:auto}
+.fakta{
+  background:var(--putih);
+  border-radius:16px;
+  padding:22px 26px;
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+  box-shadow:var(--shadow);
+}
+.fakta .no{
+  flex:none;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-weight:800;
+  color:#fff;
+  background:linear-gradient(135deg,var(--maroon),var(--emas));
+}
+.fakta b{color:var(--coklat-tua)}
+.fakta p{font-size:.92rem;color:#5c4834}
+
+#rawat{background:var(--krem)}
+.grid-rawat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:auto}
+.rawat{
+  background:var(--putih);
+  border-radius:var(--radius);
+  padding:24px;
+  box-shadow:var(--shadow);
+  text-align:center;
+  transition:.3s;
+}
+.rawat:hover{transform:translateY(-4px)}
+.rawat .ikon{font-size:2.2rem;margin-bottom:10px}
+.rawat h4{color:var(--coklat-tua);margin-bottom:8px;font-size:1.05rem}
+.rawat p{font-size:.88rem;color:#5c4834}
+
+.penutup{
+  background:linear-gradient(rgba(43,25,12,.88),rgba(43,25,12,.9)),url('https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/2a40f5f68-bd2c-4556-b19e-758635653ffd7797.png') center/cover fixed;
+  text-align:center;
+  color:#fff;
+}
+.penutup h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--emas-terang);margin-bottom:14px}
+.penutup p{
+  max-width:680px;
+  margin:0 auto 30px;
+  color:#f1e6d0;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.2rem;
+}
+
+footer{background:#241307;color:#c9b795;padding:60px 6% 30px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;max-width:1200px;margin:auto}
+footer h4{color:var(--emas-terang);font-size:1.1rem;margin-bottom:14px}
+footer a{color:#c9b795;text-decoration:none}
+footer a:hover{color:var(--emas-terang)}
+footer ul{list-style:none}
+footer li{margin-bottom:8px;font-size:.92rem}
+.garis-kaki{
+  max-width:1200px;
+  margin:40px auto 0;
+  border-top:1px solid rgba(201,162,39,.25);
+  padding-top:20px;
+  text-align:center;
+  font-size:.85rem;
+  color:#8f7a58;
+}
+
+.lightbox{
+  position:fixed;
+  inset:0;
+  background:rgba(20,10,4,.94);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:200;
+  padding:5vh 5vw;
+  flex-direction:column;
+  gap:14px;
+}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:78vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lightbox p{color:#efe2c8;font-size:.95rem;text-align:center;max-width:700px}
+.lightbox .tutup{
+  position:absolute;
+  top:18px;
+  right:24px;
+  background:var(--maroon);
+  color:#fff;
+  border:0;
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  font-size:1.3rem;
+  cursor:pointer;
+}
+
+.naik{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  border:0;
+  background:var(--emas);
+  color:var(--coklat-tua);
+  font-size:1.3rem;
+  font-weight:800;
+  cursor:pointer;
+  opacity:0;
+  pointer-events:none;
+  transition:.3s;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+  z-index:90;
+}
+.naik.tampil{opacity:1;pointer-events:auto}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .grid-jenis,.grid-tokoh,.grid-upacara{grid-template-columns:repeat(2,1fr)}
+  .grid-warna{grid-template-columns:repeat(3,1fr)}
+  .grid-motif,.grid-proses,.grid-rawat{grid-template-columns:repeat(2,1fr)}
+  .grid-galeri{grid-template-columns:repeat(3,1fr)}
+  .g-item.besar{grid-column:span 2;grid-row:auto}
+  .g-item.besar img{min-height:260px;height:300px}
+  .dua-kolom{grid-template-columns:1fr}
+  .foto-berbingkai img{height:400px}
+  .stats .container{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .menu{
+    position:fixed;
+    top:74px;
+    right:-100%;
+    flex-direction:column;
+    background:rgba(59,35,20,.98);
+    width:78%;
+    height:100vh;
+    padding:30px;
+    gap:14px;
+    transition:.4s;
+    align-items:flex-start;
+  }
+  .menu.buka{right:0}
+  .hamburger{display:flex}
+  .timeline::before{left:18px}
+  .t-item{width:100%;left:0!important;text-align:left!important;padding:14px 0 6px 52px}
+  .t-item .titik{left:8px!important;right:auto!important}
+  .grid-warna,.grid-tantangan{grid-template-columns:1fr}
+  .grid-fakta{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .grid-jenis,.grid-tokoh,.grid-upacara,.grid-motif,.grid-proses,.grid-rawat{grid-template-columns:1fr}
+  .grid-galeri{grid-template-columns:1fr 1fr}
+  section{padding:70px 6%}
+  .foot-grid{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
-<header class="topbar" id="atas">
- <div class="nav-wrap">
-  <a class="brand" href="#atas">Sejarah<span>Indonesia</span></a>
-  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
-  <nav id="mainNav" aria-label="Navigasi utama">
-   <a href="#pengantar">Pengantar</a><a href="#kolonial">Kolonial</a><a href="#nasional">Kebangkitan</a>
-   <a href="#jepang">Pendudukan Jepang</a><a href="#proklamasi">Proklamasi</a><a href="#revolusi">Revolusi</a>
-   <a href="#indonesia">Indonesia Modern</a><a href="#tokoh">Tokoh</a><a href="#linimasa">Linimasa</a>
+  <!-- ================= NAVIGASI ================= -->
+<header id="header">
+  <nav class="nav">
+    <div class="brand"<span> Sejarah Kain Di&nbsp;Nusantara </span> </div>
+    <ul class="menu" id="menu">
+      <li><a href="#beranda" class="aktif">Beranda</a></li>
+      <li><a href="#pengertian">Pengertian</a></li>
+      <li><a href="#filosofi">Filosofi Warna</a></li>
+      <li><a href="#proses">Proses</a></li>
+      <li><a href="#sejarah">Sejarah</a></li>
+      <li><a href="#jenis">Jenis Kain</a></li>
+      <li><a href="#motif">Motif</a></li>
+      <li><a href="#upacara">Upacara</a></li>
+      <li><a href="#tokoh">Tokoh</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Buka menu"><i></i><i></i><i></i></button>
   </nav>
- </div>
 </header>
 
-<header class="hero">
- <div class="hero-inner">
-  <div class="eyebrow">Arsip perjalanan bangsa</div>
-  <h1>Sejarah <span>Kemerdekaan</span> Indonesia</h1>
-  <p>Menelusuri perjalanan panjang Nusantara: dari kolonialisme, lahirnya kesadaran kebangsaan, Proklamasi 1945, perjuangan mempertahankan kedaulatan, hingga kehidupan Indonesia pada masa kini.</p>
-  <div class="hero-date">17 AGUSTUS 1945 · HARI KEMERDEKAAN</div>
- </div>
-</header>
+<!-- ================= HERO ================= -->
+<section class="hero" id="beranda">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <span class="kicker">Warisan Budaya Takbenda Indonesia · UNESCO 2009</span>
+    <h1>Sejarah Kain <em>Nusantara</em></h1>
+    <p class="subjudul">"Menenun bukan sekadar membuat kain, ia adalah menulis doa, menjaga ingatan, dan merajut bangsa."</p>
+    <p>Dari tangan-tangan pengrajin di zaman Majapahit hingga panggung dunia di KTT APEC 1994, menelusuri perjalanan panjang batik, tenun, songket, ulos, sasirangan, lurik, besurek, dan gringsing sebagai identitas bangsa.</p>
+  </div>
+</section>
 
-<main class="container">
- <div class="intro-strip" aria-label="Tonggak penting sejarah Indonesia">
-  <article class="stat"><strong>1908</strong><span>Kebangkitan Nasional</span><small>Budi Utomo berdiri dan menjadi salah satu penanda tumbuhnya organisasi modern.</small></article>
-  <article class="stat"><strong>1928</strong><span>Sumpah Pemuda</span><small>Tekad persatuan: satu tanah air, satu bangsa, dan satu bahasa Indonesia.</small></article>
-  <article class="stat"><strong>1942</strong><span>Pendudukan Jepang</span><small>Berakhirnya pemerintahan kolonial Belanda dan dimulainya masa pendudukan militer Jepang.</small></article>
-  <article class="stat"><strong>1945</strong><span>Proklamasi Kemerdekaan</span><small>Indonesia menyatakan kemerdekaannya pada 17 Agustus 1945.</small></article>
-  <article class="stat"><strong>1949</strong><span>Pengakuan Kedaulatan</span><small>Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat pada 27 Desember.</small></article>
-  <article class="stat"><strong>1998</strong><span>Awal Era Reformasi</span><small>Perubahan politik besar membuka jalan bagi demokratisasi dan pembaruan kelembagaan.</small></article>
- </div>
+<!-- ================= STATISTIK ================= -->
+<div class="stats">
+  <div class="container">
+    <div class="stat reveal"><b>Abad ke-14</b><small>Batik berkembang sejak era Kerajaan Majapahit</small></div>
+    <div class="stat reveal"><b>2 Okt 2009</b><small>Batik diakui UNESCO sebagai warisan dunia</small></div>
+    <div class="stat reveal"><b>1994</b><small>"Diplomasi batik" para pemimpin dunia di KTT APEC Bogor</small></div>
+    <div class="stat reveal"><b>8+</b><small>Jenis kain tradisional ikonik Nusantara</small></div>
+  </div>
+</div>
+  <!-- ================= PENGERTIAN ================= -->
+<section id="pengertian">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Apa itu Kain?</span>
+      <h2>Pengertian Kain dan Wastra Tradisional</h2>
+      <p>Sebelum menelusuri sejarahnya, mari pahami dulu makna di balik setiap helainya.</p>
+      <div class="garis"></div>
+    </div>
 
- <section id="pengantar">
-  <div class="section-head"><div class="kicker">01 · Memahami sejarah</div><h2>Pengantar: Kemerdekaan Bukan Peristiwa yang Berdiri Sendiri</h2>
-   <p>Kemerdekaan merupakan hasil dari proses panjang yang melibatkan banyak generasi, daerah, organisasi, dan bentuk perjuangan.</p></div>
-  <div class="card split">
-   <div>
-    <p>Sejarah kemerdekaan Indonesia tidak dapat dipahami hanya dengan mengingat tanggal 17 Agustus 1945. Proklamasi memang menjadi pernyataan resmi bahwa bangsa Indonesia merdeka, tetapi peristiwa tersebut lahir dari pengalaman panjang masyarakat Nusantara menghadapi kekuasaan kolonial, eksploitasi sumber daya, ketidakadilan, dan pembatasan hak politik.</p>
-    <p>Perlawanan terhadap kekuasaan asing telah berlangsung di berbagai wilayah jauh sebelum muncul istilah Indonesia sebagai identitas kebangsaan modern. Perjuangan kemudian mengalami perubahan: dari perlawanan lokal yang dipimpin kerajaan atau tokoh daerah, berkembang menjadi gerakan pendidikan, pers, organisasi modern, diplomasi, dan persatuan nasional.</p>
-    <p>Karena itu, kemerdekaan perlu dilihat sebagai hasil gabungan perjuangan rakyat, pemikiran para tokoh, perubahan situasi dunia, serta keputusan politik yang diambil pada saat yang menentukan.</p>
-    <div class="note"><strong>Gagasan utama:</strong> Proklamasi adalah titik awal negara Indonesia yang merdeka, bukan akhir dari seluruh perjuangan. Setelah 1945, bangsa Indonesia masih harus mempertahankan kedaulatan dan membangun lembaga negara.</div>
-   </div>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-ab71d0fb-0df0-44a1-a744-93e66c509060.jpg" alt="Dokumentasi pembacaan Proklamasi Kemerdekaan Indonesia" loading="lazy"></div><figcaption>Dokumentasi pembacaan Proklamasi Kemerdekaan Indonesia, 17 Agustus 1945.</figcaption></figure>
-  </div>
- </section>
+    <div class="dua-kolom">
+      <div class="reveal">
+        <h3>Kain / Wastra</h3>
+        <p><b>Kain</b> adalah bahan yang terbentuk dari benang (kapas, sutra, serat alam, atau sintetis) yang dipintal lalu dijalin melalui teknik tenun, celup, cap, atau gambar. Dalam konteks budaya Indonesia, kain tradisional sering disebut <b>wastra</b> — bukan sekadar penutup tubuh, melainkan media simbol, status, ritual, dan identitas masyarakat penenunnya.</p>
 
- <section id="kolonial">
-  <div class="section-head"><div class="kicker">02 · Masa kolonial</div><h2>Kedatangan Bangsa Eropa dan Perluasan Kekuasaan Kolonial</h2>
-   <p>Perdagangan rempah-rempah menjadi salah satu pintu masuk persaingan bangsa Eropa di kepulauan Nusantara.</p></div>
-  <div class="card">
-   <h3>Perdagangan, monopoli, dan VOC</h3>
-   <p>Sejak akhir abad ke-15 dan awal abad ke-16, bangsa-bangsa Eropa berlayar ke Asia untuk mencari jalur perdagangan dan komoditas bernilai tinggi. Kepulauan Nusantara memiliki cengkih, pala, lada, dan hasil bumi lain yang sangat diminati. Portugis mencapai Malaka pada 1511 dan kemudian memperluas pengaruhnya ke kawasan perdagangan rempah, termasuk Maluku.</p>
-   <p>Belanda datang ke Banten pada 1596. Pada 1602, sejumlah perusahaan dagang Belanda disatukan dalam Vereenigde Oostindische Compagnie (VOC). VOC memperoleh hak istimewa dari pemerintah Belanda, antara lain hak membuat perjanjian, membangun benteng, memelihara pasukan, dan melakukan monopoli perdagangan. Dengan kekuatan ekonomi dan militernya, VOC ikut campur dalam politik kerajaan-kerajaan setempat.</p>
-   <p>VOC dibubarkan pada 1799. Setelah itu, wilayah kekuasaannya diambil alih pemerintah Belanda dan berkembang menjadi pemerintahan kolonial Hindia Belanda. Penguasaan Belanda tidak berlangsung seragam di seluruh Nusantara; beberapa wilayah dikuasai lebih awal, sedangkan daerah lain baru berada di bawah kendali kolonial setelah perang dan ekspansi pada abad ke-19 hingga awal abad ke-20.</p>
-  </div>
-  <div class="two-col">
-   <article class="mini-card"><span class="pill">Dampak ekonomi</span><h3>Eksploitasi sumber daya</h3><p>Berbagai kebijakan kolonial diarahkan untuk memperoleh keuntungan dari hasil bumi dan tenaga kerja. Sistem Tanam Paksa yang diperkenalkan pada 1830 mewajibkan sebagian penduduk menyediakan tanaman ekspor atau tenaga untuk kepentingan pemerintah kolonial. Pelaksanaannya menimbulkan beban berat dan penderitaan di banyak daerah.</p></article>
-   <article class="mini-card"><span class="pill">Dampak sosial-politik</span><h3>Ketimpangan dan perlawanan</h3><p>Struktur masyarakat kolonial membatasi kesempatan dan hak penduduk pribumi. Ketidakpuasan terhadap pajak, monopoli, campur tangan politik, dan penguasaan tanah memicu perlawanan di berbagai daerah. Perlawanan tersebut memiliki latar dan tujuan yang beragam, tidak selalu merupakan gerakan nasional yang terkoordinasi.</p></article>
-  </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-5ff7b930-2332-4636-b5c0-dab5357ebbf5.jpg" alt="Jalan Raya Pos di Pulau Jawa" loading="lazy"></div><figcaption>Jalan Raya Pos Daendels merupakan salah satu proyek besar pemerintahan kolonial di Jawa.</figcaption></figure>
-   <div><h3>Perlawanan di berbagai wilayah</h3><p>Sejarah kolonial juga diwarnai perlawanan besar, seperti Perang Diponegoro (1825–1830), Perang Padri (1821–1837), Perang Aceh (mulai 1873), perlawanan Pattimura di Maluku (1817), dan perjuangan rakyat Bali. Masing-masing memiliki sebab, pemimpin, strategi, serta kondisi lokal yang berbeda.</p><p>Walaupun banyak perlawanan berhasil dipadamkan secara militer, pengalaman tersebut meninggalkan ingatan kolektif tentang penindasan dan keberanian mempertahankan tanah serta martabat masyarakat.</p></div>
-  </div>
- </section>
+        <h3>Batik</h3>
+        <p>Kata <b>“batik”</b> umumnya ditelusuri dari bahasa Jawa <i>“amba”</i> (menulis/menggambar) dan <i>“titik”</i> (titik), sehingga berarti “menulis titik”. Batik adalah kain yang dibuat dengan teknik <i>wax-resist dyeing</i>: malam (lilin) ditutupkan dengan <b>canting</b> (batik tulis) atau <b>cap</b> tembaga untuk menahan pewarna, sehingga motif terbentuk dari celah-celah yang tidak terkena warna. Teknik utamanya: <b>tulis, cap, dan printing</b>.</p>
 
- <section id="nasional">
-  <div class="section-head"><div class="kicker">03 · Kesadaran kebangsaan</div><h2>Kebangkitan Nasional dan Lahirnya Persatuan Indonesia</h2>
-   <p>Perjuangan mulai menggunakan organisasi modern, pendidikan, surat kabar, dan gagasan tentang satu bangsa.</p></div>
-  <div class="card">
-   <h3>Perubahan cara berjuang</h3>
-   <p>Memasuki awal abad ke-20, pendidikan modern, perkembangan pers, mobilitas penduduk, dan komunikasi antardaerah ikut mendorong tumbuhnya kesadaran baru. Sebagian kaum terpelajar mulai menyadari bahwa ketertinggalan dan ketidakadilan tidak cukup dihadapi melalui perlawanan setempat. Diperlukan organisasi yang mampu menyuarakan kepentingan masyarakat secara lebih luas.</p>
-   <p>Budi Utomo berdiri pada 20 Mei 1908 dan sering diperingati sebagai tonggak Kebangkitan Nasional. Organisasi ini pada awalnya berfokus pada pendidikan dan kemajuan sosial, terutama di kalangan masyarakat Jawa dan Madura. Setelah itu berkembang organisasi lain dengan jangkauan dan gagasan yang berbeda, seperti Sarekat Islam, Indische Partij, Muhammadiyah, serta organisasi kepemudaan.</p>
-  </div>
-  <div class="image-grid">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-3c8fd4cb-7a31-4be8-9264-bcdf415def57.jpg" alt="Tokoh organisasi Budi Utomo" loading="lazy"></div><figcaption>Budi Utomo menjadi salah satu tonggak perkembangan organisasi modern.</figcaption></figure>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-a697faf1-547d-4c92-83fe-8d55f2680e31.jpg" alt="Dokumentasi Sarekat Islam" loading="lazy"></div><figcaption>Sarekat Islam berkembang sebagai organisasi dengan basis anggota yang luas.</figcaption></figure>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-738c364e-5272-404b-aceb-12a9eda1731c.jpg" alt="Dokumentasi tokoh pergerakan" loading="lazy"></div><figcaption>Gerakan politik dan pers memperluas kritik terhadap kolonialisme.</figcaption></figure>
-  </div>
-  <div class="card">
-   <h3>Sumpah Pemuda, 28 Oktober 1928</h3>
-   <p>Kongres Pemuda II mempertemukan berbagai organisasi pemuda dari latar daerah yang berbeda. Dalam kongres tersebut, para peserta menyatakan tekad untuk bertumpah darah satu, berbangsa satu, dan menjunjung bahasa persatuan, yaitu Indonesia. Ikrar ini dikenal sebagai Sumpah Pemuda.</p>
-   <p>Makna penting Sumpah Pemuda bukan sekadar rumusan tiga kalimat. Peristiwa ini menunjukkan kesediaan kelompok-kelompok pemuda untuk menempatkan identitas kebangsaan di atas perbedaan daerah. Bahasa Indonesia kemudian menjadi sarana komunikasi dan simbol persatuan yang sangat penting dalam pembentukan bangsa.</p>
-   <div class="note">Persatuan nasional tidak terbentuk secara otomatis. Ia dibangun melalui pertemuan, perdebatan, kerja organisasi, dan kesediaan untuk bekerja sama melampaui perbedaan.</div>
-  </div>
- </section>
+        <h3>Tenun dan Ikat</h3>
+        <p><b>Tenun</b> dibuat dengan menyilangkan benang lungsin (memanjang) dan benang pakan (melintang) di atas gedogan atau alat tenun. Pada <b>tenun ikat</b>, benang diikat dan diwarnai <i>sebelum</i> ditenun sehingga motif “muncul” dari pengaturan benang, teknik yang diperkirakan sudah dikenal sejak masa Neolitikum di Nusantara.</p>
 
- <section id="jepang">
-  <div class="section-head"><div class="kicker">04 · 1942–1945</div><h2>Pendudukan Jepang dan Persiapan Kemerdekaan</h2>
-   <p>Berakhirnya kekuasaan Belanda pada 1942 tidak berarti rakyat langsung memperoleh kebebasan.</p></div>
-  <div class="card split">
-   <div><p>Jepang menduduki Hindia Belanda pada 1942 setelah serangkaian operasi militer dalam Perang Dunia II. Pemerintah kolonial Belanda menyerah kepada Jepang pada Maret 1942. Pada awal kedatangannya, Jepang menggunakan propaganda sebagai “saudara tua” Asia dan menjanjikan pembebasan dari kolonialisme Barat.</p>
-   <p>Dalam kenyataannya, pemerintahan militer Jepang menerapkan kontrol ketat, mengerahkan sumber daya untuk kebutuhan perang, melakukan sensor, dan memobilisasi penduduk. Romusha, yaitu pengerahan tenaga kerja paksa, menyebabkan penderitaan besar. Kekurangan pangan, penyakit, dan kekerasan juga dialami masyarakat di berbagai daerah.</p>
-   <p>Meski demikian, masa pendudukan turut mengubah situasi politik. Sejumlah tokoh Indonesia memperoleh ruang terbatas untuk berorganisasi dan berpidato, sementara pemuda mendapat pengalaman dalam organisasi semi-militer. Pengalaman tersebut kemudian menjadi salah satu unsur dalam dinamika menjelang kemerdekaan.</p></div>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-739ac2f0-bb3c-4685-b8a5-aa8db52c871b.jpg" alt="Dokumentasi pendudukan Jepang di Indonesia" loading="lazy"></div><figcaption>Pendudukan Jepang berlangsung pada 1942 hingga 1945.</figcaption></figure>
-  </div>
-  <div class="two-col">
-   <article class="mini-card"><span class="pill">BPUPKI</span><h3>Membahas dasar dan rancangan negara</h3><p>BPUPKI dibentuk pada 1945 untuk menyelidiki dan mempersiapkan hal-hal penting bagi kemerdekaan. Sidangnya membahas dasar negara, bentuk negara, wilayah, serta rancangan Undang-Undang Dasar. Dalam sidang inilah berbagai gagasan tentang dasar negara dikemukakan, termasuk pidato Soekarno pada 1 Juni 1945.</p></article>
-   <article class="mini-card"><span class="pill">PPKI</span><h3>Menetapkan perangkat awal negara</h3><p>Setelah BPUPKI dibubarkan, PPKI dibentuk untuk melanjutkan persiapan kemerdekaan. Sesudah Proklamasi, PPKI bersidang pada 18 Agustus 1945 dan mengesahkan UUD 1945 serta memilih Soekarno sebagai Presiden dan Mohammad Hatta sebagai Wakil Presiden.</p></article>
-  </div>
- </section>
+        <div class="kotak-info">
+          <b>💡 Tahukah kamu?</b> Setiap helai kain tradisional mengandung <i>filosofi</i>: warna, motif, dan cara memakainya bisa menandakan status sosial, usia, daerah asal, hingga doa dalam siklus hidup, mulai dari kelahiran, pernikahan, sampai kematian.
+        </div>
+      </div>
 
- <section id="proklamasi">
-  <div class="section-head"><div class="kicker">05 · 16–18 Agustus 1945</div><h2>Proklamasi Kemerdekaan Indonesia</h2>
-   <p>Kesempatan politik setelah Jepang menyerah kepada Sekutu mendorong para pemimpin Indonesia mengambil keputusan penting.</p></div>
-  <div class="card">
-   <h3>Peristiwa Rengasdengklok</h3>
-   <p>Pada 15 Agustus 1945, Jepang menyatakan menerima syarat penyerahan kepada Sekutu. Berita kekalahan Jepang menimbulkan perbedaan pendapat di kalangan pemimpin Indonesia. Golongan muda mendesak agar kemerdekaan segera diproklamasikan atas kekuatan bangsa Indonesia sendiri, tanpa menunggu keputusan atau proses yang melibatkan Jepang.</p>
-   <p>Pada 16 Agustus 1945, Soekarno dan Mohammad Hatta dibawa oleh sejumlah pemuda ke Rengasdengklok, Karawang. Tujuannya adalah menjauhkan keduanya dari pengaruh Jepang dan mendesak percepatan proklamasi. Setelah tercapai kesepakatan melalui pertemuan dengan Ahmad Soebardjo, Soekarno dan Hatta kembali ke Jakarta.</p>
-   <h3>Perumusan teks proklamasi</h3>
-   <p>Pada malam 16 Agustus hingga dini hari 17 Agustus 1945, rumusan proklamasi disusun di rumah Laksamana Tadashi Maeda di Jakarta. Soekarno, Mohammad Hatta, dan Ahmad Soebardjo berperan dalam perumusan. Naskah tulisan tangan Soekarno kemudian diketik oleh Sayuti Melik, dengan beberapa perubahan ejaan dan redaksi.</p>
+      <figure class="foto-berbingkai reveal">
+        <img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/0a40f5f68-bd2c-4556-b19e-758635653ffd7399.png" alt="Tangan pembatik menggoreskan canting di atas kain" loading="lazy">
+        <figcaption>Canting dan malam: alat abadi batik tulis yang diwariskan lintas generasi.</figcaption>
+      </figure>
+    </div>
   </div>
-  <div class="quote">
-   <h3>P R O K L A M A S I</h3>
-   <div class="text">Kami bangsa Indonesia dengan ini menjatakan Kemerdekaan Indonesia.<br><br>
-   Hal-hal jang mengenai pemindahan kekoeasaan d.l.l., diselenggarakan dengan tjara seksama dan dalam tempo jang sesingkat-singkatnja.</div>
-   <small>Djakarta, hari 17 boelan 8 tahoen 05<br>Atas nama bangsa Indonesia<br><strong>Soekarno / Hatta</strong></small>
-  </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg" alt="Soekarno membacakan teks proklamasi" loading="lazy"></div><figcaption>Soekarno membacakan Proklamasi pada 17 Agustus 1945.</figcaption></figure>
-   <div><h3>17 Agustus 1945, pukul 10.00 WIB</h3><p>Proklamasi dibacakan oleh Soekarno di kediamannya, Jalan Pegangsaan Timur No. 56, Jakarta. Mohammad Hatta mendampingi dan ikut menandatangani naskah atas nama bangsa Indonesia. Setelah pembacaan teks, bendera Merah Putih dikibarkan dengan diiringi lagu “Indonesia Raya”.</p><p>Berita kemerdekaan kemudian disebarkan melalui kantor berita, radio, surat kabar, utusan, dan jaringan masyarakat. Penyebaran berita tidak berlangsung serentak karena keterbatasan komunikasi dan pengawasan militer Jepang. Namun, kabar proklamasi segera menyebar ke berbagai wilayah dan mendorong pembentukan pemerintahan serta dukungan rakyat.</p><div class="note"><strong>Arti Proklamasi:</strong> pernyataan kepada rakyat Indonesia dan dunia bahwa kekuasaan negara Indonesia yang merdeka telah dimulai. Proklamasi menjadi dasar politik dan moral bagi pembentukan pemerintahan Indonesia.</div></div>
-  </div>
- </section>
+</section>
 
- <section id="revolusi">
-  <div class="section-head"><div class="kicker">06 · 1945–1949</div><h2>Mempertahankan Kemerdekaan: Revolusi Fisik dan Diplomasi</h2>
-   <p>Setelah proklamasi, kedaulatan Indonesia masih menghadapi ancaman dan harus dipertahankan melalui berbagai cara.</p></div>
-  <div class="card">
-   <p>Kedatangan pasukan Sekutu ke Indonesia setelah Perang Dunia II disertai tugas melucuti tentara Jepang dan mengurus tawanan perang. Namun, pasukan Belanda yang membonceng Sekutu berupaya memulihkan kekuasaan kolonial. Hal ini memicu konflik dengan Republik Indonesia yang baru berdiri.</p>
-   <p>Perlawanan berlangsung dalam bentuk pertempuran bersenjata, pengorganisasian pemerintahan, perjuangan diplomatik, serta dukungan masyarakat. Di sejumlah daerah, rakyat dan tentara menghadapi keterbatasan persenjataan dan logistik, tetapi tetap berusaha mempertahankan kemerdekaan.</p>
-  </div>
-  <div class="two-col">
-   <article class="mini-card"><span class="pill">Perjuangan bersenjata</span><h3>Pertempuran Surabaya</h3><p>Pada November 1945, ketegangan di Surabaya berkembang menjadi pertempuran besar antara rakyat dan pasukan Inggris. Perlawanan pada 10 November kemudian dikenang sebagai Hari Pahlawan. Peristiwa ini memperlihatkan kuatnya mobilisasi rakyat dalam mempertahankan kemerdekaan.</p></article>
-   <article class="mini-card"><span class="pill">Perjuangan bersenjata</span><h3>Bandung Lautan Api</h3><p>Pada Maret 1946, pejuang dan penduduk meninggalkan serta membumihanguskan sebagian wilayah Bandung selatan agar tidak dimanfaatkan oleh pihak lawan. Peristiwa ini menjadi simbol pengorbanan dalam strategi mempertahankan wilayah Republik.</p></article>
-   <article class="mini-card"><span class="pill">Diplomasi</span><h3>Perjanjian Linggarjati</h3><p>Perundingan Linggarjati menghasilkan kesepakatan pada 1946 yang mengakui secara de facto kekuasaan Republik atas Jawa, Madura, dan Sumatra. Perjanjian ini menjadi langkah diplomasi, tetapi perbedaan penafsiran dan kepentingan membuat hubungan kedua pihak tetap tegang.</p></article>
-   <article class="mini-card"><span class="pill">Diplomasi dan konflik</span><h3>Agresi Militer dan Roem–Royen</h3><p>Belanda melancarkan agresi militer pada 1947 dan 1948. Setelah serangan 1948, sejumlah pemimpin Republik ditangkap dan Yogyakarta diduduki. Perlawanan gerilya serta tekanan internasional mendorong perundingan Roem–Royen pada 1949 dan membuka jalan menuju Konferensi Meja Bundar.</p></article>
-  </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-aeef3384-fc37-4658-bd6c-33fc286aef3f.jpg" alt="Jenderal Soedirman" loading="lazy"></div><figcaption>Jenderal Soedirman memimpin perjuangan gerilya pada masa revolusi.</figcaption></figure>
-   <div><h3>Perang gerilya dan diplomasi internasional</h3><p>Jenderal Soedirman memimpin perang gerilya meskipun kondisi kesehatannya terganggu. Strategi bergerak dan memanfaatkan dukungan rakyat membantu menunjukkan bahwa Republik masih ada dan terus melakukan perlawanan. Pada saat yang sama, diplomat Indonesia membawa persoalan Indonesia ke forum internasional, termasuk Perserikatan Bangsa-Bangsa.</p><p>Konferensi Meja Bundar berlangsung di Den Haag pada 1949. Hasilnya, Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat pada 27 Desember 1949, dengan sejumlah persoalan yang belum selesai, termasuk status Papua Barat. Pada 1950, Indonesia kembali menjadi Negara Kesatuan Republik Indonesia.</p></div>
-  </div>
- </section>
+<!-- ================= FILOSOFI WARNA ================= -->
+<section id="filosofi" class="pola-garis">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Bahasa Warna</span>
+      <h2>Filosofi Warna dalam Kain Nusantara</h2>
+      <p>Setiap warna punya makna, bukan sekadar estetika, tapi doa dan simbol.</p>
+      <div class="garis"></div>
+    </div>
 
- <section id="indonesia">
-  <div class="section-head"><div class="kicker">07 · Setelah pengakuan kedaulatan</div><h2>Indonesia Setelah Merdeka: Orde Lama, Orde Baru, dan Reformasi</h2>
-   <p>Kemerdekaan membuka babak baru: membangun pemerintahan, menyusun sistem politik, memperkuat ekonomi, dan menjaga persatuan.</p></div>
-  <div class="card">
-   <h3>Orde Lama (1945–1966)</h3>
-   <p>Masa pemerintahan Presiden Soekarno ditandai oleh upaya membangun identitas negara, menyatukan wilayah, dan menentukan arah politik serta ekonomi. Indonesia menjalankan politik luar negeri bebas aktif dan menjadi salah satu pelopor Konferensi Asia Afrika di Bandung pada 1955. Konferensi tersebut mempertemukan negara-negara Asia dan Afrika yang menentang kolonialisme serta mendukung kerja sama internasional.</p>
-   <p>Dalam negeri, Indonesia mengalami perubahan sistem politik. Setelah masa demokrasi parlementer, Presiden Soekarno mengeluarkan Dekrit Presiden 5 Juli 1959 yang memberlakukan kembali UUD 1945. Periode berikutnya dikenal sebagai Demokrasi Terpimpin. Pada masa ini terjadi ketegangan politik, persoalan ekonomi, dan konflik yang memuncak pada krisis 1965–1966. Peralihan kekuasaan kemudian membawa Indonesia memasuki masa Orde Baru.</p>
+    <div class="grid-warna">
+      <div class="warna reveal">
+        <div class="swatch" style="background:linear-gradient(135deg,#5b3a1e,#8a5a2b)">SOGA</div>
+        <div class="isi">
+          <div class="asal">Cokelat · Jawa</div>
+          <h4>Kesederhanaan dan Kedewasaan</h4>
+          <p>Diambil dari kulit pohon tingi/tancang. Warna tanah, lambang kerendahan hati, keteguhan, dan kebijaksanaan. Dominan di batik Solo–Yogyakarta.</p>
+        </div>
+      </div>
+      <div class="warna reveal">
+        <div class="swatch" style="background:linear-gradient(135deg,#1e3a5f,#2c5a8a)">INDIGO</div>
+        <div class="isi">
+          <div class="asal">Biru · NTT · Toraja</div>
+          <h4>Ketenangan dan Keabadian</h4>
+          <p>Dari daun tarum/indigofera. Melambangkan langit, lautan, ketenangan batin, dan hubungan dengan leluhur. Banyak dipakai tenun NTT dan Toraja.</p>
+        </div>
+      </div>
+      <div class="warna reveal">
+        <div class="swatch" style="background:linear-gradient(135deg,#7b2d26,#a83830)">MERAH</div>
+        <div class="isi">
+          <div class="asal">Merah · Batak · Bali</div>
+          <h4>Keberanian dan Kehidupan</h4>
+          <p>Dari akar mengkudu atau kayu secang. Simbol darah, semangat, keberanian, dan kekuatan. Dominan di ulos Batak dan kain ritual Bali.</p>
+        </div>
+      </div>
+      <div class="warna reveal">
+        <div class="swatch" style="background:linear-gradient(135deg,#c9a227,#e8c86a)">EMAS</div>
+        <div class="isi">
+          <div class="asal">Emas · Sumatera</div>
+          <h4>Kebesaran dan Kemuliaan</h4>
+          <p>Ditenun dengan benang emas pada songket Palembang &amp; Minang. Melambangkan keagungan, kejayaan, dan status bangsawan.</p>
+        </div>
+      </div>
+      <div class="warna reveal">
+        <div class="swatch" style="background:linear-gradient(135deg,#f5f0e0,#d8c9a8)">PUTIH</div>
+        <div class="isi">
+          <div class="asal">Putih · Seluruh Nusantara</div>
+          <h4>Kesucian dan Permulaan</h4>
+          <p>Bersama hitam dan merah, membentuk trinitas warna dalam banyak adat. Melambangkan kesucian, permulaan, dan dunia atas.</p>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="card split">
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-a7ede48c-41ee-4052-a822-781f4b069b68.jpg" alt="Presiden Soekarno" loading="lazy"></div><figcaption>Soekarno, Presiden pertama Republik Indonesia.</figcaption></figure>
-   <div><h3>Orde Baru (1966–1998)</h3><p>Pemerintahan Orde Baru di bawah Presiden Soeharto menekankan stabilitas politik dan pembangunan ekonomi. Pemerintah menjalankan program pembangunan jangka panjang, memperluas infrastruktur, dan mendorong peningkatan produksi pertanian. Pada beberapa periode, pertumbuhan ekonomi meningkat dan akses pendidikan serta layanan publik berkembang.</p><p>Namun, pembangunan tersebut berlangsung bersama pembatasan kebebasan politik, pengendalian pers, dominasi kekuasaan, pelanggaran hak asasi manusia, serta praktik korupsi, kolusi, dan nepotisme (KKN). Ketergantungan ekonomi pada utang dan kerentanan sistem keuangan ikut memperberat dampak krisis moneter Asia 1997–1998.</p></div>
-  </div>
-  <div class="card split">
-   <div><h3>Reformasi 1998</h3><p>Krisis ekonomi yang meluas menimbulkan kenaikan harga, pengangguran, dan ketidakpuasan masyarakat. Mahasiswa, kelompok masyarakat sipil, dan berbagai unsur masyarakat menyuarakan tuntutan perubahan. Tuntutan reformasi meliputi pemberantasan KKN, penegakan hukum, pembatasan kekuasaan presiden, kebebasan pers, dan demokratisasi.</p><p>Pada 21 Mei 1998, Soeharto mengundurkan diri dan digantikan oleh Wakil Presiden B. J. Habibie. Era Reformasi kemudian ditandai oleh pemilu yang lebih kompetitif, perubahan UUD 1945, penguatan lembaga demokrasi, otonomi daerah, serta kebebasan pers yang lebih luas. Reformasi membawa kemajuan, tetapi tantangan seperti korupsi, ketimpangan, dan kualitas penegakan hukum tetap perlu diatasi.</p></div>
-   <figure><div class="photo"><img src="https://cdn.phototourl.com/anon/2026-11-30-21cff9d4-ccbb-4b32-8ed0-d28b0b505e29.jpg" alt="Aksi mahasiswa pada masa Reformasi 1998" loading="lazy"></div><figcaption>Gerakan mahasiswa menjadi salah satu kekuatan penting dalam Reformasi 1998.</figcaption></figure>
-  </div>
-  <div class="card">
-   <h3>Indonesia pada masa kini</h3>
-   <p>Indonesia masa kini merupakan negara demokrasi berbentuk republik dengan sistem presidensial. Pemilihan umum menjadi sarana pergantian kepemimpinan, sedangkan lembaga negara menjalankan fungsi pemerintahan, legislasi, pengawasan, dan peradilan sesuai konstitusi. Indonesia juga berperan dalam kerja sama regional melalui ASEAN dan dalam berbagai forum internasional.</p>
-   <p>Pada periode 2024–2029, pemerintahan nasional dipimpin Presiden Prabowo Subianto dan Wakil Presiden Gibran Rakabuming Raka. Berbagai agenda publik mencakup pembangunan sumber daya manusia, ketahanan pangan dan energi, infrastruktur, pengurangan kemiskinan, serta peningkatan kualitas layanan publik. Penilaian terhadap kebijakan-kebijakan tersebut perlu didasarkan pada data, pelaksanaan, dampak, dan pengawasan masyarakat.</p>
-   <p>Tantangan Indonesia tidak berhenti pada pembangunan ekonomi. Persatuan di tengah keberagaman, kualitas pendidikan, pemerataan kesempatan, perlindungan lingkungan, pemberantasan korupsi, dan penghormatan terhadap hak warga negara merupakan bagian penting dari pekerjaan membangun negara merdeka.</p>
-  </div>
- </section>
+</section>
 
- <section id="tokoh">
-  <div class="section-head"><div class="kicker">08 · Tokoh dan peran</div><h2>Tokoh Penting dalam Perjalanan Kemerdekaan</h2>
-   <p>Kemerdekaan tidak diperjuangkan oleh satu atau dua orang saja. Tokoh-tokoh berikut mewakili sebagian peran penting dalam proses sejarah.</p></div>
-  <div class="person-grid">
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-05866aa4-d584-420d-9a6e-6d7ad19105ac.jpg" alt="Soekarno" loading="lazy"></div><div><h3>Soekarno</h3><p>Proklamator dan Presiden pertama RI. Berperan dalam perumusan gagasan dasar negara, pembacaan Proklamasi, dan pembentukan identitas politik Indonesia.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-a03aac65-6d66-49cd-b0bc-d1dd2d80c234.jpg" alt="Mohammad Hatta" loading="lazy"></div><div><h3>Mohammad Hatta</h3><p>Proklamator, tokoh pergerakan, dan Wakil Presiden pertama. Berperan dalam diplomasi, perumusan proklamasi, serta pembangunan awal pemerintahan.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-d294131e-da2c-4aa7-b5c2-b8dbfeb8ad3a.jpg" alt="Jenderal Soedirman" loading="lazy"></div><div><h3>Jenderal Soedirman</h3><p>Panglima Besar TNI yang memimpin perjuangan gerilya untuk mempertahankan keberadaan Republik pada masa revolusi.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-6f56025f-b8be-4e78-85a2-7ab053fba0c5.jpg" alt="Ahmad Soebardjo" loading="lazy"></div><div><h3>Ahmad Soebardjo</h3><p>Tokoh diplomasi dan pergerakan yang membantu menjembatani perbedaan pendapat golongan muda dan tua menjelang Proklamasi.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-bae8dc2a-59f3-45b7-bf52-3392817b4f82.jpg" alt="Sayuti Melik" loading="lazy"></div><div><h3>Sayuti Melik</h3><p>Mengetik naskah Proklamasi yang telah dirumuskan, dengan beberapa perubahan teknis dari naskah tulisan tangan.</p></div></article>
-   <article class="person"><div class="photo"><img src="https://cdn.phototourl.com/member/2026-11-30-f7f8c8fb-6a3a-4917-9670-da421901740a.jpg" alt="Sutan Sjahrir" loading="lazy"></div><div><h3>Sutan Sjahrir</h3><p>Tokoh pergerakan dan Perdana Menteri awal Republik. Mendorong strategi diplomasi serta perjuangan melalui jalur politik.</p></div></article>
-  </div>
-  <div class="note"><strong>Catatan:</strong> daftar ini bukan daftar lengkap. Perjuangan kemerdekaan juga melibatkan tokoh perempuan, pemimpin daerah, laskar, diplomat, wartawan, buruh, petani, pelajar, dan masyarakat biasa di seluruh Nusantara.</div>
- </section>
+<!-- ================= PROSES PEMBUATAN ================= -->
+<section id="proses">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Dari Benang Menjadi Mahakarya</span>
+      <h2>Proses Pembuatan Batik Tulis</h2>
+      <p>Sebuah kain batik tulis bisa memakan waktu 2–6 bulan. Ini langkah-langkahnya.</p>
+      <div class="garis"></div>
+    </div>
 
- <section id="linimasa">
-  <div class="section-head"><div class="kicker">09 · Ringkasan kronologis</div><h2>Linimasa Perjalanan Bangsa Indonesia</h2>
-   <p>Peristiwa penting dari masa perdagangan kolonial hingga perkembangan negara modern.</p></div>
-  <div class="timeline">
-   <article class="event"><time>1511</time><p>Portugis menguasai Malaka dan memperluas pengaruh dalam perdagangan Asia Tenggara.</p></article>
-   <article class="event"><time>1596</time><p>Ekspedisi Belanda tiba di Banten; persaingan dagang Eropa di Nusantara semakin berkembang.</p></article>
-   <article class="event"><time>1602</time><p>VOC didirikan sebagai perusahaan dagang Belanda dengan hak istimewa.</p></article>
-   <article class="event"><time>1799</time><p>VOC dibubarkan; aset dan wilayah kekuasaannya diambil alih pemerintah Belanda.</p></article>
-   <article class="event"><time>1830</time><p>Sistem Tanam Paksa mulai diterapkan di Hindia Belanda.</p></article>
-   <article class="event"><time>20 Mei 1908</time><p>Budi Utomo berdiri dan kemudian diperingati sebagai tonggak Kebangkitan Nasional.</p></article>
-   <article class="event"><time>28 Oktober 1928</time><p>Kongres Pemuda II melahirkan ikrar Sumpah Pemuda.</p></article>
-   <article class="event"><time>1942</time><p>Jepang menduduki Hindia Belanda setelah Belanda menyerah.</p></article>
-   <article class="event"><time>29 April–Juni 1945</time><p>BPUPKI mengadakan sidang untuk membahas dasar dan rancangan negara.</p></article>
-   <article class="event"><time>7 Agustus 1945</time><p>PPKI dibentuk untuk melanjutkan persiapan kemerdekaan.</p></article>
-   <article class="event"><time>16 Agustus 1945</time><p>Peristiwa Rengasdengklok berlangsung; perumusan teks Proklamasi dilakukan pada malam harinya.</p></article>
-   <article class="event"><time>17 Agustus 1945</time><p>Soekarno membacakan Proklamasi Kemerdekaan Indonesia di Jakarta.</p></article>
-   <article class="event"><time>18 Agustus 1945</time><p>PPKI mengesahkan UUD 1945 dan memilih Soekarno serta Mohammad Hatta sebagai Presiden dan Wakil Presiden.</p></article>
-   <article class="event"><time>10 November 1945</time><p>Pertempuran besar terjadi di Surabaya; tanggal ini diperingati sebagai Hari Pahlawan.</p></article>
-   <article class="event"><time>1947–1948</time><p>Belanda melancarkan Agresi Militer I dan II terhadap Republik Indonesia.</p></article>
-   <article class="event"><time>27 Desember 1949</time><p>Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat.</p></article>
-   <article class="event"><time>17 Agustus 1950</time><p>Indonesia kembali menjadi Negara Kesatuan Republik Indonesia.</p></article>
-   <article class="event"><time>1955</time><p>Konferensi Asia Afrika diselenggarakan di Bandung.</p></article>
-   <article class="event"><time>5 Juli 1959</time><p>Dekrit Presiden memberlakukan kembali UUD 1945.</p></article>
-   <article class="event"><time>1966–1998</time><p>Masa Orde Baru di bawah pemerintahan Soeharto.</p></article>
-   <article class="event"><time>21 Mei 1998</time><p>Soeharto mengundurkan diri; Indonesia memasuki era Reformasi.</p></article>
-   <article class="event"><time>1999 dan seterusnya</time><p>Pemilu demokratis, perubahan konstitusi, dan penguatan lembaga demokrasi berlangsung pada era Reformasi.</p></article>
-   <article class="event"><time>2024–2029</time><p>Periode pemerintahan Presiden Prabowo Subianto dan Wakil Presiden Gibran Rakabuming Raka.</p></article>
+    <div class="grid-proses">
+      <div class="langkah reveal">
+        <div class="no">01</div>
+        <h4>Ngemplong</h4>
+        <p>Kain mori (kain putih polos dari katun/sutra) dipukul-pukul dengan kayu atau diperas agar serat halus dan siap menerima malam.</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">02</div>
+        <h4>Nyorek / Nyoret</h4>
+        <p>Pola motif digambar tipis-tipis di atas kain dengan pensil atau arang sebagai panduan sebelum dibatik.</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">03</div>
+        <h4>Mbatik (Nitik)</h4>
+        <p>Tahap inti: pembatik menuangkan malam panas menggunakan canting (tulis) atau cap tembaga mengikuti pola. Malam berfungsi menahan warna.</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">04</div>
+        <h4>Nembok</h4>
+        <p>Menutup bagian-bagian yang ingin tetap putih atau warna pertama dengan malam lebih tebal. Dilakukan di sisi sebaliknya.</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">05</div>
+        <h4>Nyoga / Nyelup</h4>
+        <p>Kain dicelupkan ke pewarna alam pertama (biasanya soga/cokelat). Bagian yang tertutup malam tetap putih.</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">06</div>
+        <h4>Ngerok / Nglorod</h4>
+        <p>Malam dihilangkan dengan air panas mendidih. Proses ini bisa diulang beberapa kali untuk menambah warna (batik tiga-empat warna).</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">07</div>
+        <h4>Ngrentesi</h4>
+        <p>Menambahkan titik-titik kecil dengan canting halus untuk detail motif. Tahap ini membutuhkan ketelatenan tinggi.</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">08</div>
+        <h4>Nglorod Akhir</h4>
+        <p>Seluruh malam dibersihkan total dengan air mendidih, lalu kain dibilas dan dijemur di tempat teduh.</p>
+      </div>
+      <div class="langkah reveal">
+        <div class="no">09</div>
+        <h4>Finishing</h4>
+        <p>Kain disetrika, dilipat rapi, dan siap dipakai atau dijual. Kualitas dilihat dari kerapian motif, kekayaan warna, dan ketajaman garis.</p>
+      </div>
+    </div>
   </div>
- </section>
+</section>
+  <!-- ================= SEJARAH / TIMELINE ================= -->
+<section id="sejarah">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Linimasa</span>
+      <h2>Sejarah Kain di Indonesia</h2>
+      <p>Ratusan tahun perjalanan, dari ruang-ruang keraton sampai panggung dunia.</p>
+      <div class="garis"></div>
+    </div>
 
- <section id="makna">
-  <div class="section-head"><div class="kicker">10 · Refleksi</div><h2>Makna Kemerdekaan bagi Generasi Sekarang</h2></div>
-  <div class="card">
-   <p>Kemerdekaan bukan hanya bebas dari pemerintahan kolonial. Kemerdekaan juga berarti kemampuan suatu bangsa menentukan masa depannya, membuat hukum sendiri, mengelola sumber daya, dan melindungi hak warga negara. Kedaulatan harus diikuti tanggung jawab untuk membangun kehidupan bersama yang adil dan bermartabat.</p>
-   <p>Bagi generasi muda, memahami sejarah berarti belajar memeriksa informasi, menghargai perbedaan, berpikir kritis, menjaga persatuan, dan berpartisipasi secara bertanggung jawab. Menghormati perjuangan masa lalu bukan berarti menganggap semua keputusan pada masa lalu sempurna. Sejarah justru membantu kita memahami keberhasilan, kesalahan, serta akibat dari pilihan-pilihan yang pernah diambil.</p>
-   <div class="note"><strong>Kesimpulan:</strong> kemerdekaan Indonesia lahir dari perjuangan panjang dan beragam. Tugas generasi berikutnya adalah mengisi kemerdekaan dengan ilmu pengetahuan, keadilan, persatuan, demokrasi, dan kerja nyata bagi masyarakat.</div>
+    <div class="timeline">
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Masa Prasejarah</span>
+          <h4>Lahirnya Teknik Tenun</h4>
+          <p>Tenun tradisional Nusantara diperkirakan sudah berkembang sejak masa Neolitikum, dibuktikan dengan temuan alat pemintal benang kuno. Menenun menjadi keterampilan sakral kaum perempuan.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Abad ke-12</span>
+          <h4>Sasirangan di Tanah Banjar</h4>
+          <p>Kain sasirangan khas Kalimantan Selatan telah ada sejak abad ke-12 masa Kerajaan Dipa, dikaitkan dengan Patih Lambung Mangkurat, awalnya sebagai kain ritual pengobatan (hajat).</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Abad ke-14</span>
+          <h4>Era Kerajaan Majapahit</h4>
+          <p>Batik mulai berkembang di lingkungan keraton Jawa. Pada masa ini batik dibuat sangat teliti dan hanya oleh perempuan bangsawan, sehingga menjadi barang bernilai tinggi.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Abad ke-15</span>
+          <h4>Gringsing di Tenganan Bali</h4>
+          <p>Desa Tenganan di Karangasem mengembangkan kain gringsing, tenun ikat ganda (double ikat) yang sangat langka. Satu lembar bisa dikerjakan 2–5 tahun karena benang lungsin DAN pakan sama-sama diikat.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Abad 16–17</span>
+          <h4>Menyebar lewat Jalur Dagang dan agama Islam</h4>
+          <p>Batik tumbuh di kota-kota pesisir — Pekalongan, Cirebon, Lasem, Semarang, Solo, Yogyakarta — dan berakulturasi dengan pengaruh Tionghoa, Arab, dan Eropa. Muncul “batik pesisir” berwarna cerah serta motif buketan era “batik Belanda”.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Abad 17–18</span>
+          <h4>Songket dan Ulos sebagai Simbol Kerajaan</h4>
+          <p>Songket Palembang dan Minangkabau menjadi busana resmi kerajaan Melayu. Ulos Batak semakin terlembaga dalam sistem adat Dalihan Na Tolu sebagai simbol restu dan kekerabatan.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Akhir Abad 19</span>
+          <h4>Revolusi Batik Cap dan Industri</h4>
+          <p>Teknik cap (stempel tembaga) mempercepat produksi; bermunculan pabrik batik besar di Solo, Yogyakarta, dan pesisir utara Jawa. Sekaligus era masuknya kain impor Eropa yang menantang perajin lokal.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">1955</span>
+          <h4>Titah Bung Karno: “Batik Indonesia”</h4>
+          <p>Presiden Soekarno memerintahkan Hardjonagoro (Go Tik Swan) menciptakan gaya batik baru yang menyatukan pakem Solo–Yogyakarta sebagai pemersatu bangsa — cikal bakal “Batik Indonesia”.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">1967</span>
+          <h4>Berdirinya Danar Hadi</h4>
+          <p>H. Santika dan keluarga mendirikan rumah batik Danar Hadi di Solo, yang kemudian menjadi salah satu industri batik terbesar Indonesia dan mendirikan Museum Batik dengan ribuan koleksi lawasan.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">1994</span>
+          <h4>Diplomasi Batik di KTT APEC</h4>
+          <p>Pada KTT APEC di Bogor, para kepala negara — termasuk Presiden AS Bill Clinton — mengenakan kemeja batik rancangan Iwan Tirta. Batik resmi menjadi wajah Indonesia di forum dunia.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">2 Oktober 2009</span>
+          <h4>UNESCO Mengakui Batik</h4>
+          <p>Dalam sidang komite antarpemerintah, UNESCO menetapkan batik Indonesia (teknik tulis, cap, dan printing) sebagai <i>Warisan Budaya Takbenda Kemanusiaan</i>. Tanggal 2 Oktober kemudian diperingati sebagai Hari Batik Nasional.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">2010</span>
+          <h4>Wafatnya Iwan Tirta</h4>
+          <p>31 Juli 2010, maestro batik Iwan Tirta wafat di Jakarta. Ia meninggalkan ribuan arsip motif dan warisan diplomasi wastra yang tak tergantikan.</p></div>
+      </div>
+      <div class="t-item reveal"><span class="titik"></span>
+        <div class="t-kartu"><span class="tahun">Hari Ini</span>
+          <h4>Wastra dan Ekonomi Kreatif</h4>
+          <p>Batik dan tenun hadir di kantor, kampus, runway, hingga pasar digital. Gerakan “Bangga Pakai Wastra” mendorong pelestarian sekaligus kesejahteraan perajin di seluruh nusantara.</p></div>
+      </div>
+    </div>
   </div>
- </section>
+</section>
+  <!-- ================= JENIS KAIN ================= -->
+<section id="jenis">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Kekayaan Nusantara</span>
+      <h2>Jenis-Jenis Kain Tradisional</h2>
+      <p>Setiap daerah punya “tulisan” sendiri dalam bentuk benang dan warna.</p>
+      <div class="garis"></div>
+    </div>
 
- <section id="sumber">
-  <div class="section-head"><div class="kicker">11 · Bacaan lanjutan</div><h2>Sumber dan Referensi</h2><p>Untuk pendalaman, bandingkan beberapa sumber sejarah dan periksa konteks setiap peristiwa.</p></div>
-  <div class="card sources">
-   <ul style="padding-left:22px;line-height:2">
-    <li><a href="https://www.anri.go.id/" target="_blank" rel="noopener">Arsip Nasional Republik Indonesia (ANRI)</a> — arsip dan dokumentasi sejarah.</li>
-    <li><a href="https://kebudayaan.kemdikbud.go.id/" target="_blank" rel="noopener">Direktorat Jenderal Kebudayaan</a> — informasi sejarah dan warisan budaya.</li>
-    <li><a href="https://www.perpusnas.go.id/" target="_blank" rel="noopener">Perpustakaan Nasional Republik Indonesia</a> — koleksi pustaka dan sumber sejarah.</li>
-    <li><a href="https://www.mpr.go.id/" target="_blank" rel="noopener">Majelis Permusyawaratan Rakyat</a> — informasi konstitusi dan ketatanegaraan.</li>
-    <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> — dokumentasi visual; periksa keterangan dan lisensi masing-masing berkas.</li>
-   </ul>
+    <div class="grid-jenis">
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-31154b66-6ef1-4988-b27d-dccb0f197462.webp" alt="Kain Motif Batik" loading="lazy"></div>
+        <div class="isi"><span class="asal">Jawa</span><h3>Batik</h3>
+        <p>Kain bermotif hasil teknik perintang warna menggunakan malam. Pusatnya Solo, Yogyakarta, Pekalongan, Cirebon, dan Lasem. Diakui UNESCO sejak 2009.</p>
+        <div class="detail">Teknik: tulis · cap · printing</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/3a40f5f68-bd2c-4556-b19e-758635653ffd8916.png" alt="Kain tenun ikat NTT yang dijemur" loading="lazy"></div>
+        <div class="isi"><span class="asal">NTT · Flores · Sumba · Kalimantan</span><h3>Tenun Ikat</h3>
+        <p>Benang diikat dan diwarnai sebelum ditenun, menghasilkan motif geometris berani — sering menggambarkan relasi manusia, alam, dan leluhur.</p>
+        <div class="detail">Teknik: ikat pakan · ikat lungsin</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-5a7b322c-7220-4ba2-9b59-f10645e8f249.jpg" alt="Perempuan mengenakan songket Palembang" loading="lazy"></div>
+        <div class="isi"><span class="asal">Palembang · Minangkabau · Melayu</span><h3>Songket</h3>
+        <p>Tenun mewah dengan sisipan benang emas atau perak yang berkilau. Sejak lama menjadi busana upacara dan penanda kebesaran kerajaan-kerajaan Sumatera.</p>
+        <div class="detail">Ciri khas: benang emas/perak</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-baf71cb6-7946-490f-8ce1-33447ce0c990.jpg" alt="Kain ulos" loading="lazy"></div>
+        <div class="isi"><span class="asal">Sumatera Utara (Batak)</span><h3>Ulos</h3>
+        <p>Kain tenun bermakna ritual mendalam bagi masyarakat Batak — simbol kehangatan, kasih sayang, dan restu, diberikan dalam siklus kelahiran, pernikahan, dan kedukaan.</p>
+        <div class="detail">Makna: kehangatan &amp; restu</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-5ed7029c-c5b6-4d13-8204-3be31e360522.jpg" alt="Kain sasirangan khas Banjar" loading="lazy"></div>
+        <div class="isi"><span class="asal">Kalimantan Selatan (Banjar)</span><h3>Sasirangan</h3>
+        <p>Dibuat dengan teknik jelujur-ikat (mirip tie-dye/jumputan) sehingga bermotif unik tak terulang. Ada sejak abad ke-12, kini jadi busana resmi khas Banjarmasin.</p>
+        <div class="detail">Teknik: jelujur-ikat</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-9fa07f4a-b85d-4c50-b970-aa021a58ef78.jpg" alt="kain lurik tradisional" loading="lazy"></div>
+        <div class="isi"><span class="asal">Jawa Tengah · Yogyakarta</span><h3>Lurik</h3>
+        <p>Tenun bergaris (lorek) yang sangat tua usianya — disebut dalam prasasti dan relief Jawa kuno. Warna dan jumlah garisnya dulu menandakan status dan kepercayaan pemakainya.</p>
+        <div class="detail">Ciri khas: garis-garis (lorek)</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/2a40f5f68-bd2c-4556-b19e-758635653ffd7797.png" alt="Kain besurek khas Bengkulu" loading="lazy"></div>
+        <div class="isi"><span class="asal">Bengkulu</span><h3>Besurek</h3>
+        <p>Batik dengan motif kaligrafi Arab (huruf Al-Qur'an). Diciptakan oleh Haji Kanaf pada awal abad ke-20 sebagai bentuk penghormatan pada kitab suci.</p>
+        <div class="detail">Ciri khas: kaligrafi Arab</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src=" alt="Kain gringsing dari Tenganan Bali" loading="lazy"></div>
+        <div class="isi"><span class="asal">Bali (Tenganan)</span><h3>Gringsing</h3>
+        <p>Tenun ikat ganda (double ikat) paling langka di dunia — hanya ada di tiga tempat: Tenganan (Bali), Jepang, dan India. Satu lembar bisa dikerjakan 2–5 tahun.</p>
+        <div class="detail">Teknik: ikat ganda · 2–5 tahun</div></div>
+      </article>
+
+      <article class="kartu reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-e15c0761-8c49-4292-be0b-7a5e04822357.jpg" alt="Kain tenun Toraja" loading="lazy"></div>
+        <div class="isi"><span class="asal">Sulawesi Selatan (Toraja)</span><h3>Kain Toraja</h3>
+        <p>Kain tenun dengan motif geometris khas — sering menampilkan figur manusia, kerbau, dan simbol kosmologi. Warna dominan: merah, hitam, kuning, putih.</p>
+        <div class="detail">Simbol: kosmologi &amp; status</div></div>
+      </article>
+    </div>
+
+    <div class="tabel-wrap reveal">
+      <table>
+        <thead>
+          <tr><th>Jenis Kain</th><th>Asal</th><th>Teknik Utama</th><th>Ciri Khas</th><th>Fungsi</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Batik</td><td>Jawa</td><td>Wax-resist dyeing</td><td>Motif titik &amp; garis</td><td>Sehari-hari &amp; upacara</td></tr>
+          <tr><td>Tenun Ikat</td><td>NTT, Flores, Sumba</td><td>Ikat pakan/lungsin</td><td>Motif geometris</td><td>Upacara adat</td></tr>
+          <tr><td>Songket</td><td>Palembang, Minang</td><td>Sisipan benang emas</td><td>Berkilau mewah</td><td>Pernikahan, resmi</td></tr>
+          <tr><td>Ulos</td><td>Batak (Sumut)</td><td>Tenun gedogan</td><td>Merah-putih-hitam</td><td>Ritual &amp; restu</td></tr>
+          <tr><td>Sasirangan</td><td>Banjar (Kalsel)</td><td>Jelujur-ikat</td><td>Motif tak terulang</td><td>Busana resmi</td></tr>
+          <tr><td>Lurik</td><td>Jawa Tengah, DIY</td><td>Tenun garis</td><td>Lorek warna-warni</td><td>Sehari-hari &amp; ritual</td></tr>
+          <tr><td>Besurek</td><td>Bengkulu</td><td>Batik tulis</td><td>Kaligrafi Arab</td><td>Upacara &amp; busana</td></tr>
+          <tr><td>Gringsing</td><td>Bali (Tenganan)</td><td>Ikat ganda</td><td>Sangat langka</td><td>Ritual sakral</td></tr>
+          <tr><td>Kain Toraja</td><td>Sulawesi Selatan</td><td>Tenun ikat</td><td>Figur manusia &amp; kerbau</td><td>Upacara Rambu Solo</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
- </section>
-</main>
+</section>
 
+<!-- ================= MOTIF ================= -->
+<section id="motif" class="pola">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Bahasa Simbol</span>
+      <h2>Motif Terkenal dan Maknanya</h2>
+      <p>Motif batik bukan hiasan belaka — ia adalah doa yang tertulis.</p>
+      <div class="garis"></div>
+    </div>
+    <div class="grid-motif">
+      <div class="motif reveal"><div class="ikon">◣◣◣</div><h4>Parang</h4><p>Garis diagonal bagai ombak atau keris — lambang kekuatan, keberanian, dan perjuangan yang tak pernah putus. Dahulu pakem kalangan keraton.</p></div>
+      <div class="motif reveal"><div class="ikon">✳ ✳ ✳</div><h4>Truntum</h4><p>Bintang-bintang kecil tersebar: cinta yang tumbuh kembali dan bimbingan orang tua. Sering dikenakan keluarga pengantin dalam pakem Yogyakarta.</p></div>
+      <div class="motif reveal"><div class="ikon">☁ ☁ ☁</div><h4>Mega Mendung</h4><p>Motif awan khas Cirebon dengan sentuhan budaya Tionghoa — pengingat kesabaran, pengendalian emosi, dan perlindungan.</p></div>
+      <div class="motif reveal"><div class="ikon">◉ ◉ ◉</div><h4>Kawung</h4><p>Empat lingkaran oval bagai buah kolang-kaling — dilambangkan keseimbangan, umur panjang, dan penguasaan diri seorang pemimpin.</p></div>
+      <div class="motif reveal"><div class="ikon">❦ ❀ ❧</div><h4>Sekar Jagad</h4><p>Rangkaian bunga nusantara (“sekar” bunga, “jagad” dunia) — keindahan dalam keragaman dan semangat menjelajah kebaikan.</p></div>
+      <div class="motif reveal"><div class="ikon">▣ ▣ ▣</div><h4>Ceplok / Buketan</h4><p>Susunan geometris simetris (ceplok) dan karangan bunga gaya Eropa (buketan) — bukti akulturasi budaya dalam satu helai kain.</p></div>
+      <div class="motif reveal"><div class="ikon">✦ ✦ ✦</div><h4>Parang Rusak</h4><p>Variasi Parang dengan garis patah — melambangkan perjuangan yang lebih keras, sering dikenakan oleh para pejuang.</p></div>
+      <div class="motif reveal"><div class="ikon">❋ ❋ ❋</div><h4>Sido Mukti</h4><p>Motif kebahagiaan dan kemuliaan — sering dipakai pengantin dalam upacara pernikahan Jawa sebagai doa hidup sejahtera.</p></div>
+      <div class="motif reveal"><div class="ikon">✿ ✿ ✿</div><h4>Kupu-kupu</h4><p>Simbol transformasi dan kebebasan. Banyak dijumpai pada batik pesisir (Pekalongan, Lasem) dengan warna cerah.</p></div>
+    </div>
+  </div>
+</section>
+  <!-- ================= UPACARA ADAT ================= -->
+<section id="upacara">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Dalam Siklus Hidup</span>
+      <h2>Kain dalam Upacara Adat</h2>
+      <p>Setiap fase kehidupan manusia Nusantara selalu disertai kain tertentu.</p>
+      <div class="garis"></div>
+    </div>
+    <div class="grid-upacara">
+      <div class="upacara reveal">
+        <div class="ikon">👶</div>
+        <h4>Kelahiran</h4>
+        <p>Bayi baru lahir dibedong dengan kain <b>jarik</b> bermotif <b>Sido Asih</b> (doa kasih sayang). Di Batak, bayi menerima <b>ulos</b> tertentu dari kakek-neneknya.</p>
+      </div>
+      <div class="upacara reveal">
+        <div class="ikon">💍</div>
+        <h4>Pernikahan</h4>
+        <p>Pengantin Jawa mengenakan <b>batik Sido Mukti</b> atau <b>Truntum</b>. Di Minang, pengantin perempuan memakai <b>songket balapak</b> dengan benang emas.</p>
+      </div>
+      <div class="upacara reveal">
+        <div class="ikon">🌾</div>
+        <h4>Panen &amp; Syukuran</h4>
+        <p>Di Bali, penari memakai <b>gringsing</b> atau <b>endek</b> saat upacara. Di NTT, tenun ikat dipakai dalam ritual <b>pasola</b> dan panen.</p>
+      </div>
+      <div class="upacara reveal">
+        <div class="ikon">🕯️</div>
+        <h4>Kedukaan</h4>
+        <p>Di Jawa, keluarga duka mengenakan batik <b>motif gelap</b> (hitam/soga tua). Di Toraja, upacara <b>Rambu Solo</b> menggunakan kain bermotif kerbau dan manusia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOKOH ================= -->
+<section id="tokoh">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Para Tokoh</span>
+      <h2>Tokoh di Balik Sejarah Kain</h2>
+      <p>Mereka yang mengangkat wastra dari ruang perajin menuju panggung bangsa dan dunia.</p>
+      <div class="garis"></div>
+    </div>
+
+    <div class="grid-tokoh">
+      <article class="tokoh reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-38049f1d-3709-4c5d-9056-a90569bcb13b.jpg" alt="Go Tik Swan" loading="lazy"></div>
+        <div class="isi">
+          <span class="gelar">Bapak Batik Indonesia</span>
+          <h3>K.R.T. Hardjonagoro (Go Tik Swan)</h3>
+          <p class="lahir">Lahir di Surakarta, 11 Mei 1931</p>
+          <p>Seniman dan akademisi yang diamanahi Bung Karno (1955) menciptakan “Batik Indonesia” — menyatukan gaya Solo–Yogyakarta sebagai simbol persatuan bangsa. Terkenal dengan mahakarya seperti Parang Gurdo.</p>
+        </div>
+      </article>
+
+      <article class="tokoh reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-c193caed-f468-4228-8a59-e543c897f667.jpg" alt="Iwan Tirta" loading="lazy"></div>
+        <div class="isi">
+          <span class="gelar">Maestro Batik Dunia</span>
+          <h3>Iwan Tirta</h3>
+          <p class="lahir">Surakarta, 18 April 1935 – Jakarta, 31 Juli 2010</p>
+          <p>Perancang yang membawa batik ke pentas internasional. Merancang batik untuk KTT APEC 1994 di Bogor — dikenakan 18 kepala negara termasuk Bill Clinton — serta meninggalkan ribuan arsip motif.</p>
+        </div>
+      </article>
+
+      <article class="tokoh reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-9c9050ca-4b1c-4762-bf52-0883f21a65e5.jpg" alt="Kain batik lawasan di Museum Batik Danar Hadi" loading="lazy"></div>
+        <div class="isi">
+          <span class="gelar">Pionir Industri Batik Modern</span>
+          <h3>H. Santika dan Keluarga Danar Hadi</h3>
+          <p class="lahir">Surakarta, sejak 1967</p>
+          <p>Membangun rumah batik keluarga menjadi PT Danar Hadi — salah satu industri batik terbesar Indonesia — serta mendirikan Museum Batik yang melestarikan ribuan kain lawasan (koleksi antik).</p>
+        </div>
+      </article>
+
+      <article class="tokoh reveal">
+        <div class="foto"><img src="https://cdn.phototourl.com/member/2026-11-29-6fb64667-b59a-4333-9d45-f1449ac9f244.jpg" alt="Potret Presiden Soekarno" loading="lazy"></div>
+        <div class="isi">
+          <span class="gelar">Pelindung dan Pemopuler Batik</span>
+          <h3>Ir. Soekarno</h3>
+          <p class="lahir">Surabaya, 6 Juni 1901</p>
+          <p>Presiden pertama RI yang gemar mengenakan batik, sarong, dan peci. Titahnya melahirkan konsep “Batik Indonesia” — menjadikan kain ini identitas nasional yang mempersatukan keberagaman suku.</p>
+        </div>
+      </article>
+    </div>
+    <p class="catatan-tokoh reveal">…dan jutaan tokoh tak bernama: para pembatik, penenun, dan peracik pewarna alami yang menghidupkan warisan ini setiap hari.</p>
+  </div>
+</section>
+
+<!-- ================= GALERI ================= -->
+<section id="galeri">
+  <div class="container">
+    <div class="judul reveal">
+      <h2>Galeri Wastra Nusantara</h2>
+      <p>Klik gambar untuk memperbesar.</p>
+      <div class="garis"></div>
+    </div>
+    <div class="grid-galeri">
+      <figure class="g-item besar reveal" data-cap="Proses membatik di ruang pengeringan — cahaya menembus kain yang sedang digambar.">
+        <img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/3a40f5f68-bd2c-4556-b19e-758635653ffd3484.png" alt="Pengrajin membatik" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Motif Besurek, kain khas Bengkulu dengan corak bunga raflesia.">
+        <img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/2a40f5f68-bd2c-4556-b19e-758635653ffd7797.png" alt="Kain besurek Bengkulu" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Ulos Batak — tenunan merah dengan taburan hiasan benang emas.">
+        <img src="https://cdn.phototourl.com/member/2026-11-29-4cc48cc8-7fa2-4d67-8503-2d6a0293518d.jpg" alt="Kain ulos Batak" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Songket Palembang dengan benang emas berkilau.">
+        <img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/2a40f5f68-bd2c-4556-b19e-758635653ffd7025.png" alt="Gulungan kain songket" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Tenun ikat NTT — motif hewan dan geometris yang bercerita.">
+        <img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/3a40f5f68-bd2c-4556-b19e-758635653ffd8916.png" alt="Deretan kain tenun NTT" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Batik cap naga bergaya pesisir, dikerjakan dengan teliti.">
+        <img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/3a40f5f68-bd2c-4556-b19e-758635653ffd2470.png" alt="Pembatik menggarap kain bermotif naga" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Sasirangan Banjar — warna-warna cerah hasil teknik jelujur-ikat.">
+        <img src="https://image.qwenlm.ai/public_source/38ca86be-8544-4815-bcf5-f7b655b81716/3a40f5f68-bd2c-4556-b19e-758635653ffd9578.png" alt="Kain sasirangan warna-warni" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Museum batik di solo.png.">
+        <img src="https://cdn.phototourl.com/member/2026-11-29-7001f65a-2739-4853-a1a8-bf141ad33534.jpg" alt="Museum Batik Di solo" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Peragaan busana batik kontemporer.">
+        <img src="https://cdn.phototourl.com/member/2026-11-29-62fcfe2c-69f8-4d16-bc4b-42e29cc754bd.jpg" alt="Model mengenakan kemeja batik" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Penenun lurik dengan alat tenun kayu tradisional.">
+        <img src="https://cdn.phototourl.com/member/2026-11-29-c793291c-b99f-441d-b54b-0d8028afab61.jpg" alt="Penenun lurik tradisional" loading="lazy"></figure>
+      <figure class="g-item reveal" data-cap="Penenun lurik dengan alat tenun modern ( mesin).">
+        <img src="https://cdn.phototourl.com/member/2026-11-29-8f85e84f-8eec-45c8-82ca-72a1d194f93f.jpg" alt="Penenun lurik dengan alat tenun modern ( mesin)." loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+  <!-- ================= TANTANGAN PELESTARIAN ================= -->
+<section id="tantangan">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Realita Hari Ini</span>
+      <h2>Tantangan Pelestarian Wastra</h2>
+      <p>Di balik kebanggaan, ada ancaman nyata yang harus dihadapi bersama.</p>
+      <div class="garis"></div>
+    </div>
+    <div class="grid-tantangan">
+      <div class="tantangan reveal">
+        <div class="ikon">⚠️</div>
+        <div>
+          <h4>Batik Printing vs Batik Tulis</h4>
+          <p>Banyak konsumen tak bisa membedakan batik cap/tulis dengan batik printing (cetak mesin). Akibatnya, perajin tradisional kalah harga dan regenerasi terhambat.</p>
+        </div>
+      </div>
+      <div class="tantangan reveal">
+        <div class="ikon">👴</div>
+        <div>
+          <h4>Regenerasi Perajin</h4>
+          <p>Usia rata-rata perajin batik tulis dan penenun tradisional sudah di atas 50 tahun. Generasi muda lebih tertarik bekerja di sektor formal dengan penghasilan lebih pasti.</p>
+        </div>
+      </div>
+      <div class="tantangan reveal">
+        <div class="ikon">🌿</div>
+        <div>
+          <h4>Pewarna Alami Terdesak</h4>
+          <p>Pewarna sintetis lebih murah dan cepat, sehingga pewarna alam (soga, indigo, kunyit) semakin jarang dipakai — padahal inilah yang memberi karakter khas wastra Nusantara.</p>
+        </div>
+      </div>
+      <div class="tantangan reveal">
+        <div class="ikon">🌏</div>
+        <div>
+          <h4>Klaim Budaya oleh Negara Lain</h4>
+          <p>Motif dan teknik wastra Nusantara beberapa kali diklaim oleh negara tetangga. Dokumentasi, paten, dan edukasi publik menjadi kunci perlindungan.</p>
+        </div>
+      </div>
+      <div class="tantangan reveal">
+        <div class="ikon">💰</div>
+        <div>
+          <h4>Harga yang Tidak Sepadan</h4>
+          <p>Batik tulis yang butuh 2–6 bulan sering dijual dengan harga yang tidak mencerminkan jerih payah perajin. Pasar perlu lebih menghargai proses, bukan hanya hasil.</p>
+        </div>
+      </div>
+      <div class="tantangan reveal">
+        <div class="ikon">📚</div>
+        <div>
+          <h4>Dokumentasi yang Minim</h4>
+          <p>Banyak motif dan teknik lokal belum terdokumentasi dengan baik. Ketika seorang maestro wafat, ilmu yang tidak dituliskan bisa ikut hilang selamanya.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAKTA ================= -->
+<section id="fakta">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Serba-Serbi</span>
+      <h2>Fakta Menarik Seputar Kain Nusantara</h2>
+      <div class="garis"></div>
+    </div>
+    <div class="grid-fakta">
+      <div class="fakta reveal"><span class="no">1</span><p><b>Satu kata, dua suku.</b> “Batik” ditelusuri dari <i>amba</i> (menulis) + <i>titik</i> (titik) — “menulis titik” yang menjadi seni.</p></div>
+      <div class="fakta reveal"><span class="no">2</span><p><b>Bukan cuma batik.</b> UNESCO mengakui batik Indonesia pada 2 Oktober 2009, mencakup tiga teknik: tulis, cap, dan printing.</p></div>
+      <div class="fakta reveal"><span class="no">3</span><p><b>Kain sebagai alat diplomasi.</b> Sejak KTT APEC 1994, foto bersama kepala negara dengan kemeja batik menjadi tradisi “diplomasi wastra” Indonesia.</p></div>
+      <div class="fakta reveal"><span class="no">4</span><p><b>Emas yang ditenun.</b> Pada songket, benang emas/perak disisipkan manual di antara benang pakan — satu lembar bisa dikerjakan berminggu-minggu.</p></div>
+      <div class="fakta reveal"><span class="no">5</span><p><b>Ulos = restu.</b> Dalam adat Batak, ulos diberikan pada upacara tertentu; tiga warna dominannya (merah, putih, hitam) melambangkan Trinitas kepercayaan leluhur.</p></div>
+      <div class="fakta reveal"><span class="no">6</span><p><b>Warna dari alam.</b> Pewarna tradisional: soga (kulit pohon tingi), indigo (tarum), jelawe (kunyit) — menghasilkan warna cokelat, biru, dan kuning khas.</p></div>
+      <div class="fakta reveal"><span class="no">7</span><p><b>Gringsing langka.</b> Kain gringsing hanya dibuat di tiga tempat di dunia: Tenganan (Bali), Jepang (Okinawa), dan India (Gujarat).</p></div>
+      <div class="fakta reveal"><span class="no">8</span><p><b>Satu kain, bertahun-tahun.</b> Selembar gringsing bisa dikerjakan 2–5 tahun karena benang lungsin DAN pakan sama-sama diikat satu per satu.</p></div>
+      <div class="fakta reveal"><span class="no">9</span><p><b>Museum hidup.</b> Museum Batik Danar Hadi di Solo menyimpan lebih dari 1.000 kain batik lawasan dari berbagai era dan daerah.</p></div>
+      <div class="fakta reveal"><span class="no">10</span><p><b>Iwan Tirta &amp; dunia.</b> Iwan Tirta merancang batik untuk Ronald &amp; Nancy Reagan, Bill Clinton, dan 18 kepala negara APEC 1994.</p></div>
+    </div>
+  </div>
+</section>
+  <!-- ================= CARA MERAWAT ================= -->
+<section id="rawat">
+  <div class="container">
+    <div class="judul reveal">
+      <span class="label">Cara Merawat Kain</span>
+      <h2>Cara Merawat Kain Tradisional</h2>
+      <p>Kain bermutu bisa bertahan puluhan tahun jika dirawat dengan benar.</p>
+      <div class="garis"></div>
+    </div>
+    <div class="grid-rawat">
+      <div class="rawat reveal">
+        <div class="ikon">🧼</div>
+        <h4>Cuci dengan Lerak</h4>
+        <p>Gunakan lerak (sabun alami) atau sampo bayi. Rendam sebentar, gosok lembut, jangan diperas keras. Hindari deterjen keras.</p>
+      </div>
+      <div class="rawat reveal">
+        <div class="ikon">☀️</div>
+        <h4>Jemur di Tempat Teduh</h4>
+        <p>Sinar matahari langsung bisa memudarkan warna, terutama pada batik pewarna alam. Jemur di tempat teduh dengan sirkulasi udara baik.</p>
+      </div>
+      <div class="rawat reveal">
+        <div class="ikon">📦</div>
+        <h4>Simpan dengan Kapur Barus</h4>
+        <p>Lipat rapi, beri kertas tisu di antara lipatan, dan simpan di lemari kering. Tambahkan kamper/kapur barus untuk mencegah ngengat.</p>
+      </div>
+      <div class="rawat reveal">
+        <div class="ikon">🔥</div>
+        <h4>Setrika Suhu Rendah</h4>
+        <p>Gunakan setrika suhu rendah hingga sedang. Untuk batik tulis, setrika di bagian belakang kain agar motif tidak rusak.</p>
+      </div>
+      <div class="rawat reveal">
+        <div class="ikon">💧</div>
+        <h4>Hindari Parfum Langsung</h4>
+        <p>Parfum dan deodoran bisa meninggalkan noda permanen. Semprotkan ke tubuh dulu, tunggu kering, baru kenakan kain.</p>
+      </div>
+      <div class="rawat reveal">
+        <div class="ikon">🔄</div>
+        <h4>Angin-anginkan Rutin</h4>
+        <p>Kain yang disimpan lama harus dikeluarkan dan diangin-anginkan setiap 3–6 bulan untuk mencegah apek dan jamur.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PENUTUP ================= -->
+<section class="penutup">
+  <div class="reveal">
+    <h2>Memakai = Melestarikan</h2>
+    <p>Setiap helai kain yang kamu kenakan adalah suara untuk ribuan perajin, sejarah panjang, dan budaya yang hidup. Kenali, cintai, wariskan.</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
 <footer>
- <p><strong>Sejarah Indonesia</strong> - Website yang berisi perjalan indonesia dari awal hingga sekarang.</p>
- <p>Mengenal masa lalu untuk memahami perjalanan bangsa dan mengambil pelajaran bagi masa depan.</p>
- <p> Project Ke 1 - Sejarah Indonesia Secara Ringkas.</p>
+  <div class="foot-grid">
+    <div>
+      <h4> Sejarah Kain Di Nusantara </h4>
+      <p style="font-size:.92rem">Situs edukasi lengkap tentang sejarah kain tradisional Indonesia, pengertian, filosofi warna, proses pembuatan, linimasa, jenis kain, motif, upacara adat, tokoh, galeri, tantangan pelestarian, dan cara merawat. Dibuat untuk tugas dan kecintaan pada budaya bangsa.</p>
+    </div>
+    
+    <div>
+      <h4>Sumber:</h4>
+      <ul>
+        <li>UNESCO — Batik Indonesia (2009)</li>
+        <li>Kementerian Pariwisata &amp; Ekonomi Kreatif RI</li>
+        <li>Wikipedia — Iwan Tirta; Hardjonagoro</li>
+        <li>BBC Indonesia; Indonesia.travel; Kompas</li>
+        <li>Museum Batik Danar Hadi, Solo</li>
+        <li>Yayasan Batik Indonesia</li>
+      </ul>
+    </div>
+  </div>
+  <p class="garis-kaki">© Project Ke 4 —  Gambar milik sumber/aslinya masing-masing.</p>
 </footer>
+
+<!-- ================= LIGHTBOX & TOMBOL ================= -->
+<div class="lightbox" id="lightbox">
+  <button class="tutup" id="lbTutup" aria-label="Tutup">✕</button>
+  <img id="lbImg" src="" alt="Pratinjau gambar">
+  <p id="lbCap"></p>
+</div>
+<button class="naik" id="btnNaik" aria-label="Kembali ke atas">↑</button>
+
+<!-- ================= JAVASCRIPT ================= -->
 <script>
-const menuBtn=document.getElementById('menuBtn');
-const nav=document.getElementById('mainNav');
-menuBtn.addEventListener('click',()=>{
- const open=nav.classList.toggle('open');
- menuBtn.setAttribute('aria-expanded',String(open));
+/* ---------- header & menu ---------- */
+const header = document.getElementById('header');
+const menu = document.getElementById('menu');
+const ham = document.getElementById('hamburger');
+ham.addEventListener('click', () => menu.classList.toggle('buka'));
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('buka')));
+
+/* ---------- tombol naik & header shadow ---------- */
+const btnNaik = document.getElementById('btnNaik');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', scrollY > 60);
+  btnNaik.classList.toggle('tampil', scrollY > 600);
 });
-nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
- nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');
-}));
+btnNaik.addEventListener('click', () => scrollTo({top:0, behavior:'smooth'}));
+
+/* ---------- nav aktif saat scroll ---------- */
+const bagian = [...document.querySelectorAll('section[id]')];
+const linkNav = [...document.querySelectorAll('.menu a')];
+window.addEventListener('scroll', () => {
+  let id = 'beranda';
+  bagian.forEach(s => { if (scrollY >= s.offsetTop - 120) id = s.id; });
+  linkNav.forEach(l => l.classList.toggle('aktif', l.getAttribute('href') === '#' + id));
+});
+
+/* ---------- animasi reveal ---------- */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+}, {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- lightbox galeri ---------- */
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+document.querySelectorAll('.g-item').forEach(item => {
+  item.addEventListener('click', () => {
+    lbImg.src = item.querySelector('img').src;
+    lbCap.textContent = item.dataset.cap || '';
+    lb.classList.add('open');
+  });
+});
+document.getElementById('lbTutup').addEventListener('click', () => lb.classList.remove('open'));
+lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
 </script>
 </body>
-  
 </html>
