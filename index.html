@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sejarah, Pengertian, dan Tokoh Perhiasan Dunia</title>
+<style>
+    :root {
+        --gold: #c9a961;
+        --gold-deep: #8b6914;
+        --gold-light: #f0dda6;
+        --ink: #2d2416;
+        --cream: #faf7f0;
+        --line: #d4c28a;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+
+    body {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        background-color: #14110c;
+        background-image:
+            radial-gradient(circle at 15% 0%, rgba(201,169,97,.18), transparent 45%),
+            radial-gradient(circle at 85% 100%, rgba(201,169,97,.10), transparent 50%);
+        background-attachment: fixed;
+        color: #f5f1e8;
+        line-height: 1.8;
+        padding: 0 20px 60px;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    /* ==================== TOP BAR ==================== */
+    .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        margin: 0 -20px 26px;
+        background: rgba(20,17,12,.95);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(201,169,97,.4);
+        box-shadow: 0 4px 20px rgba(0,0,0,.4);
+    }
+    .topbar-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 0 24px;
+        height: 62px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        text-decoration: none;
+        color: var(--gold-light);
+        font-size: .95em;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        white-space: nowrap;
+    }
+    .brand-icon {
+        width: 34px;
+        height: 34px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: radial-gradient(circle at 30% 30%, #f7e7a8, #8b6914);
+        color: #2d2416;
+        font-size: 1em;
+        box-shadow: 0 0 0 1px rgba(201,169,97,.5), 0 2px 8px rgba(201,169,97,.3);
+        flex-shrink: 0;
+    }
+
+    .menu-list {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        margin: 0;
+        padding: 0;
+    }
+    .menu-list > li { position: relative; margin: 0; }
+    .menu-list > li > a {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        padding: 8px 14px;
+        border-radius: 6px;
+        color: #ddd2b8;
+        text-decoration: none;
+        font-size: .78em;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        transition: color .25s, background .25s;
+    }
+    .menu-list > li > a:hover,
+    .menu-list > li.has-sub:hover > a {
+        color: #1a1a1a;
+        background: linear-gradient(140deg, #f7e7a8, #c9a961);
+    }
+    .caret { font-size: .8em; opacity: .7; transition: transform .25s; }
+    .has-sub:hover .caret { transform: rotate(180deg); }
+
+    .submenu {
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        min-width: 210px;
+        background: #241d12;
+        border: 1px solid rgba(201,169,97,.45);
+        border-radius: 8px;
+        padding: 8px;
+        list-style: none;
+        margin: 0;
+        box-shadow: 0 16px 34px rgba(0,0,0,.55);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-6px);
+        transition: opacity .22s ease, transform .22s ease, visibility .22s;
+    }
+    .submenu::before {
+        content: "";
+        position: absolute;
+        top: -8px;
+        left: 0;
+        right: 0;
+        height: 8px;
+    }
+    .has-sub:hover .submenu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    .submenu li { margin: 0; }
+    .submenu a {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 14px;
+        color: #d8cdb4;
+        text-decoration: none;
+        font-size: .82em;
+        border-radius: 5px;
+        letter-spacing: .4px;
+        transition: color .2s, background .2s, padding-left .2s;
+    }
+    .submenu a::before {
+        content: "◆";
+        font-size: .7em;
+        color: var(--gold);
+        opacity: .8;
+    }
+    .submenu a:hover {
+        color: #1a1a1a;
+        background: var(--gold);
+        padding-left: 18px;
+    }
+    .submenu a:hover::before { color: #1a1a1a; }
+
+    .hamburger {
+        display: none;
+        background: transparent;
+        border: 1px solid rgba(201,169,97,.45);
+        border-radius: 6px;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        cursor: pointer;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        flex-shrink: 0;
+    }
+    .hamburger span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background: var(--gold-light);
+        border-radius: 2px;
+        transition: transform .3s, opacity .3s;
+    }
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    
+    /* ==================== KARTU UTAMA ==================== */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: linear-gradient(180deg, #fffdf8 0%, #faf7f0 100%);
+    color: var(--ink);
+    padding: 0 56px 52px;
+    border-radius: 10px;
+    box-shadow: 0 26px 70px rgba(0,0,0,.6);
+    border-top: 6px solid var(--gold);
+}
+
+/* ---------- HERO (SVG Dikembalikan) ---------- */
+.hero {
+    text-align: center;
+    padding: 34px 0 32px;
+    border-bottom: 2px solid var(--gold);
+    margin-bottom: 10px;
+}
+.hero-art { width: 210px; margin: 0 auto 4px; }
+.hero-art svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    animation: floaty 7s ease-in-out infinite;
+    filter: drop-shadow(0 12px 22px rgba(139,105,20,.28));
+}
+@keyframes floaty {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-9px); }
+}
+
+h1 {
+    font-size: clamp(2em, 5vw, 2.85em);
+    font-weight: normal;
+    letter-spacing: 7px;
+    margin-bottom: 10px;
+    background: linear-gradient(180deg, #d9bc6b 0%, #8b6914 52%, #c9a961 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.subtitle {
+    font-style: italic;
+    color: #6b5a3a;
+    font-size: 1.05em;
+}
+.hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 18px;
+}
+.chip {
+    font-size: .78em;
+    letter-spacing: 1px;
+    padding: 6px 15px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #fff8e7;
+    color: var(--gold-deep);
+}
+
+/* ---------- TIPOGRAFI ---------- */
+h2 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: clamp(1.3em, 3.2vw, 1.7em);
+    color: var(--gold-deep);
+    margin: 46px 0 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed var(--line);
+    font-weight: normal;
+}
+h2 .num {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(140deg, #f7e7a8, #c9a961);
+    color: #4a3a10;
+    font-size: .6em;
+    font-weight: bold;
+    letter-spacing: 0;
+    box-shadow: inset 0 0 0 1px rgba(139,105,20,.45), 0 2px 6px rgba(139,105,20,.25);
+}
+h3 {
+    font-size: 1.18em;
+    color: #6b5a3a;
+    margin-top: 26px;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+h4 {
+    font-size: 1.05em;
+    color: var(--gold-deep);
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.03em;
+}
+ul, ol { margin-left: 24px; margin-bottom: 20px; }
+li { margin-bottom: 9px; }
+strong { color: #5a4410; }
+
+/* ---------- KOMPONEN ---------- */
+.quote {
+    position: relative;
+    background: #f5ecd9;
+    border-left: 4px solid var(--gold);
+    padding: 18px 22px 18px 46px;
+    margin: 26px 0;
+    font-style: italic;
+    color: #5a4a2a;
+    border-radius: 0 6px 6px 0;
+}
+.quote::before {
+    content: "\201C";
+    position: absolute;
+    left: 14px;
+    top: 2px;
+    font-size: 2.6em;
+    color: var(--gold);
+    line-height: 1;
+    opacity: .7;
+}
+
+.definition-box {
+    background: #fff;
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    padding: 24px 26px 10px;
+    margin: 20px 0;
+    box-shadow: 0 4px 14px rgba(139,105,20,.14);
+}
+.definition-box h4 {
+    margin-top: 0;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+}
+
+.perspective-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+.perspective-card {
+    background: linear-gradient(135deg, #fff8e7 0%, #f5ecd9 100%);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: 6px;
+    padding: 18px 20px;
+    box-shadow: 0 2px 8px rgba(139,105,20,.1);
+    transition: transform .3s, box-shadow .3s;
+}
+.perspective-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(139,105,20,.2);
+}
+.perspective-card h4 { margin: 0 0 8px; font-size: 1.02em; }
+.perspective-card p { font-size: .93em; margin-bottom: 0; }
+    
+    .timeline {
+    border-left: 3px solid var(--gold);
+    padding-left: 26px;
+    margin: 24px 0 10px;
+}
+.timeline-item {
+    margin-bottom: 22px;
+    position: relative;
+    padding-bottom: 4px;
+}
+.timeline-item::before {
+    content: "◆";
+    color: var(--gold);
+    position: absolute;
+    left: -36px;
+    top: -2px;
+    font-size: 1.15em;
+    text-shadow: 0 0 8px rgba(201,169,97,.6);
+}
+.timeline-item strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--gold-deep);
+    font-size: 1.02em;
+}
+
+/* ---------- NUSANTARA (Ganti SVG ke IMG) ---------- */
+.nusantara-wrap {
+    display: grid;
+    grid-template-columns: 175px 1fr;
+    gap: 28px;
+    align-items: start;
+    margin-top: 8px;
+}
+.nusantara-art {
+    background: linear-gradient(160deg, #241d12, #3a2e1b);
+    border: 1px solid rgba(201,169,97,.45);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 8px 22px rgba(0,0,0,.2);
+}
+.nusantara-art img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+/* ---------- TOKOH (IMG) ---------- */
+.figure {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: #fff;
+    border: 1px solid var(--line);
+    padding: 22px;
+    border-radius: 10px;
+    margin: 16px 0;
+    box-shadow: 0 3px 12px rgba(139,105,20,.09);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+.figure:hover {
+    border-color: var(--gold);
+    box-shadow: 0 10px 24px rgba(139,105,20,.18);
+    transform: translateX(5px);
+}
+.figure-photo {
+    flex: 0 0 100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--gold);
+    box-shadow: 0 0 0 4px #fffdf8, 0 0 0 5px var(--line), 0 6px 16px rgba(139,105,20,.3);
+    flex-shrink: 0;
+    background: #f5ecd9;
+}
+.figure-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.figure strong { display: block; font-size: 1.08em; margin-bottom: 2px; }
+.figure-role {
+    display: block;
+    font-size: .78em;
+    font-style: italic;
+    letter-spacing: .4px;
+    color: #9a8a6a;
+    margin-bottom: 8px;
+}
+.figure p { margin: 0; font-size: .96em; }
+
+/* ---------- GALERI (IMG) ---------- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 28px 0 10px;
+}
+.gallery-item {
+    background: linear-gradient(160deg, #241d12 0%, #3a2e1b 100%);
+    border: 1px solid rgba(201,169,97,.45);
+    border-radius: 10px;
+    padding: 14px 14px 18px;
+    text-align: center;
+    box-shadow: 0 8px 22px rgba(0,0,0,.22);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+.gallery-item:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 18px 36px rgba(139,105,20,.4);
+}
+.gallery-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    border: 1px solid rgba(201,169,97,.4);
+    background: #1a1a1a;
+}
+.gallery-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s ease;
+}
+.gallery-item:hover .gallery-photo img { transform: scale(1.08); }
+.gallery-item h4 {
+    color: var(--gold-light);
+    font-size: .93em;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin: 0 0 5px;
+}
+.gallery-item p {
+    color: #cbbfa6;
+    font-size: .76em;
+    font-style: italic;
+    text-align: center;
+    margin: 0;
+    line-height: 1.6;
+}
+    
+        /* ---------- TABEL BATU PERMATA ---------- */
+    .gem-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: .95em;
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 14px rgba(139,105,20,.12);
+    }
+    .gem-table th {
+        background: linear-gradient(140deg, #f7e7a8, #c9a961);
+        color: #4a3a10;
+        padding: 13px 14px;
+        text-align: left;
+        font-size: .9em;
+        letter-spacing: .5px;
+    }
+    .gem-table td {
+        padding: 12px 14px;
+        border-bottom: 1px solid #f0e8d0;
+        color: var(--ink);
+    }
+    .gem-table tr:last-child td { border-bottom: none; }
+    .gem-table tr:nth-child(even) td { background: #fdf9f0; }
+
+    /* ---------- TIPS GRID ---------- */
+    .tips-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        margin: 24px 0;
+    }
+    .tip-card {
+        background: linear-gradient(135deg, #fff8e7, #f5ecd9);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 22px;
+        box-shadow: 0 2px 8px rgba(139,105,20,.1);
+        transition: transform .3s, box-shadow .3s;
+    }
+    .tip-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(139,105,20,.2);
+    }
+    .tip-card .tip-icon { font-size: 1.9em; display: block; margin-bottom: 10px; line-height: 1; }
+    .tip-card h4 { margin: 0 0 8px; color: var(--gold-deep); font-size: 1em; }
+    .tip-card p { margin: 0; font-size: .92em; text-align: left; }
+
+    /* ---------- FAQ ---------- */
+    .faq-item {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        margin-bottom: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(139,105,20,.08);
+        transition: border-color .3s, box-shadow .3s;
+    }
+    .faq-item[open] {
+        border-color: var(--gold);
+        box-shadow: 0 6px 16px rgba(139,105,20,.15);
+    }
+    .faq-item summary {
+        padding: 16px 22px;
+        cursor: pointer;
+        font-weight: bold;
+        color: var(--gold-deep);
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 1em;
+        transition: background .2s;
+    }
+    .faq-item summary:hover { background: #fff8e7; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+        content: "+";
+        font-size: 1.4em;
+        color: var(--gold);
+        font-weight: normal;
+        transition: transform .3s;
+        line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "−"; transform: rotate(180deg); }
+    .faq-item p { padding: 0 22px 16px; margin: 0; font-size: .96em; color: #5a4a2a; text-align: justify; }
+
+    /* ---------- FAKTA ---------- */
+    .fact-box {
+        background: linear-gradient(135deg, #f5ecd9 0%, #fff8e7 100%);
+        padding: 24px 26px 12px;
+        border-radius: 8px;
+        margin: 26px 0;
+        border: 1px solid var(--line);
+        box-shadow: 0 4px 14px rgba(139,105,20,.12);
+    }
+    .fact-box h3 { color: var(--gold-deep); font-style: normal; margin-top: 0; font-size: 1.12em; }
+
+    /* ---------- SUMBER & COPYRIGHT ---------- */
+    .references-section {
+        margin-top: 50px;
+        padding-top: 25px;
+        border-top: 2px solid var(--gold);
+    }
+    .references-section h2 {
+        border-bottom: none;
+        margin-bottom: 15px;
+    }
+    .references-section ul {
+        list-style-type: square;
+        color: #5a4a2a;
+        font-size: .92em;
+    }
+    .references-section li {
+        margin-bottom: 12px;
+        line-height: 1.6;
+    }
+    .references-section a {
+        color: var(--gold-deep);
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .references-section a:hover {
+        text-decoration: underline;
+    }
+    .copyright-box {
+        background: #f5ecd9;
+        border: 1px dashed var(--line);
+        padding: 20px;
+        margin-top: 30px;
+        border-radius: 8px;
+        text-align: center;
+        font-size: .9em;
+        color: #6b5a3a;
+    }
+    .copyright-box strong {
+        color: var(--gold-deep);
+        font-size: 1.1em;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 30px;
+        padding-top: 20px;
+        color: #6b5a3a;
+        font-style: italic;
+        font-size: .87em;
+    }
+    footer .mark { color: var(--gold); letter-spacing: 6px; display: block; margin-bottom: 8px; }
+
+    /* ==================== RESPONSIF ==================== */
+    @media (max-width: 900px) {
+        .hamburger { display: flex; }
+        .menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: rgba(20,17,12,.98);
+            border-bottom: 1px solid rgba(201,169,97,.4);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height .4s ease;
+        }
+        .menu.open { max-height: 760px; overflow-y: auto; }
+        .menu-list { flex-direction: column; align-items: stretch; padding: 12px; gap: 2px; }
+        .menu-list > li > a { display: flex; justify-content: space-between; padding: 12px 14px; font-size: .82em; }
+        .submenu {
+            position: static;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+            box-shadow: none;
+            background: rgba(201,169,97,.08);
+            border: none;
+            border-left: 2px solid var(--gold);
+            margin: 4px 0 4px 14px;
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 8px;
+            transition: max-height .3s ease, padding .3s ease;
+        }
+        .submenu::before { display: none; }
+        .has-sub.open .submenu { max-height: 260px; padding: 8px; }
+        .has-sub.open .caret { transform: rotate(180deg); }
+        .submenu a:hover { padding-left: 14px; }
+    }
+
+    @media (max-width: 768px) {
+        body { padding: 0 12px 40px; }
+        .container { padding: 0 22px 34px; }
+        .hero-art { width: 160px; }
+        h1 { letter-spacing: 4px; }
+        .nusantara-wrap { grid-template-columns: 1fr; }
+        .nusantara-art { max-width: 220px; margin: 0 auto; }
+        .figure { flex-direction: column; align-items: center; text-align: center; }
+        .figure p { text-align: center; }
+        .figure:hover { transform: none; }
+        .topbar-inner { padding: 0 14px; height: 58px; }
+        .brand { font-size: .85em; letter-spacing: 2px; }
+        .perspective-grid, .tips-grid { grid-template-columns: 1fr; }
+        .gem-table { font-size: .82em; }
+        .gem-table th, .gem-table td { padding: 9px 8px; }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- ====== DEFINISI GRADIEN SVG ====== -->
+<svg width="0" height="0" style="position:absolute; overflow:hidden;" aria-hidden="true">
+    <defs>
+        <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f9ecc0"/>
+            <stop offset="30%" stop-color="#e2c779"/>
+            <stop offset="65%" stop-color="#c9a961"/>
+            <stop offset="100%" stop-color="#8b6914"/>
+        </linearGradient>
+        <linearGradient id="gDiamond" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="40%" stop-color="#e6f3fb"/>
+            <stop offset="100%" stop-color="#9dc0d6"/>
+        </linearGradient>
+        <linearGradient id="gRuby" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ff9fb0"/>
+            <stop offset="45%" stop-color="#d81e46"/>
+            <stop offset="100%" stop-color="#6b0018"/>
+        </linearGradient>
+        <linearGradient id="gEmerald" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#a9f2c9"/>
+            <stop offset="45%" stop-color="#1fa568"/>
+            <stop offset="100%" stop-color="#064a2c"/>
+        </linearGradient>
+        <linearGradient id="gSapphire" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#a8ccff"/>
+            <stop offset="45%" stop-color="#2c63c8"/>
+            <stop offset="100%" stop-color="#0d2560"/>
+        </linearGradient>
+    </defs>
+</svg>
+
+<!-- ==================== TOP BAR ==================== -->
+<header class="topbar">
+    <div class="topbar-inner">
+        <a href="#" class="brand" aria-label="Beranda Perhiasan">
+            <span class="brand-text">Sejarah Perhiasan</span>
+        </a>
+
+        <button class="hamburger" aria-label="Buka menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="menu" id="main-menu">
+            <ul class="menu-list">
+                <li><a href="#pengertian">Pengertian</a></li>
+                <li class="has-sub">
+                    <a href="#sejarah">Sejarah <span class="caret">▾</span></a>
+                    <ul class="submenu">
+                        <li><a href="#sejarah">Sejarah Dunia</a></li>
+                        <li><a href="#nusantara">Sejarah Nusantara</a></li>
+                    </ul>
+                </li>
+                <li><a href="#tokoh">Tokoh</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li class="has-sub">
+                    <a href="#batu">Panduan <span class="caret">▾</span></a>
+                    <ul class="submenu">
+                        <li><a href="#batu">Batu Permata</a></li>
+                        <li><a href="#tips">Tips Merawat</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </li>
+                <li><a href="#fakta">Fakta</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- ====== HERO (SVG Dikembalikan) ====== -->
+    <header class="hero">
+        <div class="hero-art">
+            <svg viewBox="0 0 260 260" role="img" aria-label="Ilustrasi medali berlian dengan batu permata">
+                <circle cx="130" cy="130" r="120" fill="none" stroke="url(#gGold)" stroke-width="1" opacity=".45"/>
+                <circle cx="130" cy="130" r="106" fill="none" stroke="url(#gGold)" stroke-width="2.5" stroke-dasharray="1 10" stroke-linecap="round" opacity=".9"/>
+                <circle cx="130" cy="130" r="92" fill="none" stroke="url(#gGold)" stroke-width="1" opacity=".5"/>
+                <g stroke="url(#gGold)" stroke-width="1.5" opacity=".45" stroke-linecap="round">
+                    <line x1="130" y1="8"  x2="130" y2="28"/>
+                    <line x1="130" y1="232" x2="130" y2="252"/>
+                    <line x1="8"   y1="130" x2="28"  y2="130"/>
+                    <line x1="232" y1="130" x2="252" y2="130"/>
+                    <line x1="42"  y1="42"  x2="56"  y2="56"/>
+                    <line x1="204" y1="204" x2="218" y2="218"/>
+                    <line x1="218" y1="42"  x2="204" y2="56"/>
+                    <line x1="56"  y1="204" x2="42"  y2="218"/>
+                </g>
+                <g transform="translate(130,130)">
+                    <polygon points="0,-60 41,-18 0,56 -41,-18" fill="url(#gDiamond)" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/>
+                    <line x1="-41" y1="-18" x2="41" y2="-18" stroke="#ffffff" stroke-width="1.2" opacity=".9"/>
+                    <line x1="0" y1="-60" x2="0" y2="56" stroke="#ffffff" stroke-width="1" opacity=".6"/>
+                    <polygon points="0,-60 0,-18 -41,-18" fill="#ffffff" opacity=".22"/>
+                    <polygon points="0,56 0,-18 41,-18" fill="#000000" opacity=".10"/>
+                </g>
+                <g stroke="#8b6914" stroke-width="1.6">
+                    <circle cx="130" cy="24"  r="6" fill="url(#gRuby)"/>
+                    <circle cx="130" cy="236" r="6" fill="url(#gSapphire)"/>
+                    <circle cx="24"  cy="130" r="6" fill="url(#gEmerald)"/>
+                    <circle cx="236" cy="130" r="6" fill="url(#gRuby)"/>
+                </g>
+            </svg>
+        </div>
+        <h1>✦ Perhiasan ✦</h1>
+        <p class="subtitle">Sejarah, Pengertian, Tokoh, dan Makna Budaya</p>
+        <div class="hero-chips">
+            <span class="chip">💎 Batu Permata</span>
+            <span class="chip">👑 Simbol Kekuasaan</span>
+            <span class="chip">🏛️ Warisan Budaya</span>
+            <span class="chip">✨ Panduan Lengkap</span>
+        </div>
+    </header>
+
+    <!-- ====== 1. PENGERTIAN ====== -->
+    <section id="pengertian">
+        <h2><span class="num">1</span> Pengertian Perhiasan</h2>
+
+        <h3>A. Definisi Umum</h3>
+        <p>
+            Secara umum, <strong>perhiasan</strong> adalah benda berharga yang digunakan sebagai aksesori atau hiasan tubuh untuk memperindah penampilan seseorang. Perhiasan biasanya terbuat dari bahan-bahan yang memiliki nilai estetika dan ekonomi tinggi, seperti emas, perak, platinum, serta batu permata (berlian, rubi, safir, zamrud, dan lain-lain).
+        </p>
+        <p>
+            Dalam perspektif yang lebih luas, perhiasan tidak hanya dipandang sebagai benda fisik, tetapi juga sebagai <em>karya seni</em> yang membawa nilai budaya, simbolis, dan historis dari peradaban yang menciptakannya.
+        </p>
+
+        <h3>B. Etimologi dan Makna Linguistik</h3>
+        <div class="definition-box">
+            <p>
+                Kata "perhiasan" dalam bahasa Indonesia berasal dari akar kata <strong>"hias"</strong> yang berarti sesuatu yang menjadikan indah atau cantik. Dalam Kamus Besar Bahasa Indonesia (KBBI), perhiasan didefinisikan sebagai segala sesuatu yang dipakai untuk memperindah atau mempercantik diri, baik yang dikenakan di tubuh maupun yang digunakan sebagai pelengkap pakaian.
+            </p>
+            <p>
+                Dalam bahasa Inggris, istilah yang digunakan adalah <em>"jewelry"</em> (American English) atau <em>"jewellery"</em> (British English), yang berasal dari kata Old French <em>"jouel"</em> yang merujuk pada benda berharga atau permata. Sementara dalam bahasa Latin, digunakan istilah <em>"jocale"</em> yang berarti "sesuatu yang memberikan kegembiraan".
+            </p>
+        </div>
+
+        <h3>C. Pengertian dari Berbagai Perspektif Akademis</h3>
+        <div class="perspective-grid">
+            <div class="perspective-card">
+                <h4>🏛️ Perspektif Antropologis</h4>
+                <p>Dalam antropologi, perhiasan dipandang sebagai <strong>artefak budaya</strong> yang berfungsi sebagai penanda identitas sosial, status, dan peran seseorang dalam masyarakat. Perhiasan menjadi medium komunikasi non-verbal yang menyampaikan informasi tentang suku, kelas sosial, status pernikahan, atau pencapaian individu.</p>
+            </div>
+            <div class="perspective-card">
+                <h4>🎨 Perspektif Seni dan Estetika</h4>
+                <p>Dalam dunia seni, perhiasan dikategorikan sebagai <strong>seni terapan (applied art)</strong> atau <em>decorative arts</em> yang menggabungkan fungsi estetis dengan keterampilan teknis tinggi. Perhiasan dianggap sebagai karya seni miniatur yang memerlukan penguasaan teknik metalurgi, gemologi, dan desain.</p>
+            </div>
+            <div class="perspective-card">
+                <h4>💎 Perspektif Ekonomi</h4>
+                <p>Secara ekonomi, perhiasan merupakan <strong>aset bernilai tinggi</strong> yang berfungsi sebagai penyimpan kekayaan (<em>store of value</em>), alat investasi, dan komoditas perdagangan. Nilai perhiasan ditentukan oleh kelangkaan bahan, kualitas pengerjaan, merek, dan nilai historis.</p>
+            </div>
+            <div class="perspective-card">
+                <h4>🙏 Perspektif Spiritual dan Religius</h4>
+                <p>Dalam banyak tradisi spiritual, perhiasan berfungsi sebagai <strong>objek sakral</strong> yang memiliki kekuatan magis atau religius. Perhiasan dapat berupa jimat (amulet), azimat, atau benda ritual yang digunakan dalam upacara keagamaan untuk menghubungkan manusia dengan kekuatan ilahi.</p>
+            </div>
+        </div>
+        
+            <h3>D. Klasifikasi Jenis Perhiasan</h3>
+    <p>Berdasarkan fungsi dan cara penggunaannya, perhiasan dapat diklasifikasikan ke dalam beberapa kategori:</p>
+
+    <h4>1. Perhiasan Tubuh (Body Jewelry)</h4>
+    <ul>
+        <li><strong>Perhiasan Kepala:</strong> Mahkota, tiara, bando, hiasan rambut, anting-anting</li>
+        <li><strong>Perhiasan Leher:</strong> Kalung, choker, pendant, liontin</li>
+        <li><strong>Perhiasan Tangan:</strong> Gelang, bangle, cincin, gelang kaki</li>
+        <li><strong>Perhiasan Tubuh Lainnya:</strong> Bros, pin, hiasan dada, body piercing</li>
+    </ul>
+
+    <h4>2. Perhiasan Pakaian (Costume Jewelry)</h4>
+    <p>Perhiasan yang berfungsi sebagai pelengkap busana, seringkali terbuat dari bahan non-logam mulia seperti logam biasa, kaca, plastik, atau kristal. Perhiasan ini lebih menekankan pada aspek <em>fashion</em> dan tren musiman daripada nilai material.</p>
+
+    <h4>3. Perhiasan Fungsional</h4>
+    <ul>
+        <li><strong>Jam tangan:</strong> Penunjuk waktu yang juga berfungsi sebagai aksesori</li>
+        <li><strong>Kancing manset (cufflinks):</strong> Pengikat lengan kemeja yang dihias</li>
+        <li><strong>Jepit dasi:</strong> Pengikat dasi dengan nilai estetis</li>
+        <li><strong>Gesper:</strong> Pengikat sabuk atau ikat pinggang</li>
+    </ul>
+
+    <h4>4. Perhiasan Upacara dan Ritual</h4>
+    <p>Perhiasan yang khusus dibuat untuk keperluan upacara adat, pernikahan, atau ritual keagamaan. Contohnya adalah perhiasan pengantin tradisional Jawa, Bali, atau Minangkabau yang memiliki makna simbolis mendalam dan hanya dikenakan pada momen-momen sakral tertentu.</p>
+
+    <h3>E. Dimensi Simbolis dan Filosofis</h3>
+    <div class="definition-box">
+        <ul>
+            <li><strong>Kekuasaan dan Otoritas:</strong> Mahkota dan tongkat kerajaan sebagai simbol kedaulatan</li>
+            <li><strong>Ikatan dan Kesetiaan:</strong> Cincin pernikahan sebagai simbol janji suci</li>
+            <li><strong>Perlindungan Spiritual:</strong> Jimat dan azimat sebagai penolak bala</li>
+            <li><strong>Identitas dan Keanggotaan:</strong> Perhiasan suku sebagai penanda identitas komunal</li>
+            <li><strong>Pencapaian dan Penghargaan:</strong> Medali dan pin kehormatan</li>
+        </ul>
+    </div>
+
+    <h3>F. Perbedaan Perhiasan Tradisional dan Modern</h3>
+    <p>
+        <strong>Perhiasan tradisional</strong> cenderung dibuat dengan teknik turun-temurun, menggunakan bahan-bahan lokal, dan memiliki makna simbolis yang kuat terkait dengan budaya dan kepercayaan masyarakat setempat. Proses pembuatannya seringkali melibatkan ritual dan nilai-nilai spiritual.
+    </p>
+    <p>
+        <strong>Perhiasan modern</strong>, di sisi lain, lebih menekankan pada inovasi desain, penggunaan teknologi canggih, dan orientasi pasar global. Meskipun tetap memperhatikan aspek estetika, perhiasan modern lebih fleksibel dalam hal bahan dan teknik, serta lebih dipengaruhi oleh tren <em>fashion</em> internasional.
+    </p>
+
+    <div class="quote">
+        Perhiasan adalah bahasa bisu yang menceritakan siapa kita, dari mana kita berasal, dan apa yang kita yakini — tanpa perlu mengucapkan sepatah kata pun.
+    </div>
+</section>
+
+<!-- ====== 2. SEJARAH DUNIA ====== -->
+<section id="sejarah">
+    <h2><span class="num">2</span> Sejarah Singkat Perhiasan Dunia</h2>
+    <p>Perjalanan perhiasan manusia telah berlangsung sangat panjang dan mengalami evolusi fungsi dari masa ke masa:</p>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <strong>Zaman Prasejarah (sekitar 40.000–100.000 tahun lalu)</strong>
+            Perhiasan tertua diperkirakan berasal dari Zaman Batu. Manusia purba menggunakan bahan alami di sekitar mereka, seperti cangkang kerang yang dilubangi, tulang, gigi hewan, dan batu-batuan kecil untuk dijadikan kalung atau gelang.
+        </div>
+        <div class="timeline-item">
+            <strong>Peradaban Kuno (Mesir, Yunani, Romawi)</strong>
+            Bangsa Mesir Kuno adalah pelopor dalam penggunaan emas dan batu permata berwarna (seperti <em>lapis lazuli</em>) yang dikaitkan dengan kekuatan spiritual, kehidupan setelah kematian, dan status sosial. Bangsa Romawi dan Yunani kemudian mengembangkan teknik metalurgi dan mulai menggunakan cincin sebagai penanda status atau ikatan pernikahan.
+        </div>
+        <div class="timeline-item">
+            <strong>Abad Pertengahan hingga Renaisans</strong>
+            Perhiasan menjadi simbol kekuasaan kerajaan dan agama. Teknik pemotongan batu permata mulai berkembang, dan perhiasan menjadi lebih rumit dengan detail <em>enamel</em> (pewarnaan kaca) dan <em>filigree</em> (kerawang logam).
+        </div>
+        <div class="timeline-item">
+            <strong>Era Modern (Abad 19–20)</strong>
+            Munculnya gerakan seni seperti <em>Art Nouveau</em> (yang menekankan bentuk organik dan alam) serta <em>Art Deco</em> (yang menonjolkan bentuk geometris dan kemewahan) membawa perhiasan ke ranah seni tinggi dan <em>fashion</em> modern.
+        </div>
+    </div>
+</section>
+
+<!-- ====== 3. NUSANTARA (Ganti SVG ke IMG) ====== -->
+<section id="nusantara">
+    <h2><span class="num">3</span> Sejarah Perhiasan di Indonesia (Nusantara)</h2>
+    <p>Sejarah perhiasan di Nusantara memiliki kekayaan yang unik dan berbeda dari perkembangan di Eropa:</p>
+
+    <div class="nusantara-wrap">
+        <div class="nusantara-art">
+            <img src="https://cdn.phototourl.com/member/2026-11-29-5a0e594a-c442-454d-b79a-19bca028fc29.jpg" alt="Perhiasan Tradisional Nusantara">
+        </div>
+
+        <ul>
+            <li>
+                <strong>Zaman Prasejarah:</strong> Sejarah perhiasan di Indonesia sudah ada sejak Zaman Pleistosen (Zaman Es Terakhir), ditandai dengan ditemukannya artefak manik-manik dari batu dan tulang di berbagai situs purbakala.
+            </li>
+            <li>
+                <strong>Era Kerajaan Hindu-Buddha:</strong> Pada masa kerajaan seperti Sriwijaya, Mataram Kuno, dan Majapahit, perhiasan emas mencapai puncak kejayaan. Pengrajin lokal mengadopsi dan mengadaptasi teknik dari India dan Tiongkok, menciptakan mahkota, kalung, dan gelang yang rumit sebagai simbol kekuasaan raja dan dewa-dewi.
+            </li>
+            <li>
+                <strong>Perhiasan Tradisional Etnis:</strong> Setiap suku di Indonesia memiliki perhiasan khas dengan makna filosofis mendalam. Contohnya, perhiasan emas dan manik-manik suku Dayak (Kalimantan) yang melambangkan status sosial dan perlindungan spiritual, atau perhiasan perak suku Minangkabau dan Bali yang sarat dengan motif alam dan kelengkapan upacara adat.
+            </li>
+        </ul>
+    </div>
+</section>
+    
+    <!-- ====== 4. TOKOH ====== -->
+<section id="tokoh">
+    <h2><span class="num">4</span> Tokoh-Tokoh Penting dalam Sejarah Perhiasan Dunia</h2>
+    <p>Beberapa sosok yang mengubah wajah industri dan seni perhiasan dunia selamanya:</p>
+
+    <div class="figure">
+        <div class="figure-photo">
+            <img src="https://cdn.phototourl.com/member/2026-11-29-8ccae293-1761-46b8-be9e-45ba789d66f1.jpg" alt="Foto Tokoh">
+        </div>
+        <div>
+            <strong>Louis-François Cartier</strong>
+            <span class="figure-role">Pendiri Cartier · 1847</span>
+            <p>Ia mengubah perhiasan dari sekadar hiasan menjadi simbol kemewahan modern. Cartier terkenal dengan desain <em>"Garland Style"</em> yang ringan dan elegan, serta menjadi pemasok resmi bagi berbagai keluarga kerajaan di Eropa.</p>
+        </div>
+    </div>
+
+    <div class="figure">
+        <div class="figure-photo">
+            <img src="https://cdn.phototourl.com/member/2026-11-29-05a5cb94-0f9a-40c5-a2a1-bdc2755438ae.jpg" alt="Foto Tokoh">
+        </div>
+        <div>
+            <strong>Frédéric Boucheron</strong>
+            <span class="figure-role">Pendiri Boucheron · 1858</span>
+            <p>Ia adalah desainer pertama yang membuka butik perhiasan di <em>Place Vendôme</em>, Paris (pusat perhiasan dunia). Boucheron dikenal karena inovasinya dalam memotong batu permata agar tampak lebih besar dan bersinar tanpa memerlukan setting logam yang berat.</p>
+        </div>
+    </div>
+
+    <div class="figure">
+        <div class="figure-photo">
+            <img src="https://cdn.phototourl.com/member/2026-11-29-8ccae293-1761-46b8-be9e-45ba789d66f1.jpg" alt="Foto Tokoh">
+        </div>
+        <div>
+            <strong>René Lalique</strong>
+            <span class="figure-role">Tokoh Art Nouveau · akhir abad ke-19</span>
+            <p>Ia merevolusi perhiasan dengan mengutamakan desain artistik (berbentuk serangga, bunga, atau figur wanita) di atas nilai material batu permata itu sendiri. Lalique juga mempelopori penggunaan kaca dan <em>enamel</em> dalam perhiasan <em>high-end</em>.</p>
+        </div>
+    </div>
+
+    <div class="figure">
+        <div class="figure-photo">
+            <img src="https://cdn.phototourl.com/member/2026-11-29-6a2804fb-31d8-48ec-a8b8-4b1e3442ae05.jpg" alt="Foto Tokoh">
+        </div>
+        <div>
+            <strong>Gabrielle "Coco" Chanel</strong>
+            <span class="figure-role">Revolusioner Costume Jewelry · abad ke-20</span>
+            <p>Tokoh yang mendemokratisasi perhiasan dengan memperkenalkan <em>costume jewelry</em> (perhiasan <em>fashion</em> berkualitas tinggi). Ia mempopulerkan kombinasi mutiara imitasi dengan emas, membebaskan perempuan dari ketergantungan pada perhiasan asli yang mahal sebagai satu-satunya tanda gaya.</p>
+        </div>
+    </div>
+
+    <div class="figure">
+        <div class="figure-photo">
+            <img src="https://cdn.phototourl.com/member/2026-11-29-9d3f95b3-5b6b-4e0f-9d43-367d1e5ad02e.png" alt="Foto Tokoh">
+        </div>
+        <div>
+            <strong>JAR (Joel Arthur Rosenthal)</strong>
+            <span class="figure-role">Maestro Perhiasan Kontemporer · lahir 1943</span>
+            <p>Desainer asal Amerika yang berbasis di Paris ini dikenal sebagai "Bulgari-nya abad ke-21". Karya-karyanya yang dibuat secara handmade dengan teknik <em>pavé</em> (menempelkan batu kecil-kecil) sangat langka—hanya sekitar 70–80 karya per tahun—dan menjadi buruan kolektor dunia.</p>
+        </div>
+    </div>
+
+    <div class="figure">
+        <div class="figure-photo">
+            <img src="https://cdn.phototourl.com/member/2026-11-29-c8c796df-9081-41fc-8611-7d0054e7728f.png" alt="Foto Tokoh">
+        </div>
+        <div>
+            <strong>Wallace Chan</strong>
+            <span class="figure-role">Inovator Teknik Titanium · lahir 1956</span>
+            <p>Seniman perhiasan asal Hong Kong yang menciptakan teknik <em>Wallace Cut</em> (potongan batu yang menghasilkan ilusi gambar di dalam batu). Ia juga salah satu yang pertama menggunakan titanium dalam perhiasan, memungkinkan desain besar nan ringan yang sebelumnya mustahil dengan emas.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ====== 5. FUNGSI ====== -->
+<section id="fungsi">
+    <h2><span class="num">5</span> Fungsi dan Makna Perhiasan</h2>
+    <p>Fungsi perhiasan telah berubah secara signifikan seiring peradaban:</p>
+    <ul>
+        <li><strong>Simbol Status dan Kekuasaan:</strong> Pada zaman kuno, hanya raja, bangsawan, dan pendeta yang diizinkan mengenakan jenis perhiasan tertentu.</li>
+        <li><strong>Makna Spiritual dan Pelindung:</strong> Banyak budaya kuno percaya bahwa perhiasan berfungsi sebagai jimat (<em>amulet</em>) yang dapat menolak bala, menyembuhkan penyakit, atau membawa keberuntungan.</li>
+        <li><strong>Ekspresi Identitas Budaya:</strong> Seperti perhiasan tradisional Indonesia yang secara visual menunjukkan asal-usul suku, status pernikahan, atau peran seseorang dalam masyarakat.</li>
+        <li><strong>Aksesori Fashion Modern:</strong> Saat ini, perhiasan berfungsi sebagai pelengkap gaya pribadi dan ekspresi diri, tanpa lagi terikat pada aturan kelas sosial yang ketat.</li>
+    </ul>
+</section>
+
+<!-- ====== 6. GALERI (IMG Disesuaikan) ====== -->
+<section id="galeri">
+    <h2><span class="num">6</span> Galeri Perhiasan</h2>
+    <p>Beberapa bentuk perhiasan yang paling ikonik sepanjang sejarah:</p>
+
+    <div class="gallery">
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&q=80" alt="Cincin berlian">
+            </div>
+            <h4>Cincin Pertunangan</h4>
+            <p>Simbol janji dan ikatan pernikahan</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://cdn.phototourl.com/member/2026-11-29-6d0abbd7-df13-4f07-a428-4e7a59ad1e54.jpg" alt="Kalung liontin">
+            </div>
+            <h4>Kalung Liontin</h4>
+            <p>Penanda status &amp; keanggunan</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://cdn.phototourl.com/member/2026-11-29-07ddf171-94bf-40cb-9007-1062e0c4c569.jpg" alt="Batu permata">
+            </div>
+            <h4>Batu Permata</h4>
+            <p>Kilau batu mulia pilihan</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500&q=80" alt="Anting-anting">
+            </div>
+            <h4>Anting-anting</h4>
+            <p>Batu mulia yang melengkung di telinga</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500&q=80" alt="Gelang emas">
+            </div>
+            <h4>Gelang Permata</h4>
+            <p>Lingkaran emas bertabur batu mulia</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://images.unsplash.com/photo-1610694955371-d4a3e0ce4b52?w=500&q=80" alt="Bros">
+            </div>
+            <h4>Bros &amp; Pin</h4>
+            <p>Aksesori pakaian berkelas</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500&q=80" alt="Perhiasan mewah">
+            </div>
+            <h4>Koleksi Mewah</h4>
+            <p>Rangkaian perhiasan high-end</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-photo">
+                <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=500&q=80" alt="Perhiasan emas">
+            </div>
+            <h4>Emas Klasik</h4>
+            <p>Keanggunan yang tak lekang waktu</p>
+        </div>
+    </div>
+</section>
+
+<!-- ====== 7. JENIS BATU PERMATA ====== -->
+<section id="batu">
+    <h2><span class="num">7</span> Jenis-Jenis Batu Permata</h2>
+    <p>Batu permata memiliki karakteristik unik yang menentukan nilai dan maknanya. Berikut beberapa batu permata paling populer di dunia:</p>
+
+    <table class="gem-table">
+        <thead>
+            <tr>
+                <th>Batu Permata</th>
+                <th>Warna Dominan</th>
+                <th>Kekerasan (Mohs)</th>
+                <th>Makna Simbolis</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><strong>Berlian</strong></td><td>Bening</td><td>10</td><td>Kesucian, kekuatan, abadi</td></tr>
+            <tr><td><strong>Rubi</strong></td><td>Merah</td><td>9</td><td>Gairah, keberanian, cinta</td></tr>
+            <tr><td><strong>Safir</strong></td><td>Biru</td><td>9</td><td>Kebijaksanaan, kesetiaan</td></tr>
+            <tr><td><strong>Zamrud</strong></td><td>Hijau</td><td>7.5–8</td><td>Harapan, pembaruan, kelahiran</td></tr>
+            <tr><td><strong>Mutiara</strong></td><td>Putih / Krem</td><td>2.5–4.5</td><td>Kemurnian, kelembutan</td></tr>
+            <tr><td><strong>Topaz</strong></td><td>Biru / Kuning</td><td>8</td><td>Keceriaan, keberuntungan</td></tr>
+            <tr><td><strong>Amethyst</strong></td><td>Ungu</td><td>7</td><td>Ketenangan, spiritualitas</td></tr>
+            <tr><td><strong>Opal</strong></td><td>Multiwarna</td><td>5.5–6.5</td><td>Kreativitas, inspirasi</td></tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- ====== 8. TIPS MERAWAT ====== -->
+<section id="tips">
+    <h2><span class="num">8</span> Tips Merawat Perhiasan</h2>
+    <p>Agar perhiasan tetap berkilau dan tahan lama, ikuti panduan perawatan berikut:</p>
+
+    <div class="tips-grid">
+        <div class="tip-card">
+            <span class="tip-icon">🧴</span>
+            <h4>Hindari Bahan Kimia</h4>
+            <p>Jauhkan perhiasan dari parfum, sabun keras, klorin, dan cairan pembersih. Kenakan perhiasan setelah memakai make-up dan parfum.</p>
+        </div>
+        <div class="tip-card">
+            <span class="tip-icon">🧼</span>
+            <h4>Bersihkan Secara Rutin</h4>
+            <p>Gunakan air hangat dan sabun lembut, lalu sikat dengan sikat gigi berbulu halus. Bilas dan keringkan dengan kain microfiber.</p>
+        </div>
+        <div class="tip-card">
+            <span class="tip-icon">📦</span>
+            <h4>Simpan dengan Benar</h4>
+            <p>Simpan perhiasan di kotak berlapis kain atau kantong ziplock terpisah agar tidak saling bergoresan.</p>
+        </div>
+        <div class="tip-card">
+            <span class="tip-icon">💪</span>
+            <h4>Jauhkan dari Benturan</h4>
+            <p>Batu mulia bisa retak jika terbentur keras. Lepas perhiasan saat berolahraga atau melakukan pekerjaan berat.</p>
+        </div>
+        <div class="tip-card">
+            <span class="tip-icon">🔍</span>
+            <h4>Cek Setting Berkala</h4>
+            <p>Periksa pengikat batu setiap 6 bulan sekali. Segera perbaiki jika ada yang longgar agar batu tidak hilang.</p>
+        </div>
+        <div class="tip-card">
+            <span class="tip-icon">💎</span>
+            <h4>Pisahkan Batu Mulia</h4>
+            <p>Batu mulia yang berbeda kekerasan sebaiknya disimpan terpisah agar batu keras tidak menggores batu lunak.</p>
+        </div>
+    </div>
+</section>
+    
+        <!-- ====== 9. FAKTA ====== -->
+    <section id="fakta">
+        <h2><span class="num">9</span> Fakta Menarik</h2>
+        <div class="fact-box">
+            <h3>✦ Tahukah Anda?</h3>
+            <ul>
+                <li>Perhiasan tertua yang pernah ditemukan di dunia berbahan dasar cangkang kerang laut yang dilubangi, diperkirakan berusia sekitar 100.000 tahun.</li>
+                <li>Di Indonesia, teknik pembuatan perhiasan tradisional seperti <em>filigree</em> (kerawang emas) di Kota Gede, Yogyakarta, dan pengrajin perak di Celuk, Bali, masih dilestarikan hingga kini sebagai warisan budaya tak benda.</li>
+                <li>Kata "perhiasan" dalam berbagai teks klasik sering kali tidak hanya merujuk pada benda, tetapi juga pada sikap, tata krama, dan ilmu pengetahuan yang "menghiasi" seseorang.</li>
+                <li>Berlian biru legendaris "Hope Diamond" dipercaya membawa kutukan bagi pemiliknya—meski kini menjadi koleksi Museum Smithsonian di Amerika Serikat.</li>
+                <li>Mahkota kerajaan Inggris menyimpan lebih dari 2.800 berlian, termasuk "Koh-i-Noor" yang diperebutkan selama berabad-abad.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ====== 10. FAQ ====== -->
+    <section id="faq">
+        <h2><span class="num">10</span> Pertanyaan Umum (FAQ)</h2>
+
+        <details class="faq-item" open>
+            <summary>Apa perhiasan tertua di dunia?</summary>
+            <p>Perhiasan tertua yang ditemukan adalah manik-manik dari cangkang kerang laut (<em>Nassarius shells</em>) yang dilubangi, ditemukan di situs arkeologi di Maroko dan Israel. Usianya diperkirakan mencapai 100.000–135.000 tahun.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Apa perbedaan emas 18K, 22K, dan 24K?</summary>
+            <p>Angka tersebut menyatakan kadar emas murni dalam perhiasan. <strong>24K</strong> = 99,9% emas murni (sangat lunak). <strong>22K</strong> = 91,6% emas (cocok untuk perhiasan tradisional). <strong>18K</strong> = 75% emas (lebih keras, populer untuk perhiasan modern). Semakin rendah kadar emas, semakin keras dan tahan lama, tetapi nilainya lebih rendah.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Bagaimana cara membedakan berlian asli dan imitasi?</summary>
+            <p>Beberapa cara sederhana: (1) uji kabut—berlian asli tidak berembun saat ditiup; (2) uji gores—berlian asli menggores kaca; (3) perhatikan kilau—berlian asli memantulkan cahaya lebih tajam. Namun cara paling akurat adalah dengan <em>gem tester</em> atau sertifikat dari laboratorium gemologi (GIA, IGI, dll).</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Apakah perhiasan bisa dijadikan investasi?</summary>
+            <p>Bisa, terutama perhiasan berbahan emas murni, platinum, atau batu permata bersertifikat. Namun, nilai jual kembali perhiasan biasanya lebih rendah dari harga beli karena ada biaya desain dan merek. Untuk investasi murni, disarankan emas batangan atau batu permata bersertifikat tanpa setting.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Bagaimana cara menyimpan perhiasan perak agar tidak menghitam?</summary>
+            <p>Perak menghitam karena reaksi dengan sulfur di udara. Simpan perak di kantong <em>anti-tarnish</em> atau kotak tertutup. Hindari kontak dengan karet, wol, dan makanan mengandung sulfur (telur, bawang). Jika sudah menghitam, bersihkan dengan pasta gigi atau larutan baking soda dan air hangat.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Kapan sebaiknya melepas perhiasan?</summary>
+            <p>Lepas perhiasan saat: (1) mandi atau berenang—sabun dan klorin merusak kilau; (2) tidur—rantai bisa kusut atau putus; (3) olahraga—benturan bisa merusak; (4) melakukan pekerjaan rumah—bahan kimia dan benturan; (5) memakai parfum/losion—tunggu sampai kering.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Apa itu <em>filigree</em> dan mengapa khas Nusantara?</summary>
+            <p><em>Filigree</em> adalah teknik kerawang logam dengan benang emas atau perak super halus yang dipilin dan disusun menjadi motif. Di Indonesia, teknik ini menjadi ciri khas perhiasan dari Kota Gede (Yogyakarta) dan Celuk (Bali), diwariskan turun-temurun sejak era kerajaan Mataram.</p>
+        </details>
+    </section>
+
+    <!-- ====== SUMBER REFERENSI & COPYRIGHT ====== -->
+    <section id="referensi" class="references-section">
+        <h2>📚 Sumber Referensi</h2>
+        <p>Materi dalam halaman ini disusun dan diadaptasi dari berbagai sumber tepercaya, antara lain:</p>
+        <ul>
+            <li><strong>Sejarah & Edukasi:</strong> The Metropolitan Museum of Art (Met Museum), Smithsonian Institution, dan Encyclopaedia Britannica.</li>
+            <li><strong>Batu Permata & Standar:</strong> Gemological Institute of America (GIA) dan Mineralogical Society of America (Skala Mohs).</li>
+            <li><strong>Nusantara:</strong> Repository Kementerian Pendidikan dan Kebudayaan (Kemdikbud) serta World Museum (Leiden).</li>
+            <li><strong>Gambar & Visual:</strong> Unsplash (lisensi bebas pakai) dan Wikimedia Commons.</li>
+        </ul>
+
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        <span class="mark">✦ ✦ ✦</span>
+        <p>Project Ke 3 - Perhiasan, pengertian, sejarah, beserta tokohnya.</p>
+    </footer>
+
+</div>
+
+<!-- ==================== JAVASCRIPT: MENU MOBILE ==================== -->
+<script>
+(function () {
+    var burger = document.querySelector('.hamburger');
+    var menu   = document.querySelector('.menu');
+    if (!burger || !menu) return;
+
+    burger.addEventListener('click', function () {
+        var isOpen = menu.classList.toggle('open');
+        burger.classList.toggle('active', isOpen);
+        burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    document.querySelectorAll('.has-sub > a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+            if (window.innerWidth <= 900) {
+                e.preventDefault();
+                link.parentElement.classList.toggle('open');
+            }
+        });
+    });
+
+    document.querySelectorAll('.menu-list a').forEach(function (a) {
+        a.addEventListener('click', function () {
+            var isSubmenuToggle = a.parentElement.classList.contains('has-sub')
+                                  && window.innerWidth <= 900;
+            if (!isSubmenuToggle) {
+                menu.classList.remove('open');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            }
+        });
+    });
+
+    window.addEventListener('resize', function () {
+        if (window.innerWidth > 900) {
+            menu.classList.remove('open');
+            burger.classList.remove('active');
+            burger.setAttribute('aria-expanded', 'false');
+            document.querySelectorAll('.has-sub.open').forEach(function (li) {
+                li.classList.remove('open');
+            });
+        }
+    });
+})();
+</script>
+</body>
+</html>
